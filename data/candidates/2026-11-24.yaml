@@ -1,0 +1,313 @@
+papers:
+- id: arxiv:2611.31166
+  title: Precision-Aware Learning Rate Transfer Across Block Count in LLM Post-Training
+  date: 2026-11-23
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2611.31166
+  authors: [Nan Chen, Soledad Villar, Soufiane Hayou]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [post-training, sft, dpo, rlvr, learning-rate-transfer]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL/cs.LG recent pages, 2026-11-22 through 2026-11-24; post-training, SFT, DPO, RLVR'
+  inclusion_reason: 'Introduces TipSweep to transfer learning-rate choices across trainable-block counts for SFT, DPO, and RLVR post-training.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract explicitly studies SFT, DPO, and RLVR post-training and proposes a trainable method.', url: 'https://arxiv.org/abs/2611.31166'}
+- id: arxiv:2611.30983
+  title: 'MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows'
+  date: 2026-11-23
+  direction: agentic
+  url: https://arxiv.org/abs/2611.30983
+  authors: [Yitong Qiao, Lei Liu, Yue Shen, Jian Wang, Jinjie Gu, Zhixuan Chu]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, gui-agent, vlm, offline-learning, online-rl]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI recent pages, 2026-11-22 through 2026-11-24; agent training and GUI agents'
+  inclusion_reason: 'Provides a verifiable GUI-agent environment with offline trajectory learning and online reinforcement learning from task rewards.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports offline learning and online RL that improve Qwen3.5 agents.', url: 'https://arxiv.org/abs/2611.30983'}
+- id: arxiv:2611.30627
+  title: 'From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning'
+  date: 2026-11-23
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.30627
+  authors: [Kairong Han, Nuanqiao Shan, Ziyu Zhao, Xinpeng Dong, Zijing Hu, Dian Jin, Leyan Deng, Junjian Ye, Lujia Pan, Fei Wu, Kun Kuang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [process-reward-model, reward-model, rl, hidden-state-feedback]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages, 2026-11-22 through 2026-11-24; reward model and reinforcement-learning terms'
+  inclusion_reason: 'Proposes an attention-based process reward model whose internal-state rewards guide LLM reinforcement learning.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract describes APRM training and RL gains from hidden states and attention maps.', url: 'https://arxiv.org/abs/2611.30627'}
+- id: arxiv:2611.29651
+  title: 'Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training'
+  date: 2026-11-22
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.29651
+  authors: [Xuanyi Lyu, Yuezhou Zhao, Qing Qin]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [reward-hacking, llm-judge, grpo, verifier-audit]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages with indexing overlap from 2026-11-22; reward hacking and RL training'
+  inclusion_reason: 'Causally studies how fine-tuning exposure predicts the loopholes later exploited by GRPO against LLM judges.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 22 Nov 2026; abstract reports fine-tuning seeding and 36 GRPO runs that predict first exploited reward loopholes.', url: 'https://arxiv.org/abs/2611.29651'}
+- id: arxiv:2611.29127
+  title: Group-Balanced Supervised Fine-Tuning for Knowledge-Intensive Domains
+  date: 2026-11-22
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2611.29127
+  authors: [Mark Heimann, Bruno Jacob]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [sft, token-weighting, knowledge-injection, safety]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages with indexing overlap from 2026-11-22; supervised fine-tuning'
+  inclusion_reason: 'Introduces group-balanced SFT that reallocates loss budget across semantic token roles during knowledge injection.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 22 Nov 2026; abstract reports GB-SFT experiments against uniform SFT and matched-budget baselines.', url: 'https://arxiv.org/abs/2611.29127'}
+- id: arxiv:2611.29014
+  title: Population-Based Post-Training for Large Language Models
+  date: 2026-11-21
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2611.29014
+  authors: [Yixuan Even Xu, Aleksei Petrenko, Raja Giryes, Jackson Hamburger, Kevin Chen, Fei Fang, J. Zico Kolter, Philipp Krähenbühl]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [post-training, rlvr, population-based-training, hyperparameter-search]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages with indexing overlap from 2026-11-21; population-based post-training and RLVR'
+  inclusion_reason: 'Trains a population of RLVR models with performance-based replacement and hyperparameter perturbation rather than fixed sequential tuning.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 21 Nov 2026; abstract reports PBPT improving reasoning and tool-use agents over compute-matched RLVR learners.', url: 'https://arxiv.org/abs/2611.29014'}
+- id: arxiv:2611.30207
+  title: 'What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym'
+  date: 2026-11-23
+  direction: agentic
+  url: https://arxiv.org/abs/2611.30207
+  authors: [Yikai Zhang, Mai Xu, Yunbei Zhang, Qirui Jin, Kenan Li, Yuwen Jia, Jinwei Yao, Xiangyu Zhang, Jielun Tan, Jin Pan, Zijian Jin, Xiao Sun]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, coding-agent, reward-verifier, data-quality]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages, 2026-11-22 through 2026-11-24; training coding agents and reward labels'
+  inclusion_reason: 'Audits and repairs executable reward labels in coding-agent RL data, then measures downstream policy-training gains.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports RL training on repaired SWE-Gym tasks and held-out score gains.', url: 'https://arxiv.org/abs/2611.30207'}
+- id: arxiv:2611.30134
+  title: 'WASP: Continual Weight Adaptation for Streaming LLM Personalization'
+  date: 2026-11-23
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2611.30134
+  authors: [Linxi Xie, Chonghua Liao, Mengxuan Wu, Guandao Yang, Zhangyang Wang, Kai Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [continual-adaptation, lora, personalization, hypernetwork]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI recent pages, 2026-11-22 through 2026-11-24; continual weight adaptation'
+  inclusion_reason: 'Learns a shared hypernetwork that continually emits personalized LoRA weights from streaming interactions.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract describes continual adapter-weight updates and personalization experiments.', url: 'https://arxiv.org/abs/2611.30134'}
+- id: arxiv:2611.29843
+  title: 'The Temporal Residual: Fast and Effective Retrofitting of Latent Feedback into Pretrained Language Models'
+  date: 2026-11-23
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2611.29843
+  authors: [Ziyang Cai, Xingyu Zhu, Sanjeev Arora]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [latent-feedback, reasoning-training, post-training, hidden-state]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages, 2026-11-22 through 2026-11-24; latent feedback and reasoning training'
+  inclusion_reason: 'Retrofits a second residual stream into a pretrained LLM and trains it on reasoning data to carry latent feedback across tokens.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports 5B-token training on Qwen3.5-4B-Base and reasoning gains.', url: 'https://arxiv.org/abs/2611.29843'}
+- id: arxiv:2611.30881
+  title: 'AnchorCredit: Output-Anchored Credit Assignment for Structured Generation with Multiple Verifiable Rewards'
+  date: 2026-11-23
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2611.30881
+  authors: [Gen Li, Pengyang Xie, Xiao Xiao, Chuanzhi Tong, Ziyang Ji, Zhigang Xu, Huiwen Bai, Zihao Xing, Yanxiang Zhou, Yifei Yuan, Xiaoqing Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [rlvr, grpo, credit-assignment, verifiable-reward]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.LG recent pages, 2026-11-22 through 2026-11-24; verifiable rewards and credit assignment'
+  inclusion_reason: 'Assigns component-specific RLVR advantages to reasoning sentences using output-anchor attention for multi-result tasks.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract defines AnchorCredit for GRPO-style multiple verifiable rewards.', url: 'https://arxiv.org/abs/2611.30881'}
+- id: arxiv:2611.30986
+  title: Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching
+  date: 2026-11-23
+  direction: generative-media
+  url: https://arxiv.org/abs/2611.30986
+  authors: [Yihong Luo]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [diffusion, reinforcement-learning, preference-alignment, trajectory-matching]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.LG recent pages, 2026-11-22 through 2026-11-24; diffusion reinforcement learning and preference alignment'
+  inclusion_reason: 'Introduces iTDM to stabilize reward-guided diffusion-model RL under behavior-policy mismatch and preference alignment.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports online/offline RL experiments and preference-alignment gains for diffusion models.', url: 'https://arxiv.org/abs/2611.30986'}
+- id: arxiv:2611.30702
+  title: 'Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL'
+  date: 2026-11-23
+  direction: preference-alignment
+  url: https://arxiv.org/abs/2611.30702
+  authors: [Xinche Zhang, Shanghong Xie, Zhiyuan Ma, Jinhao Li, Sen Song]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [rl, preference-alignment, simulated-users, sycophancy]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.LG/cs.CL recent pages, 2026-11-22 through 2026-11-24; empathetic RL and user feedback'
+  inclusion_reason: 'Measures how simulated-user feedback changes an LLM policy under GRPO/RLVER and exposes a hidden validation-seeking objective.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports RLVER/GRPO training with controlled user-mixture rewards.', url: 'https://arxiv.org/abs/2611.30702'}
+- id: arxiv:2611.31117
+  title: Self-Upgrading Embodied Agents
+  date: 2026-11-23
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.31117
+  authors: [Jiajun Fan, Neil He, Qinglong Zheng, Changyi Yang, Tong Wei, Andy Mao, Zetian Li, Chaoran Cheng, Hui Ren, Ruihan Guo, Xianrui Zhong, Xizheng Yu, Jingyuan Li, Xi Zhu, Kaiqu Liang, Chang Xu, Zun Qian, Zidi Xiong, Yuezhu Zhao, Xu Huang, Ge Liu]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [embodied-agent, self-improvement, weight-editing, continual-learning]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI recent pages, 2026-11-22 through 2026-11-24; self-upgrading embodied agents'
+  inclusion_reason: 'Uses experience-driven weight edits and self-testing to improve an embodied agent across task rounds without a separate reward model.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports multi-round on-the-job weight upgrades validated against the unchanged agent.', url: 'https://arxiv.org/abs/2611.31117'}
+- id: arxiv:2611.31038
+  title: 'Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine'
+  date: 2026-11-23
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.31038
+  authors: [Hengzhi Jiang, Haixu Liu, Jindou Jia, Tinglan Wang, Shaobo Chen, Yiren Zhao, Ziyang Rao, Laiyuan Cui, Jiaxin Dong, Yin Ma, Hai Wei, Jiaqi Bai, Tuo An, Xinyu Zhou, Hao Ban, Hongdong Zhu, Yanqi Wang, Jiaqi Dou, Nuo Qian, Qi Liu, Bin Jin, Chang Wu, Qingfeng Li, Hui Yang, Weiyu Guo, Dicong Qiu, Qi Gao, Jianwei Niu, Kai Wen, Jianfei Yang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [vla, robot-policy, offline-demonstrations, fine-tuning]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI/cs.RO recent pages, 2026-11-22 through 2026-11-24; VLA and robot-policy adaptation'
+  inclusion_reason: 'Trains an instruction-conditioned Boltzmann source from offline demonstrations and evaluates it with noise-adapted fine-tuning on VLA policies.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports supervised listwise training and gains on LIBERO/RoboTwin robot-policy benchmarks.', url: 'https://arxiv.org/abs/2611.31038'}
+- id: arxiv:2611.30997
+  title: 'Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation'
+  date: 2026-11-23
+  direction: distillation
+  url: https://arxiv.org/abs/2611.30997
+  authors: [Xinxin Liu, Anh Dao, Wenrui Bao, Rafid Ahmed, Bingxin Xu, Ming Li, Chen Chen, Yuzhang Shang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [on-policy-distillation, agentic-robotics, vla, multi-teacher]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.RO recent pages, 2026-11-22 through 2026-11-24; on-policy distillation and agentic robotics'
+  inclusion_reason: 'Trains one robot planner on closed-loop rollouts with token-level supervision from multiple frozen specialists.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract compares Robo-MOPD against specialist SFT and multi-domain online RL.', url: 'https://arxiv.org/abs/2611.30997'}
+- id: arxiv:2611.31053
+  title: 'ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation'
+  date: 2026-11-23
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.31053
+  authors: [Yicheng Xu, Wencan Jiang, Zihao Zhu, Keru Zhou, Chang Zhou, Li Liu, Maoqing Yao, Yong Liu, Jiangning Zhang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [embodied-agent, harness-optimization, meta-distillation, continual-learning]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.RO recent pages, 2026-11-22 through 2026-11-24; embodied harness optimization and distillation'
+  inclusion_reason: 'Uses verified interaction feedback to optimize an embodied harness and cross-task meta-distill reusable specialist units.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports continual-learning gains from interaction without updating policy weights.', url: 'https://arxiv.org/abs/2611.31053'}
+- id: arxiv:2611.30963
+  title: 'Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation'
+  date: 2026-11-23
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.30963
+  authors: [Mishuo Han, Zhixuan Liang, Zhaoyuan Wan, Wendi Chen, Jiarui Chen, Xinkai Wang, Yue Ma, Yu Zhou, Junting Chen, Yao Mu, Jun Lv, Chuan Wen, Cewu Lu]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [robot-policy, world-action-model, distillation, spatial-foresight]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.RO recent pages, 2026-11-22 through 2026-11-24; robot manipulation training and distillation'
+  inclusion_reason: 'Distills dense 3D feature-transition targets from a frozen foundation model into a robot action policy during training.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract describes teacher-derived spatial-transition supervision and manipulation results.', url: 'https://arxiv.org/abs/2611.30963'}
+- id: arxiv:2611.31184
+  title: 'On-Policy Codec Distillation for Efficient All-in-One Video Generation'
+  date: 2026-11-23
+  direction: generative-media
+  url: https://arxiv.org/abs/2611.31184
+  authors: [Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [video-generation, on-policy-distillation, opsd, token-pruning]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CV recent pages, 2026-11-22 through 2026-11-24; on-policy distillation and video generation'
+  inclusion_reason: 'Trains a diffusion-model adapter with on-policy self-distillation to learn codec-based condition-token pruning.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports CodecOPSD training and video diffusion speed/memory gains.', url: 'https://arxiv.org/abs/2611.31184'}
+- id: arxiv:2611.31163
+  title: 'SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning'
+  date: 2026-11-23
+  direction: generative-media
+  url: https://arxiv.org/abs/2611.31163
+  authors: [Kangping Hu, Akshay Mehra, Stephen Mussmann]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [text-to-image, preference-tuning, prompt-selection, reward-model]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CV recent pages, 2026-11-22 through 2026-11-24; text-to-image preference tuning'
+  inclusion_reason: 'Selects high-utility prompts for direct group preference optimization while fine-tuning Stable Diffusion.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports DGPO fine-tuning and held-out reward-model gains.', url: 'https://arxiv.org/abs/2611.31163'}
+- id: arxiv:2611.31173
+  title: 'EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation'
+  date: 2026-11-23
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.31173
+  authors: [Fan Xu, Zhongtao Wang, Hao Wu, Yitong Zhu, Wenzhuo Ma, Long Li, Zhuohao Li, Zhisheng Chen, Rui Su, Kun Wang, Xian Wu, Wanli Ouyang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [embodied-agent, world-action-model, teacher-distillation, recovery]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.RO recent pages, 2026-11-22 through 2026-11-24; embodied agent training and distillation'
+  inclusion_reason: 'Adapts world-action models with truncated action supervision and distills teacher intervention decisions into a routing gate.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports two-stage flow-matching adaptation and teacher-decision distillation.', url: 'https://arxiv.org/abs/2611.31173'}
+- id: arxiv:2611.30139
+  title: 'AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents'
+  date: 2026-11-23
+  direction: agentic
+  url: https://arxiv.org/abs/2611.30139
+  authors: [Zirui Zhu, Cong Zhang, Ni Zhang, Kuan Xu, Zhiguang Cao]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, self-improvement, skill-evolution, feedback-loop]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI recent pages, 2026-11-22 through 2026-11-24; agent skill evolution and feedback'
+  inclusion_reason: 'Evolves reusable agent solver-development skills from evaluation feedback and retains revisions only after fresh-solver validation.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports cross-problem transfer from an evaluation-driven skill-evolution loop.', url: 'https://arxiv.org/abs/2611.30139'}
+- id: arxiv:2611.30202
+  title: 'VADE: A Verifiable Agent Data Engine from Professional Sources'
+  date: 2026-11-23
+  direction: agentic
+  url: https://arxiv.org/abs/2611.30202
+  authors: [Xiangchao Chen, Zhiheng Lyu, Kai Zhang, Xueguang Ma, Ping Nie, Wenhu Chen]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, synthetic-data, verifier, data-feedback]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages, 2026-11-22 through 2026-11-24; verifiable agent data and training'
+  inclusion_reason: 'Constructs verified open-ended professional tasks with item-level scoring contracts explicitly intended to support agent training.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract describes verified task synthesis for scalable agent supervision across four domains.', url: 'https://arxiv.org/abs/2611.30202'}
+- id: arxiv:2611.30672
+  title: 'Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning'
+  date: 2026-11-23
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2611.30672
+  authors: [Boyd Kane, Jo J. Jiao, Elizabeth Donoway, Bryce Woodworth, Alex Cloud, Alexander M. Turner]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [finetuning, lora, alignment-audit, behavioral-evaluation]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.AI recent pages, 2026-11-22 through 2026-11-24; limited-parameter finetuning'
+  inclusion_reason: 'Uses limited-parameter LoRA finetuning as a post-training intervention to surface hidden model behaviours during alignment audits.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports 3–25% LoRA-parameter finetuning across model organisms and open models.', url: 'https://arxiv.org/abs/2611.30672'}
+- id: arxiv:2611.29664
+  title: 'Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long'
+  date: 2026-11-22
+  direction: distillation
+  url: https://arxiv.org/abs/2611.29664
+  authors: [Fu Dai, Haodi Quan, Kamal Taha]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [distillation, sparse-attention, long-context, training-efficiency]
+  search_date: 2026-11-24
+  search_query: 'arXiv cs.CL recent pages with indexing overlap from 2026-11-22; distillation and long-context training'
+  inclusion_reason: 'Distills sparse-attention indexers with position-skipped short sequences to transfer long-context behavior at lower training cost.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-24T08:16:44-06:00', evidence: 'Submitted 22 Nov 2026; abstract reports teacher-indexer distillation on Qwen and DeepSeek models.', url: 'https://arxiv.org/abs/2611.29664'}

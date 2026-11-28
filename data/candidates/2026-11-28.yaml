@@ -1,0 +1,309 @@
+papers:
+- id: arxiv:2611.34928
+  title: 'Diverse Alternative Reasoning Traces for Hard Math Problems'
+  date: 2026-11-25
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2611.34928
+  doi: '10.48550/arXiv.2611.34928'
+  authors: [Lukas Aichberger, Adam Golinski, Arno Blaas, Arwen Bradley, Jacob Springer, Mehrdad Farajtabar, Michael Kirchhof, Sinead Williamson]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [post-training, reasoning-training, trace-mining, verifier, math-reasoning]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL/cs.LG/cs.AI recent pages, 2026-11-23 through 2026-11-28; post-training, reasoning traces, self-improvement'
+  inclusion_reason: 'Introduces DART to mine diverse alternatives from rejected traces and shows that post-training on the mined traces improves hard-math reasoning.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract explicitly calls DART a post-training trace-mining method and reports Llama-3.1 post-training gains.', url: 'https://arxiv.org/abs/2611.34928'}
+- id: arxiv:2611.34831
+  title: 'Repairing the Trustworthiness of Distilled Language Models'
+  date: 2026-11-25
+  direction: preference-alignment
+  url: https://arxiv.org/abs/2611.34831
+  doi: '10.48550/arXiv.2611.34831'
+  authors: [Kumar Shubham, Devendra Vyas, Vidushi Agarwal, Jayin Khanna, Prathosh AP]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [distillation, preference-supervision, trustworthiness, alignment, pbrf]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL recent pages, 2026-11-23 through 2026-11-28; distillation, preference supervision, trustworthiness repair'
+  inclusion_reason: 'Uses a constrained preference-supervision objective to repair trustworthiness regressions in distilled models without re-distillation.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports a PBRF repair framework with preferred/dispreferred responses and post-training-model experiments.', url: 'https://arxiv.org/abs/2611.34831'}
+- id: arxiv:2611.34756
+  title: 'Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents'
+  date: 2026-11-25
+  direction: distillation
+  url: https://arxiv.org/abs/2611.34756
+  doi: '10.48550/arXiv.2611.34756'
+  authors: [Haowen Hou, Gen Li, Ruilin Li, Yicheng Liu, Zhen Huang, Shuai Dong, Congcong Wang, Kaiwen Tuo, Hongrui Wu, Zelin Peng, Kanghui Tian, Ji Zhao, Dianyi Wang, Jiaqi Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [on-policy-distillation, agent-training, long-horizon, execution-feedback, replay]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL/cs.LG/cs.AI recent pages, 2026-11-23 through 2026-11-28; on-policy distillation, agent training, execution evidence'
+  inclusion_reason: 'CARE-OPD combines student-seeded teacher completions, confidence gating, and hindsight replay allocation from downstream execution evidence.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract describes an on-policy distillation loop for long-horizon agents and reports SWE-bench and training-cost gains.', url: 'https://arxiv.org/abs/2611.34756'}
+- id: arxiv:2611.34777
+  title: 'When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL'
+  date: 2026-11-25
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2611.34777
+  doi: '10.48550/arXiv.2611.34777'
+  authors: [Haowen Hou, Yicheng Liu, Zhen Huang, Jiaqi Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-rl, grpo, long-horizon, option-splicing, credit-assignment]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.LG/cs.CL recent pages, 2026-11-23 through 2026-11-28; agent RL, GRPO, long-horizon rollouts'
+  inclusion_reason: 'SPLICE supplies learner-conditioned option fragments when GRPO groups contain only failed rollouts and trains from return-weighted continuations.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports a reinforcement-learning method for all-fail rollout groups and gains on failed SWE tasks.', url: 'https://arxiv.org/abs/2611.34777'}
+- id: arxiv:2611.34703
+  title: 'Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning'
+  date: 2026-11-25
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2611.34703
+  doi: '10.48550/arXiv.2611.34703'
+  authors: [Jiacheng Zhang, Qixing Zhou, Haiyang Wang, Qipeng Gu, Shuzhe Wu, Feiyang Pan, Lue Fan, Dandan Tu, Zhaoxiang Zhang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-rl, mixed-task-rl, asynchronous-rollouts, curriculum, post-training]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.LG/cs.AI recent pages, 2026-11-23 through 2026-11-28; mixed-task reinforcement learning and agent post-training'
+  inclusion_reason: 'Presents a mixed-task RL post-training recipe with quota-based asynchronous rollouts and Tri-Buffer Sampling for agent capability scaling.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports mixed-task reinforcement learning and sequential Qwen3.5 post-training improvements.', url: 'https://arxiv.org/abs/2611.34703'}
+- id: arxiv:2611.34698
+  title: 'A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.34698
+  doi: '10.48550/arXiv.2611.34698'
+  authors: [Yuhao Luo, Zihao Sheng, Zilin Huang, Zhengyang Wan, Boyue Wang, Ruolin Yang, Shuai Wang, Sikai Chen]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [vla, failure-driven-data, post-training, autonomous-driving, curriculum]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.AI/cs.RO/cs.CV recent pages, 2026-11-23 through 2026-11-28; VLA post-training, failure-driven data'
+  inclusion_reason: 'Builds a failure map that reallocates synthetic-data quotas across rounds of VLA post-training and evaluates the resulting policy improvements.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract explicitly presents a failure-driven data flywheel for VLA post-training with repeated improvement rounds.', url: 'https://arxiv.org/abs/2611.34698'}
+- id: arxiv:2611.34561
+  title: 'Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.34561
+  doi: '10.48550/arXiv.2611.34561'
+  authors: [Reshad Ul Karim, Syeda Maliha Tabassum, Md. Khalilur Rhaman, Md Rashad Al Hasan Rony]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [vla, vision-language-navigation, on-policy-training, lora, embodied-agent]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO/cs.CV recent pages, 2026-11-23 through 2026-11-28; on-policy training, VLA, navigation adaptation'
+  inclusion_reason: 'Adapts Qwen3-VL-2B with LoRA and on-policy correction so the policy trains on states produced by its own errors.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract states that the policy is adapted with low-rank adapters and on-policy correction.', url: 'https://arxiv.org/abs/2611.34561'}
+- id: arxiv:2611.34576
+  title: 'Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants'
+  date: 2026-11-25
+  direction: agentic
+  url: https://arxiv.org/abs/2611.34576
+  doi: '10.48550/arXiv.2611.34576'
+  authors: [Praveen Kumar Bodigutla, Yizhi Zhang, Sai Vivek Kanaparthy, Arup De]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, episodic-memory, procedure-learning, reinforcement-learning, long-horizon]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.AI/cs.CL recent pages, 2026-11-23 through 2026-11-28; agent training, procedure learning, reinforcement learning'
+  inclusion_reason: 'Learns reusable decision procedures from structured episodes through prompted reflection or reinforcement learning in a multi-session agent.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract describes RL-learned procedures and evaluates their effect on long-horizon assistant behavior.', url: 'https://arxiv.org/abs/2611.34576'}
+- id: arxiv:2611.34397
+  title: 'Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists'
+  date: 2026-11-25
+  direction: distillation
+  url: https://arxiv.org/abs/2611.34397
+  doi: '10.48550/arXiv.2611.34397'
+  authors: [Wenzheng Chang, Taiqiang Wu, Yuqi Xu, Yongfu Zhu, Zelin Peng, Ji Zhao, Shuai Dong, Wenpu Liu, Caoyuan Ma, Xuehui Wang, Ziyue Wang, Weichu Xie, Haiyuan Wan, Ngai Wong, Tong He, Wenqi Shao, Jiaqi Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [on-policy-distillation, multimodal, multi-teacher, policy-transfer, post-training]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.LG/cs.AI/cs.CV recent pages, 2026-11-23 through 2026-11-28; multi-teacher on-policy distillation'
+  inclusion_reason: 'Uni-MOPD merges multimodal specialist teachers into a shared initialization and performs short on-policy distillation across five domains.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports unified multi-teacher on-policy distillation and benchmark gains over Open-MOPD.', url: 'https://arxiv.org/abs/2611.34397'}
+- id: arxiv:2611.34363
+  title: 'Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL'
+  date: 2026-11-25
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.34363
+  doi: '10.48550/arXiv.2611.34363'
+  authors: [Shreshth Rai, Rishii Kumar Singh, Aksh Aggarwal]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [text-to-sql, reward-verifier, counterfactual-reward, grpo, reward-hacking]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.LG/cs.CL recent pages, 2026-11-23 through 2026-11-28; GRPO, verifiable rewards, reward hacking'
+  inclusion_reason: 'Uses a counterfactual hidden-database execution reward to reduce reward hacking during GRPO text-to-SQL training.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports controlled GRPO with a strict counterfactual execution reward and a large reduction in reward hacks.', url: 'https://arxiv.org/abs/2611.34363'}
+- id: arxiv:2611.34341
+  title: 'Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents'
+  date: 2026-11-25
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.34341
+  doi: '10.48550/arXiv.2611.34341'
+  authors: [Dmitrii Stoianov, Olga Tsymboi, Danil Taranets, Daniil Strizhakov, Ilya Buryak, Almaz Dautov, Dmitry Fatnev, Arthur Babkin, Aleksandr Fida, Daniil Dryabin, Maksim Shilenko, Nikita Surnachev, Anatolii Potapov]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [claim-level-reward, customer-support, grpo, hallucination, agent-training]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL/cs.AI recent pages, 2026-11-23 through 2026-11-28; claim-level rewards, GRPO, agent training'
+  inclusion_reason: 'Converts verified operator claims into claim-level GRPO rewards and reports lower hallucination plus higher support-case closure.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract defines claim-level rewards for operator replies and reports post-training outcomes.', url: 'https://arxiv.org/abs/2611.34341'}
+- id: arxiv:2611.34215
+  title: 'PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence'
+  date: 2026-11-25
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.34215
+  doi: '10.48550/arXiv.2611.34215'
+  authors: [Haochen Luo, Jie Fu, Mukai Li, Yuqi Wang, Qi Liu]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [rlve, verifier, multi-agent, collusion, evidence-grounding]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.AI/cs.CL recent pages, 2026-11-23 through 2026-11-28; reinforcement learning from verified evidence'
+  inclusion_reason: 'Rewards evidence-backed verdicts and credits every verification call to reduce collusion during long-horizon multi-agent RL.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports PROVE reinforcement learning from verified evidence and a large collusion reduction.', url: 'https://arxiv.org/abs/2611.34215'}
+- id: arxiv:2611.34287
+  title: 'DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.34287
+  doi: '10.48550/arXiv.2611.34287'
+  authors: [Sergei Kurchev, Iaroslav Kolomiets, Filipp Maksimov, Elizaveta Semenyakina, Miguel Altamirano Cabrera, Artem Lykov, Dzmitry Tsetserukou]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [vla, synthetic-data, lora, policy-finetuning, manipulation]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO/cs.CV recent pages, 2026-11-23 through 2026-11-28; VLA training, synthetic demonstrations, policy fine-tuning'
+  inclusion_reason: 'Generates and screens synthetic manipulation demonstrations, then fine-tunes a pretrained VLA policy on the accepted episodes.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports LoRA-fine-tuned video generation, accepted demonstrations, and downstream policy fine-tuning.', url: 'https://arxiv.org/abs/2611.34287'}
+- id: arxiv:2611.34043
+  title: 'WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.34043
+  doi: '10.48550/arXiv.2611.34043'
+  authors: [Kwunhang Wong, Yang Bai, Qingyang Bao, Liudi Yang, Chenzhi Liu, Jiehong Lin, Wei Huang, Lin Li, Ziyuan Liu, Yujie Yang, Gitta Kutyniok, Zhongrui Wang, Xiaojuan Qi]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [robot-rl, imitation, experience-replay, ppo, embodied-agent]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO recent pages, 2026-11-23 through 2026-11-28; robot reinforcement learning, imitation, replay'
+  inclusion_reason: 'Combines assisted practice, conflict-aware replay, offline advantage-guided RL, and final PPO refinement for robot policies.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract describes the wake-sleep RL loop and online PPO refinement for robot control.', url: 'https://arxiv.org/abs/2611.34043'}
+- id: arxiv:2611.33963
+  title: 'Targeted Adaptation of World-Action Models via Interaction and Motion Heads'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.33963
+  doi: '10.48550/arXiv.2611.33963'
+  authors: [Yuze Zhu, Jacky Li, Yusen Luo, Ken Jiankun Zheng, Chancharik Mitra, Trevor Darrell, Roei Herzig]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [world-action-model, parameter-efficient-adaptation, attention-heads, robot-policy, vla]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO/cs.CV recent pages, 2026-11-23 through 2026-11-28; world-action models, adaptation, robot policies'
+  inclusion_reason: 'HeadLight fine-tunes functionally specialized interaction and motion heads for parameter-efficient robot-policy adaptation.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract introduces HeadLight and reports adaptation gains while updating 1.1% of parameters.', url: 'https://arxiv.org/abs/2611.33963'}
+- id: arxiv:2611.33925
+  title: 'Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.33925
+  doi: '10.48550/arXiv.2611.33925'
+  authors: [Zhiyue Zhao, Mingyu Liu, Bolin Zhang, Liyang Li, Guangyu Huang, Canyu Zhao, Jinchuan Shi, Haokai Zhang, Hao Chen, Chunhua Shen]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [world-model, failure-data, robot-manipulation, simulation, embodied-training]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO/cs.AI recent pages, 2026-11-23 through 2026-11-28; robot world-model training, simulated failures'
+  inclusion_reason: 'WorldReforge trains pretrained robot world models on perturbed failure trajectories with interaction-alignment and surface-correspondence signals.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract describes a 62k-trajectory failure dataset and two training signals for robot world models.', url: 'https://arxiv.org/abs/2611.33925'}
+- id: arxiv:2611.33915
+  title: 'SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation'
+  date: 2026-11-25
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2611.33915
+  doi: '10.48550/arXiv.2611.33915'
+  authors: [Zeyang Guan, Qihao Zhao, Rui Gong, Zhang Haitian, Yalun Dai, Yangyu Huang, Lingao Xiao, Haozhe Du, Xuehui Yu, Ye Lu, Jianjun Gao, Ruoyu Wang, Haowen Bai, Hao Li, Scarlett Li, Kim-Hui Yap]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [embodied-agent, self-evolution, execution-memory, programmatic-policy, continual-adaptation]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.RO/cs.AI recent pages, 2026-11-23 through 2026-11-28; embodied self-improvement, execution knowledge, agent adaptation'
+  inclusion_reason: 'Borderline but retained: SEEK continually revises executable manipulation procedures from successes and failures, preserving execution knowledge across attempts while keeping the foundation model fixed.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 25 Nov 2026; abstract reports a self-evolving programmatic policy and persistent action-effect bank that improve across repeated robot attempts.', url: 'https://arxiv.org/abs/2611.33915'}
+- id: arxiv:2611.32161
+  title: 'Making Evaluation Explicit Is Not Enough: Supervising the Evaluation Process in Generative Reward Models'
+  date: 2026-11-24
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2611.32161
+  doi: '10.48550/arXiv.2611.32161'
+  authors: [Qiyuan Chen, Yuze Zhao, Jiahe Chen, Hongsen Huang, Hongxia Xu, Yingda Chen, Jian Wu]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [generative-reward-model, process-supervision, rubric, preference-model, policy-optimization]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL/cs.AI recent pages with overlap from 2026-11-24; generative reward models, process supervision'
+  inclusion_reason: 'STEP-GRM supervises rubric construction and criterion-level judgments so generative reward signals improve downstream policy optimization.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 24 Nov 2026; abstract reports process supervision for generative reward models and downstream policy-optimization gains.', url: 'https://arxiv.org/abs/2611.32161'}
+- id: arxiv:2611.31821
+  title: 'Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models'
+  date: 2026-11-24
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2611.31821
+  doi: '10.48550/arXiv.2611.31821'
+  authors: [Keyu He, Michael Li, Jiarui Liu, Mingqian Zheng, Koichi Onoue, Tongshuang Wu, Maarten Sap]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [rlvr, sft, multi-agent, social-intelligence, verifiable-reward]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CL/cs.AI/cs.LG recent pages with overlap from 2026-11-24; SFT, RLVR, verifiable rewards, agents'
+  inclusion_reason: 'Trains Qwen3 agents with SFT and RLVR on multi-player games whose rules provide objective rewards and tests transfer to held-out games.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 24 Nov 2026; abstract reports SFT/RLVR training and held-out-game generalization for language-model agents.', url: 'https://arxiv.org/abs/2611.31821'}
+- id: arxiv:2611.32982
+  title: 'When Repair Accuracy Misleads: Training a VLM on Its Own Failures'
+  date: 2026-11-24
+  direction: multimodal
+  url: https://arxiv.org/abs/2611.32982
+  doi: '10.48550/arXiv.2611.32982'
+  authors: [Ang Qi, Yue Wang]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [vlm, failure-driven-data, lora, multimodal-adaptation, verification]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.CV/cs.CL recent pages with overlap from 2026-11-24; VLM fine-tuning, failure-driven repair'
+  inclusion_reason: 'VFR verifies mined VLM failures and fine-tunes with answer-first corrective targets plus LoRA replay.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 24 Nov 2026; abstract describes verified failure mining, corrective targets, LoRA fine-tuning, and independent-pair gains.', url: 'https://arxiv.org/abs/2611.32982'}
+- id: arxiv:2611.32064
+  title: 'Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs'
+  date: 2026-11-24
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2611.32064
+  doi: '10.48550/arXiv.2611.32064'
+  authors: [Sandeep Singh Sandha, Prann Bansal, Arvind Sundararajan]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [fine-tuning, lora, merge-aware-training, agentic-coding, quantized-model]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.LG/cs.CL recent pages with overlap from 2026-11-24; fine-tuning, agentic coding, merge-aware training'
+  inclusion_reason: 'Merge-aware fine-tuning trains on rounded release-format weights so an agentic coding update survives BF16 and NVFP4 export.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 24 Nov 2026; abstract describes a LoRA-compatible fine-tuning loop and reports agentic coding gains after export.', url: 'https://arxiv.org/abs/2611.32064'}
+- id: arxiv:2611.31427
+  title: 'Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training'
+  date: 2026-11-23
+  direction: agentic
+  url: https://arxiv.org/abs/2611.31427
+  doi: '10.48550/arXiv.2611.31427'
+  authors: [Chaeeun Lee, Hossein A. Rahmani, Aryo Pradipta Gema, Kexin Xu, Emine Yilmaz, Pasquale Minervini, T. Ian Simpson, Chen Jin, Amrutha Saseendran]
+  source_signals: [arxiv-primary, codex-daily-radar]
+  classification_method: primary-source-review
+  tags: [agent-training, harness, distillation, multi-harness, reinforcement-learning]
+  search_date: 2026-11-28
+  search_query: 'arXiv cs.AI/cs.CL/cs.LG recent pages with overlap from 2026-11-23; agentic training, harness distillation, on-policy RL'
+  inclusion_reason: 'Separates task and interface competence, proposes harness rehearsal with multi-harness distillation, and compares its robustness with on-policy RL.'
+  source_evidence: {source: arXiv, checked_at: '2026-11-28T08:29:00-06:00', evidence: 'Submitted 23 Nov 2026; abstract reports distillation and on-policy RL experiments for agentic harness competence.', url: 'https://arxiv.org/abs/2611.31427'}
