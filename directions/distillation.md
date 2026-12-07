@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**531 papers**: 25 curated and 506 academic discovery candidates.
+**548 papers**: 25 curated and 523 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Nov](#2026-11) ◐14 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
+- [2026](#2026) — [Dec](#2026-12) ◐10 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
 - [2025](#2025) — [Dec](#2025-12) ✓4 · [Nov](#2025-11) ✓6 · [Oct](#2025-10) ✓6 · [Sep](#2025-09) ✓3 · [Aug](#2025-08) ✓6 · [Jul](#2025-07) ✓5 · [Jun](#2025-06) ✓3 · [May](#2025-05) ✓4 · [Apr](#2025-04) ✓2 · [Mar](#2025-03) ✓4 · [Feb](#2025-02) ✓5 · [Jan](#2025-01) ✓0
 - [2024](#2024) — [Dec](#2024-12) ✓3 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓3 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓1 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓0 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓3 · [Feb](#2024-02) ✓1 · [Jan](#2024-01) ✓1
 
@@ -20,11 +20,102 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 ## 2026
 
+<a id="2026-12"></a>
+
+### December
+
+> **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](https://arxiv.org/abs/2612.07748)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-04 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation](https://arxiv.org/abs/2612.07712)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-04 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](https://arxiv.org/abs/2612.07534)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-04 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Unifying Expert Distillation for Multimodal Understanding and Generation](https://arxiv.org/abs/2612.06875)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-04 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-02 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Junhong Li, Yifan Niu, Han Xiao, Dongyi Liu, Chen Zhang, Yan Zhou, Jia Li
+
+- 🔎 **[RAVO: Reliability-Aware Visual On-Policy Distillation](https://arxiv.org/abs/2612.00724)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-01 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Weiye Zhu, Weifu Fu, Zekai Zhang, Yong Liu, Feng Zheng
+
+- 🔎 **[Student Decisions Also Matter in On-Policy Distillation](https://arxiv.org/abs/2612.01081)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-01 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ziwei Liu, Zhiyu Pan, Xiliang Zhang, Ai Han
+
+- 🔎 **[CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](https://arxiv.org/abs/2612.01698)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-01 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Qinxuan Wang, Shuo Tang, Zheyu Zhang, Yijing Yang, Han Shu, Chuang Wang, Peipei Yang, Mingyu Zhang
+
+- 🔎 **[Time-Reversal On-Policy Distillation for Video LLMs](https://arxiv.org/abs/2612.01875)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-01 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Samyak Jha, Harshvardhan Saini, Junho Kim, James M. Rehg
+
+- 🔎 **[AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training](https://arxiv.org/abs/2612.02892)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-01 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Cheng Wan, Chenjun Li, Haomiao Chen, Rachit Saluja, Fengbei Liu, Johannes C. Paetzold, Qingyu Zhao
+
 <a id="2026-11"></a>
 
 ### November
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Decoupled Visual On-Policy Self-Distillation](https://arxiv.org/abs/2611.40583)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-30 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Baoquan Gong, Hexu Ren, Xinrui Jiang, Bing Cao
+
+- 🔎 **[Progress-Aware On-Policy Distillation for Multimodal Agents](https://arxiv.org/abs/2611.40952)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-30 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Meng Yang, Rongxue Li, Shurui Li, Hao Zhou, Yongliang Tao, Lulu Hu, Bin Yang, Zhao Xu
+
+- 🔎 **[AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay](https://arxiv.org/abs/2612.00078)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-30 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xiaolin Zhou, Jinbo Liu, Zheng Luo, Xiyang Hu
+
+- 🔎 **[Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-30 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiashuo Sun, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang, Yixuan Xie, Heng Wang, Pengcheng Jiang
+
+- 🔎 **[Reconciling Conflicting Signals in LLM Post-Training](https://arxiv.org/abs/2611.37385)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-27 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zhouyang Yu, Shiqi Liu, Zeyu He, Feihong Zhang, Jing Su, Kai Yu, Yang Guan, Shengbo Eben Li
+
+- 🔎 **[LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks](https://arxiv.org/abs/2611.38242)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-27 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Haojun Shi, Arman Cohan
+
+- 🔎 **[On-Policy Self-Distillation Does Not Require Verified Privileged Information](https://arxiv.org/abs/2611.35936)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-11-26 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Gorjan Radevski, Kiril Gashteovski, Sascha Saralajew, Gürkan Solmaz, Ammar Shaker, Carolin Lawrence, Goran Glavaš
 
 - 🔎 **[Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents](https://arxiv.org/abs/2611.34756)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-11-25 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

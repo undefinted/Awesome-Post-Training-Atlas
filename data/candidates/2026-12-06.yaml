@@ -1,0 +1,23 @@
+papers:
+  - id: arxiv:2612.02728
+    title: Hyperparameter Transfer For Reinforcement Learning Post-Training
+    date: '2026-12-01'
+    updated: '2026-12-01'
+    url: https://arxiv.org/abs/2612.02728
+    abstract: >-
+      We investigate whether hyperparameters selected on smaller language models transfer to wider and deeper models
+      during RL post-training. GRPO is compatible with the CompleteP feature-learning scaling prescription; experiments
+      report more reliable learning-rate transfer across widths and verifiable-reward tasks.
+    authors: [Yihe Dong, Gage DeZoort, Mufan Li]
+    arxiv_categories: [cs.LG]
+    source_signals: [arxiv-primary]
+    direction: reinforcement-learning
+    status: candidate
+    reason: >-
+      Directly studies reinforcement-learning post-training of language models using GRPO and verifiable-reward tasks;
+      reports transfer of tuned learning rates from smaller to larger models.
+    source_evidence:
+      - source: arXiv abstract and primary record
+        url: https://arxiv.org/abs/2612.02728
+        verified_date: '2026-12-06'
+        published: '2026-12-01'

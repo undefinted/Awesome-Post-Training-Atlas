@@ -6,11 +6,12 @@ from the repository data; a zero is not considered audited unless the matching
 cell in `data/monthly_audit.yaml` is complete.
 
 <!-- COVERAGE:START -->
-Coverage window: **2024-01 through 2026-11**.
+Coverage window: **2024-01 through 2026-12**.
 
 | Month | supervised adaptation | preference alignment | reward verifiers | reinforcement learning | distillation | reasoning self improvement | agentic | multimodal | generative media | embodied vla | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-11 | 14 | 7 | 11 | 15 | 14 | 5 | 14 | 6 | 8 | 21 | **115** |
+| 2026-12 | 0 | 2 | 2 | 7 | 10 | 2 | 4 | 2 | 1 | 2 | **32** |
+| 2026-11 | 14 | 10 | 11 | 22 | 21 | 7 | 17 | 6 | 8 | 21 | **137** |
 | 2026-10 | 260 | 114 | 338 | 97 | 146 | 136 | 66 | 57 | 34 | 52 | **1300** |
 | 2026-09 | 12 | 20 | 44 | 13 | 14 | 11 | 25 | 10 | 4 | 20 | **173** |
 | 2026-08 | 119 | 59 | 228 | 59 | 85 | 50 | 57 | 68 | 34 | 22 | **781** |

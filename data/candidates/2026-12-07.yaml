@@ -1,0 +1,253 @@
+papers:
+  - id: arxiv:2612.07980
+    title: 'AOPSI: Assisted On-Policy Self-Improvement for World Action Models'
+    date: '2026-12-04'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.07980
+    doi: 10.48550/arXiv.2612.07980
+    arxiv_categories: [cs.RO, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [world-action-model, on-policy-training, self-improvement, robot-policy]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; post-training and self-improvement terms'
+    inclusion_reason: 'Iteratively retrains a world-action policy on successful assisted rollouts collected from its own execution failures.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines an iterative on-policy self-improvement pipeline and reports closed-loop robot-policy gains.', url: 'https://arxiv.org/abs/2612.07980'}
+  - id: arxiv:2612.07814
+    title: 'Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks'
+    date: '2026-12-04'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.07814
+    doi: 10.48550/arXiv.2612.07814
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [agent-rl, science-agent, programmatic-reward, transfer]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; agent RL and verifiable reward terms'
+    inclusion_reason: 'Trains a language-model research agent with reinforcement learning on programmatically verified science tasks and studies cross-domain transfer.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract explicitly reports agentic RL from a pretrained model with programmatic test rewards.', url: 'https://arxiv.org/abs/2612.07814'}
+  - id: arxiv:2612.07748
+    title: 'Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts'
+    date: '2026-12-04'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.07748
+    doi: 10.48550/arXiv.2612.07748
+    arxiv_categories: [cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-distillation, partial-rollouts, sampled-kl, training-efficiency]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; on-policy distillation terms'
+    inclusion_reason: 'Introduces sampled-vocabulary and partial-rollout updates that make language-model on-policy distillation more token-efficient.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines DWC and reports faster reasoning distillation with higher aggregate accuracy.', url: 'https://arxiv.org/abs/2612.07748'}
+  - id: arxiv:2612.07712
+    title: 'When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation'
+    date: '2026-12-04'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.07712
+    doi: 10.48550/arXiv.2612.07712
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-self-distillation, agent-training, action-recovery, hindsight]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; self-distillation and agent-training terms'
+    inclusion_reason: 'Adds reconsideration markers and hindsight-guided teacher feedback to repair action-level lock-in during on-policy self-distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract describes a two-stage self-distillation method and reports gains on interactive-agent tasks.', url: 'https://arxiv.org/abs/2612.07712'}
+  - id: arxiv:2612.07676
+    title: 'Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits'
+    date: '2026-12-04'
+    direction: reasoning-self-improvement
+    url: https://arxiv.org/abs/2612.07676
+    doi: 10.48550/arXiv.2612.07676
+    arxiv_categories: [cs.LG, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, grpo, self-training, math-reasoning]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; self-improvement and reasoning-training terms'
+    inclusion_reason: 'Studies multi-generation self-training with binary verification and Dr. GRPO, including efficiency and long-run stability limits.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports sustained recursive post-training over multiple generations and matched-seed stability analyses.', url: 'https://arxiv.org/abs/2612.07676'}
+  - id: arxiv:2612.07560
+    title: 'Learning an Independent Repair Agent from Counterfactual Rollouts'
+    date: '2026-12-04'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.07560
+    doi: 10.48550/arXiv.2612.07560
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [repair-agent, counterfactual-rollouts, trajectory-repair, policy-distillation]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; agent training and verifier terms'
+    inclusion_reason: 'Learns a separate repair policy from counterfactual environmental outcomes and can distill verified repairs back into the executor.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract describes supervised counterfactual repair learning and policy improvement across four agent benchmarks.', url: 'https://arxiv.org/abs/2612.07560'}
+  - id: arxiv:2612.07552
+    title: 'When Can You Trust a Jev Probability? Typed Decision Models as Measurements'
+    date: '2026-12-04'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.07552
+    doi: 10.48550/arXiv.2612.07552
+    arxiv_categories: [cs.LG, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [reward-design, calibration, supervised-fine-tuning, decision-model]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; SFT and reinforcement-learning objectives'
+    inclusion_reason: 'Compares supervised and reward-based post-training objectives for calibrated typed language-model decisions and proposes a Brier-score reward term.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports controlled SFT/RL objective experiments and calibration effects.', url: 'https://arxiv.org/abs/2612.07552'}
+  - id: arxiv:2612.07534
+    title: 'VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling'
+    date: '2026-12-04'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.07534
+    doi: 10.48550/arXiv.2612.07534
+    arxiv_categories: [cs.LG, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-distillation, multi-teacher, importance-sampling, routing]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; on-policy distillation terms'
+    inclusion_reason: 'Uses routing-preserving importance sampling to approximate multi-teacher on-policy distillation with fewer teacher evaluations.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines VISTA and reports multi-domain capability recovery at reduced teacher cost.', url: 'https://arxiv.org/abs/2612.07534'}
+  - id: arxiv:2612.07110
+    title: 'Critical Batch Size for LLM Policy Optimization'
+    date: '2026-12-04'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.07110
+    doi: 10.48550/arXiv.2612.07110
+    arxiv_categories: [cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [grpo, policy-optimization, batch-scaling, training-efficiency]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; policy optimization and GRPO terms'
+    inclusion_reason: 'Develops theory and experiments for critical batch size, prompt scaling, and generation scaling in on-policy GRPO post-training.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract explicitly studies LLM policy-optimization scaling and GRPO training dynamics.', url: 'https://arxiv.org/abs/2612.07110'}
+  - id: arxiv:2612.07066
+    title: 'PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL'
+    date: '2026-12-04'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.07066
+    doi: 10.48550/arXiv.2612.07066
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [agent-rl, snapshot-resampling, long-horizon, tool-use]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; agent RL and long-horizon terms'
+    inclusion_reason: 'Resamples high-value workspace snapshots near an agent capability frontier to reduce long-horizon RL rollout cost.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports an agent-RL resampling method with token and wall-clock reductions versus GRPO.', url: 'https://arxiv.org/abs/2612.07066'}
+  - id: arxiv:2612.06875
+    title: 'Unifying Expert Distillation for Multimodal Understanding and Generation'
+    date: '2026-12-04'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.06875
+    doi: 10.48550/arXiv.2612.06875
+    arxiv_categories: [cs.CV, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-distillation, multimodal, multi-teacher, image-generation]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; multimodal on-policy distillation terms'
+    inclusion_reason: 'Jointly distills specialist teachers into one multimodal student using student-sampled states for understanding, generation, and editing.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines IRIS-OPD and reports gains across 22 multimodal benchmarks.', url: 'https://arxiv.org/abs/2612.06875'}
+  - id: arxiv:2612.06841
+    title: 'CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition'
+    date: '2026-12-04'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.06841
+    doi: 10.48550/arXiv.2612.06841
+    arxiv_categories: [cs.CV, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multimodal-rl, grpo, process-reward, reward-calibration]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; multimodal RL and reward terms'
+    inclusion_reason: 'Introduces a correctness-gated process reward for GRPO post-training of multimodal emotion-reasoning models.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines CARPO and reports post-training gains with ablations of its reward components.', url: 'https://arxiv.org/abs/2612.06841'}
+  - id: arxiv:2612.06802
+    title: 'GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models'
+    date: '2026-12-04'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.06802
+    doi: 10.48550/arXiv.2612.06802
+    arxiv_categories: [cs.RO, cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [vla, parameter-efficient-adaptation, geometry-guidance, flow-matching]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; VLA post-training terms'
+    inclusion_reason: 'Adds a short frozen-backbone post-training stage that learns geometric guidance for contact-aware VLA execution.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports a 3,000-step frozen-VLM adaptation and downstream manipulation gains.', url: 'https://arxiv.org/abs/2612.06802'}
+  - id: arxiv:2612.06768
+    title: 'ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models'
+    date: '2026-12-04'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.06768
+    doi: 10.48550/arXiv.2612.06768
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [diffusion-language-model, policy-optimization, verifier-reward, credit-assignment]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; diffusion-language-model RL terms'
+    inclusion_reason: 'Couples credit assignment across latent diffusion refinement and autoregressive token realization for RL post-training.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines ReLPO and reports improvements across diffusion and hybrid language-model backbones.', url: 'https://arxiv.org/abs/2612.06768'}
+  - id: arxiv:2612.06757
+    title: 'Learning at and Beyond the Competence Boundary for On-Policy Post-Training'
+    date: '2026-12-04'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.06757
+    doi: 10.48550/arXiv.2612.06757
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-training, curriculum, grpo, synthetic-data]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; on-policy post-training terms'
+    inclusion_reason: 'Combines competence-boundary task selection with teacher-generated verified practice tasks and GRPO updates.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract defines CASE and reports out-of-domain gains across code, math, and finance.', url: 'https://arxiv.org/abs/2612.06757'}
+  - id: arxiv:2612.06756
+    title: 'CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution'
+    date: '2026-12-04'
+    direction: reasoning-self-improvement
+    url: https://arxiv.org/abs/2612.06756
+    doi: 10.48550/arXiv.2612.06756
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, harness-evolution, model-update, long-horizon]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; recursive self-improvement terms'
+    inclusion_reason: 'Iteratively updates both the model and execution harness using measured cross-component effects and failure attribution.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports 40 rounds of model--harness co-evolution and continued gains over prior allocation methods.', url: 'https://arxiv.org/abs/2612.06756'}
+  - id: arxiv:2612.06700
+    title: 'Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards'
+    date: '2026-12-04'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.06700
+    doi: 10.48550/arXiv.2612.06700
+    arxiv_categories: [cs.CV, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multimodal-rlvr, visual-grounding, reward-analysis, language-priors]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI submissions, 2026-12-04 through 2026-12-07; multimodal RLVR terms'
+    inclusion_reason: 'Uses controlled blind-versus-visual RLVR training to isolate whether multimodal post-training gains come from visual grounding or language-side optimization.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 4 Dec 2026; abstract reports controlled RLVR post-training and a causal analysis of visual-input removal.', url: 'https://arxiv.org/abs/2612.06700'}
+  - id: arxiv:2612.06454
+    title: 'Judging chains of thought before they end'
+    date: '2026-12-03'
+    direction: reward-verifiers
+    url: https://arxiv.org/abs/2612.06454
+    doi: 10.48550/arXiv.2612.06454
+    arxiv_categories: [cs.LG, stat.ML]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [process-reward-model, step-level-reward, early-stopping, calibration]
+    search_date: '2026-12-07'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata with indexing-delay overlap; process reward terms'
+    inclusion_reason: 'Develops calibrated process-reward stopping and budget-allocation rules plus a per-step training reward for reasoning chains.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-07T08:00:00-06:00', evidence: 'Submitted 3 Dec 2026 and surfaced during the overlap audit; abstract derives and evaluates process-reward training and stopping rules.', url: 'https://arxiv.org/abs/2612.06454'}
