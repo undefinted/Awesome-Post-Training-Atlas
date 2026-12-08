@@ -49,16 +49,16 @@
 <!-- DIRECTIONS-ZH:START -->
 | 方向 | 精选 | 发现候选 | 总数 | 最新论文发表日期 |
 |---|---:|---:|---:|---:|
-| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3611 | **3613** | 2026-11-24 |
-| [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2868 | **2874** | 2026-12-02 |
-| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3385 | **3387** | 2026-12-03 |
-| [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 868 | **872** | 2026-12-04 |
-| [蒸馏与策略迁移](directions/distillation.md) | 25 | 523 | **548** | 2026-12-04 |
-| [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 870 | **873** | 2026-12-04 |
-| [智能体与交互式后训练](directions/agentic.md) | 3 | 624 | **627** | 2026-12-04 |
-| [多模态 / VLM / MLLM 后训练](directions/multimodal.md) | 3 | 891 | **894** | 2026-12-04 |
-| [生成式媒体后训练](directions/generative-media.md) | 2 | 442 | **444** | 2026-12-04 |
-| [具身智能与 VLA 后训练](directions/embodied-vla.md) | 1 | 448 | **449** | 2026-12-04 |
+| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3615 | **3617** | 2026-12-07 |
+| [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2870 | **2876** | 2026-12-07 |
+| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3387 | **3389** | 2026-12-07 |
+| [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 874 | **878** | 2026-12-07 |
+| [蒸馏与策略迁移](directions/distillation.md) | 25 | 532 | **557** | 2026-12-07 |
+| [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 872 | **875** | 2026-12-06 |
+| [智能体与交互式后训练](directions/agentic.md) | 3 | 632 | **635** | 2026-12-07 |
+| [多模态 / VLM / MLLM 后训练](directions/multimodal.md) | 3 | 894 | **897** | 2026-12-06 |
+| [生成式媒体后训练](directions/generative-media.md) | 2 | 448 | **450** | 2026-12-07 |
+| [具身智能与 VLA 后训练](directions/embodied-vla.md) | 1 | 456 | **457** | 2026-12-07 |
 <!-- DIRECTIONS-ZH:END -->
 
 ## Codex 论文雷达
@@ -79,7 +79,7 @@
    定时检索论文。
 
 最近一次有记录的运行是
-[2026-12-07 Codex 雷达报告](data/codex-radar/2026-12-07.md)。完整频率、
+[2026-12-08 Codex 雷达报告](data/codex-radar/2026-12-08.md)。完整频率、
 审核规则与安全约束见 [CODEX_RADAR.md](CODEX_RADAR.md)。
 
 手动运行仓库流水线：
