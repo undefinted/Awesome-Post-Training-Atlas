@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**635 papers**: 3 curated and 632 academic discovery candidates.
+**680 papers**: 3 curated and 677 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐12 · [Nov](#2026-11) ◐17 · [Oct](#2026-10) ✓66 · [Sep](#2026-09) ✓25 · [Aug](#2026-08) ✓57 · [Jul](#2026-07) ✓38 · [Jun](#2026-06) ✓30 · [May](#2026-05) ✓34 · [Apr](#2026-04) ✓32 · [Mar](#2026-03) ✓20 · [Feb](#2026-02) ✓65 · [Jan](#2026-01) ◐1
+- [2026](#2026) — [Dec](#2026-12) ◐57 · [Nov](#2026-11) ◐17 · [Oct](#2026-10) ✓66 · [Sep](#2026-09) ✓25 · [Aug](#2026-08) ✓57 · [Jul](#2026-07) ✓38 · [Jun](#2026-06) ✓30 · [May](#2026-05) ✓34 · [Apr](#2026-04) ✓32 · [Mar](#2026-03) ✓20 · [Feb](#2026-02) ✓65 · [Jan](#2026-01) ◐1
 - [2025](#2025) — [Dec](#2025-12) ✓32 · [Nov](#2025-11) ✓20 · [Oct](#2025-10) ✓33 · [Sep](#2025-09) ✓33 · [Aug](#2025-08) ✓14 · [Jul](#2025-07) ✓11 · [Jun](#2025-06) ✓13 · [May](#2025-05) ✓16 · [Apr](#2025-04) ✓6 · [Mar](#2025-03) ✓8 · [Feb](#2025-02) ✓7 · [Jan](#2025-01) ✓2
 - [2024](#2024) — [Dec](#2024-12) ✓6 · [Nov](#2024-11) ✓4 · [Oct](#2024-10) ✓6 · [Sep](#2024-09) ✓2 · [Aug](#2024-08) ✓4 · [Jul](#2024-07) ✓0 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓3 · [Apr](#2024-04) ✓1 · [Mar](#2024-03) ✓7 · [Feb](#2024-02) ✓4 · [Jan](#2024-01) ✓3
 - [2023](#2023) — [Feb](#2023-02) ◐1
@@ -27,6 +27,86 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Reference-Free Skill-Based Self-Evolution for Professional Work](https://arxiv.org/abs/2612.13587)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds](https://arxiv.org/abs/2612.13520)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[OfficeRL: Training Office-Editing Agents via Verified Task Synthesis](https://arxiv.org/abs/2612.13448)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation](https://arxiv.org/abs/2612.13251)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://arxiv.org/abs/2612.13085)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching](https://arxiv.org/abs/2612.12987)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[ASGM: Agent System Gödel Machine](https://arxiv.org/abs/2612.12732)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control](https://arxiv.org/abs/2612.12582)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](https://arxiv.org/abs/2612.12580)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[SELAS: Self-Evolving Legal Agent System](https://arxiv.org/abs/2612.12551)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](https://arxiv.org/abs/2612.12533)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[MaxSail: Navigating the Sea of Web Information with Agentic Search](https://arxiv.org/abs/2612.12367)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations](https://arxiv.org/abs/2612.12330)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
 
 - 🔎 **[Code2LiveDeck: Agentic Generation of Dynamic Presentations](https://arxiv.org/abs/2612.11425)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -53,6 +133,66 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: metadata pending
 
+- 🔎 **[LabEvolve: Evidence-Driven Program Evolution for Quantum Circuit Compilation](https://arxiv.org/abs/2612.12168)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization](https://arxiv.org/abs/2612.11856)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents](https://arxiv.org/abs/2612.11854)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization](https://arxiv.org/abs/2612.11134)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories](https://arxiv.org/abs/2612.10971)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base](https://arxiv.org/abs/2612.10949)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine](https://arxiv.org/abs/2612.10515)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](https://arxiv.org/abs/2612.10445)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
 - 🔎 **[AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization](https://arxiv.org/abs/2612.09625)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
@@ -63,7 +203,92 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: metadata pending
 
+- 🔎 **[ResearchWorld: Evaluating and Improving AI Research Agents](https://arxiv.org/abs/2612.09905)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://arxiv.org/abs/2612.09708)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Self-Improving Agentic Data Generation](https://arxiv.org/abs/2612.09394)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Learned Hindsight Credit Assignment for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.09361)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Learning Multi-Turn Search with Sibling Action Values in Partial Trees](https://arxiv.org/abs/2612.09357)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating](https://arxiv.org/abs/2612.09352)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-06 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
 - 🔎 **[GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](https://arxiv.org/abs/2612.08539)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design](https://arxiv.org/abs/2612.11831)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning](https://arxiv.org/abs/2612.09018)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher](https://arxiv.org/abs/2612.09011)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration](https://arxiv.org/abs/2612.09006)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Learning Structurally Terminating Indexical Policies with LLMs](https://arxiv.org/abs/2612.08894)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[From Refined Skills to Better Agents: Rewarding Skill Adherence](https://arxiv.org/abs/2612.08883)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Vigil: Automating Symbolic Verification for Mobile GUI Agents](https://arxiv.org/abs/2612.08860)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym](https://arxiv.org/abs/2612.08483)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation](https://arxiv.org/abs/2612.08466)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-05 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending

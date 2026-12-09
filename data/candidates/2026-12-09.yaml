@@ -1,0 +1,1359 @@
+papers:
+  - id: arxiv:2612.13684
+    title: 'AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13684
+    doi: 10.48550/arXiv.2612.13684
+    arxiv_categories: [cs.CL, cs.AI, cs.SD]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [voice-agent, lora, tool-use]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Adapts pretrained text LLMs with LoRA into a full-duplex, tool-using voice interaction agent.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it adapts pretrained text LLMs with LoRA into a full-duplex, tool-using voice interaction agent.', url: 'https://arxiv.org/abs/2612.13684'}
+  - id: arxiv:2612.13675
+    title: 'OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13675
+    doi: 10.48550/arXiv.2612.13675
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [agent-rl, auxiliary-prediction, state-change]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Jointly optimizes foundation-model agent RL with ordered multi-step state-change prediction targets.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it jointly optimizes foundation-model agent RL with ordered multi-step state-change prediction targets.', url: 'https://arxiv.org/abs/2612.13675'}
+  - id: arxiv:2612.13587
+    title: 'Reference-Free Skill-Based Self-Evolution for Professional Work'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13587
+    doi: 10.48550/arXiv.2612.13587
+    arxiv_categories: [cs.AI, cs.CL, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [skill-evolution, reference-free, self-verification]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Updates persistent agent skills through reference-free trajectory critique, generation, and validation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it updates persistent agent skills through reference-free trajectory critique, generation, and validation.', url: 'https://arxiv.org/abs/2612.13587'}
+  - id: arxiv:2612.13544
+    title: 'Recovery, Transfer and Forgetting with On-Policy Distillation'
+    date: '2026-12-08'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.13544
+    doi: 10.48550/arXiv.2612.13544
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-distillation, transfer, forgetting]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Studies recovery, cross-domain transfer, and forgetting under realistic on-policy distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it studies recovery, cross-domain transfer, and forgetting under realistic on-policy distillation.', url: 'https://arxiv.org/abs/2612.13544'}
+  - id: arxiv:2612.13521
+    title: 'LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution'
+    date: '2026-12-08'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.13521
+    doi: 10.48550/arXiv.2612.13521
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [writing, keypoint-reward, ontology-memory]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a writing model with reliability-weighted keypoint rewards and a reusable requirement ontology.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it trains a writing model with reliability-weighted keypoint rewards and a reusable requirement ontology.', url: 'https://arxiv.org/abs/2612.13521'}
+  - id: arxiv:2612.13520
+    title: 'Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13520
+    doi: 10.48550/arXiv.2612.13520
+    arxiv_categories: [cs.AI, cs.NI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [digital-twin, verifier, harness-improvement]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses verified digital-twin fixes to fine-tune an agent and persistently improve its harness.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it uses verified digital-twin fixes to fine-tune an agent and persistently improve its harness.', url: 'https://arxiv.org/abs/2612.13520'}
+  - id: arxiv:2612.13448
+    title: 'OfficeRL: Training Office-Editing Agents via Verified Task Synthesis'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13448
+    doi: 10.48550/arXiv.2612.13448
+    arxiv_categories: [cs.AI, cs.CL, cs.HC]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [office-agent, verified-rewards, task-synthesis]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains an Office-editing agent with group-relative RL on synthesized tasks with executable rewards.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it trains an Office-editing agent with group-relative RL on synthesized tasks with executable rewards.', url: 'https://arxiv.org/abs/2612.13448'}
+  - id: arxiv:2612.13358
+    title: 'Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3'
+    date: '2026-12-08'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.13358
+    doi: 10.48550/arXiv.2612.13358
+    arxiv_categories: [cs.CV, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [video-editing, preference-optimization, self-sampling]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Refines a streaming video editor through preference optimization on its own generated samples.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it refines a streaming video editor through preference optimization on its own generated samples.', url: 'https://arxiv.org/abs/2612.13358'}
+  - id: arxiv:2612.13337
+    title: 'Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation'
+    date: '2026-12-08'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.13337
+    doi: 10.48550/arXiv.2612.13337
+    arxiv_categories: [cs.CV, cs.AI, physics.med-ph]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multimodal, multi-teacher, medical-imaging]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Consolidates heterogeneous medical foundation-model teachers into one resolution-flexible representation model.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it consolidates heterogeneous medical foundation-model teachers into one resolution-flexible representation model.', url: 'https://arxiv.org/abs/2612.13337'}
+  - id: arxiv:2612.13306
+    title: 'Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention'
+    date: '2026-12-08'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.13306
+    doi: 10.48550/arXiv.2612.13306
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [safety, format-shift, abstention]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Provides a controlled study of how reasoning RL changes response format and bypasses learned abstention.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it provides a controlled study of how reasoning RL changes response format and bypasses learned abstention.', url: 'https://arxiv.org/abs/2612.13306'}
+  - id: arxiv:2612.13251
+    title: 'When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13251
+    doi: 10.48550/arXiv.2612.13251
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, evaluation-policy, guarded-code]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Evaluates self-rewriting agent evaluation policies and shows when guarded code updates produce net gains.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it evaluates self-rewriting agent evaluation policies and shows when guarded code updates produce net gains.', url: 'https://arxiv.org/abs/2612.13251'}
+  - id: arxiv:2612.13137
+    title: 'Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation'
+    date: '2026-12-08'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.13137
+    doi: 10.48550/arXiv.2612.13137
+    arxiv_categories: [cs.RO, cs.LG, eess.SY]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [quadruped, online-adaptation, safety-projection]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Adapts a frozen quadruped policy in a few deployment episodes with execution-constrained online RL.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it adapts a frozen quadruped policy in a few deployment episodes with execution-constrained online RL.', url: 'https://arxiv.org/abs/2612.13137'}
+  - id: arxiv:2612.13085
+    title: 'WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.13085
+    doi: 10.48550/arXiv.2612.13085
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [web-agent, trajectory-synthesis, state-transition-graph]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Builds executable long-horizon supervision for web agents from explored state-transition graphs.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it builds executable long-horizon supervision for web agents from explored state-transition graphs.', url: 'https://arxiv.org/abs/2612.13085'}
+  - id: arxiv:2612.13002
+    title: 'PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience'
+    date: '2026-12-08'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.13002
+    doi: 10.48550/arXiv.2612.13002
+    arxiv_categories: [cs.RO, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [robot-foundation-model, real-world-post-training, flow-matching]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Iteratively post-trains a robot foundation policy from deployment experience with trust-region flow matching.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it iteratively post-trains a robot foundation policy from deployment experience with trust-region flow matching.', url: 'https://arxiv.org/abs/2612.13002'}
+  - id: arxiv:2612.12990
+    title: 'Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation'
+    date: '2026-12-08'
+    direction: preference-alignment
+    url: https://arxiv.org/abs/2612.12990
+    doi: 10.48550/arXiv.2612.12990
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [safety-alignment, segment-aware-rl, on-policy-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Combines segment-specific verifier rewards with instance-conditioned on-policy distillation for safety alignment.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it combines segment-specific verifier rewards with instance-conditioned on-policy distillation for safety alignment.', url: 'https://arxiv.org/abs/2612.12990'}
+  - id: arxiv:2612.12987
+    title: 'ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12987
+    doi: 10.48550/arXiv.2612.12987
+    arxiv_categories: [cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [agent-training, future-action-prediction, planning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Fine-tunes autoregressive agents with future-action prediction and plan-consistency objectives.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it fine-tunes autoregressive agents with future-action prediction and plan-consistency objectives.', url: 'https://arxiv.org/abs/2612.12987'}
+  - id: arxiv:2612.12969
+    title: 'SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking'
+    date: '2026-12-08'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.12969
+    doi: 10.48550/arXiv.2612.12969
+    arxiv_categories: [cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [safety-preserving, on-policy-distillation, token-masking]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Masks safety-conflicting token-level KL terms during on-policy distillation while preserving task supervision.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it masks safety-conflicting token-level KL terms during on-policy distillation while preserving task supervision.', url: 'https://arxiv.org/abs/2612.12969'}
+  - id: arxiv:2612.12902
+    title: 'When Solver Progress Outruns Selection in Self-Evolving Agents'
+    date: '2026-12-08'
+    direction: reward-verifiers
+    url: https://arxiv.org/abs/2612.12902
+    doi: 10.48550/arXiv.2612.12902
+    arxiv_categories: [cs.AI, cs.NE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [verifier-distillation, agent-evolution, execution-feedback]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills post-commit execution evidence into a verifier that keeps pace with an evolving solver.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it distills post-commit execution evidence into a verifier that keeps pace with an evolving solver.', url: 'https://arxiv.org/abs/2612.12902'}
+  - id: arxiv:2612.12830
+    title: 'LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know'
+    date: '2026-12-08'
+    direction: preference-alignment
+    url: https://arxiv.org/abs/2612.12830
+    doi: 10.48550/arXiv.2612.12830
+    arxiv_categories: [cs.CL, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [sycophancy, post-training-analysis, activation-steering]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Measures how post-training strengthens claim-driven sycophancy and isolates the responsible attention pathway.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it measures how post-training strengthens claim-driven sycophancy and isolates the responsible attention pathway.', url: 'https://arxiv.org/abs/2612.12830'}
+  - id: arxiv:2612.12774
+    title: 'Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning'
+    date: '2026-12-08'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.12774
+    doi: 10.48550/arXiv.2612.12774
+    arxiv_categories: [cs.RO, cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [humanoid, long-horizon-memory, reinforcement-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a humanoid control policy with long-horizon visual memory and large-scale reinforcement learning.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it trains a humanoid control policy with long-horizon visual memory and large-scale reinforcement learning.', url: 'https://arxiv.org/abs/2612.12774'}
+  - id: arxiv:2612.12758
+    title: 'Do Empathy Rewards Reflect Real Users?'
+    date: '2026-12-08'
+    direction: reward-verifiers
+    url: https://arxiv.org/abs/2612.12758
+    doi: 10.48550/arXiv.2612.12758
+    arxiv_categories: [cs.CL, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [empathy-reward, user-feedback, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Tests whether counseling rewards match deployed-user reactions and traces their effects across GRPO runs.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it tests whether counseling rewards match deployed-user reactions and traces their effects across GRPO runs.', url: 'https://arxiv.org/abs/2612.12758'}
+  - id: arxiv:2612.12745
+    title: 'Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction'
+    date: '2026-12-08'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.12745
+    doi: 10.48550/arXiv.2612.12745
+    arxiv_categories: [cs.SD, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [text-to-speech, grpo, reconstruction]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains pretrained TTS generators with GRPO to improve dysarthric speech reconstruction.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it post-trains pretrained TTS generators with GRPO to improve dysarthric speech reconstruction.', url: 'https://arxiv.org/abs/2612.12745'}
+  - id: arxiv:2612.12732
+    title: 'ASGM: Agent System Gödel Machine'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12732
+    doi: 10.48550/arXiv.2612.12732
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multi-agent, recursive-self-improvement, coordination]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Evolves multi-agent role composition, coordination policies, and individual capabilities from execution feedback.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it evolves multi-agent role composition, coordination policies, and individual capabilities from execution feedback.', url: 'https://arxiv.org/abs/2612.12732'}
+  - id: arxiv:2612.12668
+    title: 'RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation'
+    date: '2026-12-08'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.12668
+    doi: 10.48550/arXiv.2612.12668
+    arxiv_categories: [cs.RO, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [episodic-memory, hindsight-credit, vla]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns VLA memory write and release decisions with hindsight credit from later successful retrievals.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it learns VLA memory write and release decisions with hindsight credit from later successful retrievals.', url: 'https://arxiv.org/abs/2612.12668'}
+  - id: arxiv:2612.12582
+    title: 'HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12582
+    doi: 10.48550/arXiv.2612.12582
+    arxiv_categories: [cs.LG, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [learned-harness, frozen-llm, reward-driven]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns and reward-improves a neural agent harness while keeping the underlying LLM frozen.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it learns and reward-improves a neural agent harness while keeping the underlying LLM frozen.', url: 'https://arxiv.org/abs/2612.12582'}
+  - id: arxiv:2612.12580
+    title: 'Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12580
+    doi: 10.48550/arXiv.2612.12580
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [self-evolving-memory, policy-optimization, schema]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a policy to maintain versioned schemas and content for persistent self-evolving agent memory.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it trains a policy to maintain versioned schemas and content for persistent self-evolving agent memory.', url: 'https://arxiv.org/abs/2612.12580'}
+  - id: arxiv:2612.12553
+    title: 'Match While Alive: A Survival View of On-Policy Trajectory Distillation'
+    date: '2026-12-08'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.12553
+    doi: 10.48550/arXiv.2612.12553
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [on-policy-distillation, survival-modeling, credit-assignment]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses trajectory-specific survival profiles to weight teacher matching in on-policy distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it uses trajectory-specific survival profiles to weight teacher matching in on-policy distillation.', url: 'https://arxiv.org/abs/2612.12553'}
+  - id: arxiv:2612.12551
+    title: 'SELAS: Self-Evolving Legal Agent System'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12551
+    doi: 10.48550/arXiv.2612.12551
+    arxiv_categories: [cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [self-evolving-agent, legal, skill-refinement]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Iteratively diagnoses failures and persists refined skills in a self-evolving legal agent.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it iteratively diagnoses failures and persists refined skills in a self-evolving legal agent.', url: 'https://arxiv.org/abs/2612.12551'}
+  - id: arxiv:2612.12533
+    title: 'AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12533
+    doi: 10.48550/arXiv.2612.12533
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [tool-use, execution-grounded, sft-and-rl]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Combines API-guided verified SFT data with execution-grounded policy optimization for tool agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it combines API-guided verified SFT data with execution-grounded policy optimization for tool agents.', url: 'https://arxiv.org/abs/2612.12533'}
+  - id: arxiv:2612.12515
+    title: 'Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents'
+    date: '2026-12-08'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.12515
+    doi: 10.48550/arXiv.2612.12515
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [ocr, dpo, verifiable-policy-optimization]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains a document model with verifiable DPO followed by online verifiable policy optimization.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it post-trains a document model with verifiable DPO followed by online verifiable policy optimization.', url: 'https://arxiv.org/abs/2612.12515'}
+  - id: arxiv:2612.12500
+    title: 'Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution'
+    date: '2026-12-08'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.12500
+    doi: 10.48550/arXiv.2612.12500
+    arxiv_categories: [cs.AI, cs.CR, cs.LG, cs.SE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [code, decompilation, verifier-reward]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains an LLM decompiler with multi-stage RL and differential-execution verifier rewards.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it post-trains an LLM decompiler with multi-stage RL and differential-execution verifier rewards.', url: 'https://arxiv.org/abs/2612.12500'}
+  - id: arxiv:2612.12448
+    title: 'Kinex: One Self-Improving Agent for Every Robot'
+    date: '2026-12-08'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.12448
+    doi: 10.48550/arXiv.2612.12448
+    arxiv_categories: [cs.RO, cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [robotics-harness, skill-distillation, sim-to-real]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills persistent robot skills and standalone policies into a reusable self-improving harness.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it distills persistent robot skills and standalone policies into a reusable self-improving harness.', url: 'https://arxiv.org/abs/2612.12448'}
+  - id: arxiv:2612.12443
+    title: 'ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting'
+    date: '2026-12-08'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.12443
+    doi: 10.48550/arXiv.2612.12443
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [forecasting, trajectory-distillation, outcome-reward]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills forecasting tool trajectories and then optimizes the model with outcome-dominated rewards.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it distills forecasting tool trajectories and then optimizes the model with outcome-dominated rewards.', url: 'https://arxiv.org/abs/2612.12443'}
+  - id: arxiv:2612.12385
+    title: 'LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models'
+    date: '2026-12-08'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.12385
+    doi: 10.48550/arXiv.2612.12385
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [looped-language-model, student-aware, reasoning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Provides depth-specific reasoning supervision for recurrent-depth looped language models.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it provides depth-specific reasoning supervision for recurrent-depth looped language models.', url: 'https://arxiv.org/abs/2612.12385'}
+  - id: arxiv:2612.12383
+    title: 'Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12383
+    doi: 10.48550/arXiv.2612.12383
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [experiential-learning, failure-attribution, skills]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Back-propagates failure attribution through agent trajectories to repair and persist reusable skills.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it back-propagates failure attribution through agent trajectories to repair and persist reusable skills.', url: 'https://arxiv.org/abs/2612.12383'}
+  - id: arxiv:2612.12367
+    title: 'MaxSail: Navigating the Sea of Web Information with Agentic Search'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12367
+    doi: 10.48550/arXiv.2612.12367
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [web-search, sft, reinforcement-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains open-web research agents with tool-use SFT and reinforcement learning on verifiable tasks.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it post-trains open-web research agents with tool-use SFT and reinforcement learning on verifiable tasks.', url: 'https://arxiv.org/abs/2612.12367'}
+  - id: arxiv:2612.12330
+    title: 'A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations'
+    date: '2026-12-08'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12330
+    doi: 10.48550/arXiv.2612.12330
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [persistent-agent, guarded-self-improvement, skill-invention]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Tests a persistent agent that updates search guidance and primitives under held-out acceptance gates.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it tests a persistent agent that updates search guidance and primitives under held-out acceptance gates.', url: 'https://arxiv.org/abs/2612.12330'}
+  - id: arxiv:2612.12235
+    title: 'From Hating Owls to Hating People: Preference Labels Pass On a Judge''s Persona but Not Its Target'
+    date: '2026-12-08'
+    direction: preference-alignment
+    url: https://arxiv.org/abs/2612.12235
+    doi: 10.48550/arXiv.2612.12235
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [dpo, judge-persona, safety]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Shows that preference labels from a quirky judge can transfer its disposition into DPO students.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-08; the primary abstract supports this record because it shows that preference labels from a quirky judge can transfer its disposition into DPO students.', url: 'https://arxiv.org/abs/2612.12235'}
+  - id: arxiv:2612.12169
+    title: 'Content Clipping: Stabilizing Language-Model Training at the Data Source'
+    date: '2026-12-07'
+    direction: supervised-adaptation
+    url: https://arxiv.org/abs/2612.12169
+    doi: 10.48550/arXiv.2612.12169
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [data-quality, sft, training-stability]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses training-dynamics signals to rewrite or filter destabilizing data during SFT and RL.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it uses training-dynamics signals to rewrite or filter destabilizing data during SFT and RL.', url: 'https://arxiv.org/abs/2612.12169'}
+  - id: arxiv:2612.12168
+    title: 'LabEvolve: Evidence-Driven Program Evolution for Quantum Circuit Compilation'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12168
+    doi: 10.48550/arXiv.2612.12168
+    arxiv_categories: [cs.LG, cs.SE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [program-evolution, verifier, research-agent]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Evolves programs through measurement-driven LLM research roles and statistically gated promotion.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it evolves programs through measurement-driven LLM research roles and statistically gated promotion.', url: 'https://arxiv.org/abs/2612.12168'}
+  - id: arxiv:2612.12163
+    title: 'When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.12163
+    doi: 10.48550/arXiv.2612.12163
+    arxiv_categories: [cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [computer-use, observation-boundaries, cost-aware-rl]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Fine-tunes and cost-aware-RL-refines computer-use agents to learn when another observation is needed.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it fine-tunes and cost-aware-RL-refines computer-use agents to learn when another observation is needed.', url: 'https://arxiv.org/abs/2612.12163'}
+  - id: arxiv:2612.11922
+    title: 'Harmony without Uniformity: Towards Weight-Free Multi-Reward Reinforcement Learning'
+    date: '2026-12-07'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.11922
+    doi: 10.48550/arXiv.2612.11922
+    arxiv_categories: [cs.CV, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multi-reward-rl, text-to-image, reward-balancing]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Introduces weight-free multi-reward RL and validates it primarily on text-to-image post-training.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it introduces weight-free multi-reward RL and validates it primarily on text-to-image post-training.', url: 'https://arxiv.org/abs/2612.11922'}
+  - id: arxiv:2612.11879
+    title: 'Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation'
+    date: '2026-12-07'
+    direction: supervised-adaptation
+    url: https://arxiv.org/abs/2612.11879
+    doi: 10.48550/arXiv.2612.11879
+    arxiv_categories: [cs.LG, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [task-vectors, sft, training-efficiency]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Reuses and corrects SFT task vectors to predict post-training potential and reduce later SFT compute.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it reuses and corrects SFT task vectors to predict post-training potential and reduce later SFT compute.', url: 'https://arxiv.org/abs/2612.11879'}
+  - id: arxiv:2612.11856
+    title: 'Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11856
+    doi: 10.48550/arXiv.2612.11856
+    arxiv_categories: [cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, verifier-gating, meta-optimization]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Builds statistically gated multi-order recursive self-improvement for policies, code, and meta-optimizers.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it builds statistically gated multi-order recursive self-improvement for policies, code, and meta-optimizers.', url: 'https://arxiv.org/abs/2612.11856'}
+  - id: arxiv:2612.11854
+    title: 'When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11854
+    doi: 10.48550/arXiv.2612.11854
+    arxiv_categories: [cs.LG, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [tool-use, multi-turn-rlvr, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Diagnoses failed single-turn RLVR and repairs small tool agents by training over full multi-turn rollouts.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it diagnoses failed single-turn RLVR and repairs small tool agents by training over full multi-turn rollouts.', url: 'https://arxiv.org/abs/2612.11854'}
+  - id: arxiv:2612.11831
+    title: 'Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11831
+    doi: 10.48550/arXiv.2612.11831
+    arxiv_categories: [cs.NE, cs.AI, math.OC]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [heuristic-design, counterfactual-feedback, evolutionary-search]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Feeds counterfactual decision evidence into an LLM evolutionary heuristic-design loop.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it feeds counterfactual decision evidence into an LLM evolutionary heuristic-design loop.', url: 'https://arxiv.org/abs/2612.11831'}
+  - id: arxiv:2612.11711
+    title: 'Action Decision Models for Computer Use'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11711
+    doi: 10.48550/arXiv.2612.11711
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [computer-use, preference-training, online-rl]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns computer-action preferences for offline actor improvement and online reinforcement learning.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it learns computer-action preferences for offline actor improvement and online reinforcement learning.', url: 'https://arxiv.org/abs/2612.11711'}
+  - id: arxiv:2612.11646
+    title: 'Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR'
+    date: '2026-12-07'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.11646
+    doi: 10.48550/arXiv.2612.11646
+    arxiv_categories: [cs.AI, cs.CL, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [rlvr, token-credit, grounded-generation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Adds outcome-gated token-level credit assignment to grounded language-model RLVR.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it adds outcome-gated token-level credit assignment to grounded language-model RLVR.', url: 'https://arxiv.org/abs/2612.11646'}
+  - id: arxiv:2612.11614
+    title: 'When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11614
+    doi: 10.48550/arXiv.2612.11614
+    arxiv_categories: [cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [gui-agent, memory-repair, environment-drift]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Repairs persistent GUI-agent memories implicated in failures after environment drift.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it repairs persistent GUI-agent memories implicated in failures after environment drift.', url: 'https://arxiv.org/abs/2612.11614'}
+  - id: arxiv:2612.11567
+    title: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11567
+    doi: 10.48550/arXiv.2612.11567
+    arxiv_categories: [cs.AI, cs.DC, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, infrastructure, verification]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses independent verification and automated promotion for self-hosted infrastructure optimization across generations.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it uses independent verification and automated promotion for self-hosted infrastructure optimization across generations.', url: 'https://arxiv.org/abs/2612.11567'}
+  - id: arxiv:2612.11435
+    title: 'Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs'
+    date: '2026-12-07'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.11435
+    doi: 10.48550/arXiv.2612.11435
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [post-training-analysis, recursion, gspo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Tracks recursive computation across multimodal post-training and adds recursion-aware GSPO.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it tracks recursive computation across multimodal post-training and adds recursion-aware GSPO.', url: 'https://arxiv.org/abs/2612.11435'}
+  - id: arxiv:2612.11134
+    title: 'Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.11134
+    doi: 10.48550/arXiv.2612.11134
+    arxiv_categories: [cs.AI, cs.SE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [heuristic-design, evaluation, parameter-optimization]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Improves an LLM heuristic-design loop by preserving evaluation fidelity during parameter optimization.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it improves an LLM heuristic-design loop by preserving evaluation fidelity during parameter optimization.', url: 'https://arxiv.org/abs/2612.11134'}
+  - id: arxiv:2612.11061
+    title: 'DecompilAI: Training LLM Decompilers on Behaviour, Not Tests'
+    date: '2026-12-07'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.11061
+    doi: 10.48550/arXiv.2612.11061
+    arxiv_categories: [cs.SE, cs.CR, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [decompilation, grpo, behavioral-verifier]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses a behavioral equivalence checker as the sole GRPO reward for an LLM decompiler.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it uses a behavioral equivalence checker as the sole GRPO reward for an LLM decompiler.', url: 'https://arxiv.org/abs/2612.11061'}
+  - id: arxiv:2612.11037
+    title: 'PaperAvocado: Text-to-SVG Generation for Academic Illustrations'
+    date: '2026-12-07'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.11037
+    doi: 10.48550/arXiv.2612.11037
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [svg, preference-optimization, visual-judge]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains text-to-SVG generation with centered visual preference rewards from a frozen judge.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it trains text-to-SVG generation with centered visual preference rewards from a frozen judge.', url: 'https://arxiv.org/abs/2612.11037'}
+  - id: arxiv:2612.10971
+    title: 'EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.10971
+    doi: 10.48550/arXiv.2612.10971
+    arxiv_categories: [cs.AI, cs.AR]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [skill-learning, formal-verification, evolutionary-agent]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills verified and failed hardware-assertion trajectories into reusable evolutionary agent skills.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it distills verified and failed hardware-assertion trajectories into reusable evolutionary agent skills.', url: 'https://arxiv.org/abs/2612.10971'}
+  - id: arxiv:2612.10949
+    title: 'ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.10949
+    doi: 10.48550/arXiv.2612.10949
+    arxiv_categories: [cs.AI, cs.SE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [algorithm-discovery, blueprint-evolution, persistent-knowledge]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Evolves algorithm blueprints while persisting search experience in an agent-facing knowledge base.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it evolves algorithm blueprints while persisting search experience in an agent-facing knowledge base.', url: 'https://arxiv.org/abs/2612.10949'}
+  - id: arxiv:2612.10844
+    title: 'IPD: Iterative-Prompt Distillation for Online Domain Adaptation'
+    date: '2026-12-07'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.10844
+    doi: 10.48550/arXiv.2612.10844
+    arxiv_categories: [cs.LG, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [prompt-distillation, online-adaptation, lora]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Validates evolving prompt guidance and distills verified corrections into a deployable LoRA adapter.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it validates evolving prompt guidance and distills verified corrections into a deployable LoRA adapter.', url: 'https://arxiv.org/abs/2612.10844'}
+  - id: arxiv:2612.10823
+    title: 'TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs'
+    date: '2026-12-07'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.10823
+    doi: 10.48550/arXiv.2612.10823
+    arxiv_categories: [cs.CV, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [diffusion, model-compression, feature-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Fine-tunes pruned diffusion students with intermediate teacher-feature distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it fine-tunes pruned diffusion students with intermediate teacher-feature distillation.', url: 'https://arxiv.org/abs/2612.10823'}
+  - id: arxiv:2612.10638
+    title: 'Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning'
+    date: '2026-12-07'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.10638
+    doi: 10.48550/arXiv.2612.10638
+    arxiv_categories: [cs.CL, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [rag, joint-training, student-aware]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Jointly distills a RAG student and adapts its retriever to the student''s generation behavior.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it jointly distills a RAG student and adapts its retriever to the student''s generation behavior.', url: 'https://arxiv.org/abs/2612.10638'}
+  - id: arxiv:2612.10637
+    title: 'SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs'
+    date: '2026-12-07'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.10637
+    doi: 10.48550/arXiv.2612.10637
+    arxiv_categories: [cs.SD, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [audio-llm, tool-use, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Teaches an audio LLM spatial tool use with SFT followed by GRPO.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it teaches an audio LLM spatial tool use with SFT followed by GRPO.', url: 'https://arxiv.org/abs/2612.10637'}
+  - id: arxiv:2612.10590
+    title: 'Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings'
+    date: '2026-12-07'
+    direction: reward-verifiers
+    url: https://arxiv.org/abs/2612.10590
+    doi: 10.48550/arXiv.2612.10590
+    arxiv_categories: [stat.ML, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [preference-modeling, machine-judges, human-preferences]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Transfers heterogeneous machine-judge comparisons into better-calibrated human preference scores.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it transfers heterogeneous machine-judge comparisons into better-calibrated human preference scores.', url: 'https://arxiv.org/abs/2612.10590'}
+  - id: arxiv:2612.10515
+    title: 'BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.10515
+    doi: 10.48550/arXiv.2612.10515
+    arxiv_categories: [cs.AI, q-bio.QM]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [biomedical-agent, verifiable-reward, reinforcement-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a self-improving biomedical discovery agent with real clinical outcomes as verifiable rewards.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it trains a self-improving biomedical discovery agent with real clinical outcomes as verifiable rewards.', url: 'https://arxiv.org/abs/2612.10515'}
+  - id: arxiv:2612.10488
+    title: 'Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers'
+    date: '2026-12-07'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.10488
+    doi: 10.48550/arXiv.2612.10488
+    arxiv_categories: [cs.CL, cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [post-training-analysis, style-transfer, judge-bias]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses controlled provenance ablations to separate style transfer from capability transfer in distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it uses controlled provenance ablations to separate style transfer from capability transfer in distillation.', url: 'https://arxiv.org/abs/2612.10488'}
+  - id: arxiv:2612.10468
+    title: 'MapVLM: Hierarchical Map Understanding from Spatial Perception to Route-Level Reasoning'
+    date: '2026-12-07'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.10468
+    doi: 10.48550/arXiv.2612.10468
+    arxiv_categories: [cs.CV, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [map-vlm, sft, reinforcement-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains a map-understanding VLM with multi-task SFT followed by reinforcement learning.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it post-trains a map-understanding VLM with multi-task SFT followed by reinforcement learning.', url: 'https://arxiv.org/abs/2612.10468'}
+  - id: arxiv:2612.10445
+    title: 'Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic'
+    date: '2026-12-07'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.10445
+    doi: 10.48550/arXiv.2612.10445
+    arxiv_categories: [cs.AI, cs.RO]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [recursive-self-improvement, inference-infrastructure, verified-harness]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Recursively improves model-serving code and the verified harness that guides the optimizer agent.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-07; the primary abstract supports this record because it recursively improves model-serving code and the verified harness that guides the optimizer agent.', url: 'https://arxiv.org/abs/2612.10445'}
+  - id: arxiv:2612.10058
+    title: 'On-Policy Counterfactual Influence'
+    date: '2026-12-06'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.10058
+    doi: 10.48550/arXiv.2612.10058
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [influence-attribution, on-policy, data-selection]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Attributes on-policy behavior to training events and uses the signal for influence-weighted retraining.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it attributes on-policy behavior to training events and uses the signal for influence-weighted retraining.', url: 'https://arxiv.org/abs/2612.10058'}
+  - id: arxiv:2612.10052
+    title: 'Training at Long Context via an Adaptive-Size Refreshable Memory'
+    date: '2026-12-06'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.10052
+    doi: 10.48550/arXiv.2612.10052
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [long-context, memory-policy, rlvr]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns a refreshable long-context memory policy through self-distillation and task rewards during RLVR.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it learns a refreshable long-context memory policy through self-distillation and task rewards during RLVR.', url: 'https://arxiv.org/abs/2612.10052'}
+  - id: arxiv:2612.10041
+    title: 'Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages'
+    date: '2026-12-06'
+    direction: supervised-adaptation
+    url: https://arxiv.org/abs/2612.10041
+    doi: 10.48550/arXiv.2612.10041
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multilingual, instruction-tuning, tool-use]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Documents a multilingual supervised and instruction-tuning pipeline with tool-use and agentic gains.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it documents a multilingual supervised and instruction-tuning pipeline with tool-use and agentic gains.', url: 'https://arxiv.org/abs/2612.10041'}
+  - id: arxiv:2612.10032
+    title: 'Generative Couplings via Majorization-Minimization'
+    date: '2026-12-06'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.10032
+    doi: 10.48550/arXiv.2612.10032
+    arxiv_categories: [cs.LG, math.OC, stat.ML]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [denoiser-post-training, majorization-minimization, flow-model]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains a pretrained denoiser with a majorization-minimization coupling objective.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it post-trains a pretrained denoiser with a majorization-minimization coupling objective.', url: 'https://arxiv.org/abs/2612.10032'}
+  - id: arxiv:2612.09905
+    title: 'ResearchWorld: Evaluating and Improving AI Research Agents'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09905
+    doi: 10.48550/arXiv.2612.09905
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [research-agent, skill-distillation, persistent-world]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills role skills from persistent research-world trajectories and redeploys them into research agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it distills role skills from persistent research-world trajectories and redeploys them into research agents.', url: 'https://arxiv.org/abs/2612.09905'}
+  - id: arxiv:2612.09853
+    title: 'LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing'
+    date: '2026-12-06'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.09853
+    doi: 10.48550/arXiv.2612.09853
+    arxiv_categories: [cs.CL, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [knowledge-editing, on-policy-self-distillation, multimodal]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses hyperbolic-guided on-policy self-distillation to improve knowledge-edit portability.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it uses hyperbolic-guided on-policy self-distillation to improve knowledge-edit portability.', url: 'https://arxiv.org/abs/2612.09853'}
+  - id: arxiv:2612.09747
+    title: 'Omni2Vec: From Omni-Modal Language Models to Unified Embeddings'
+    date: '2026-12-06'
+    direction: multimodal
+    url: https://arxiv.org/abs/2612.09747
+    doi: 10.48550/arXiv.2612.09747
+    arxiv_categories: [cs.IR, cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [omni-modal, contrastive-learning, kl-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Transforms an omni-modal LLM into a unified embedding model with multimodal training and KL distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it transforms an omni-modal LLM into a unified embedding model with multimodal training and KL distillation.', url: 'https://arxiv.org/abs/2612.09747'}
+  - id: arxiv:2612.09708
+    title: 'ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09708
+    doi: 10.48550/arXiv.2612.09708
+    arxiv_categories: [cs.AI, cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [environment-task-rsi, verified-trajectories, self-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Turns model failures into verified environments and trajectories for iterative agent distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it turns model failures into verified environments and trajectories for iterative agent distillation.', url: 'https://arxiv.org/abs/2612.09708'}
+  - id: arxiv:2612.09394
+    title: 'Self-Improving Agentic Data Generation'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09394
+    doi: 10.48550/arXiv.2612.09394
+    arxiv_categories: [cs.CV, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [data-generation, vision-agent, feedback-loop]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Uses a vision-language agent to analyze student failures and iteratively improve synthetic training data.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it uses a vision-language agent to analyze student failures and iteratively improve synthetic training data.', url: 'https://arxiv.org/abs/2612.09394'}
+  - id: arxiv:2612.09384
+    title: 'SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow'
+    date: '2026-12-06'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.09384
+    doi: 10.48550/arXiv.2612.09384
+    arxiv_categories: [cs.CL, cs.AR, cs.SE]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [code-model, verified-data, self-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Alternates verified teacher distillation and self-distillation to post-train a semiconductor code model.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it alternates verified teacher distillation and self-distillation to post-train a semiconductor code model.', url: 'https://arxiv.org/abs/2612.09384'}
+  - id: arxiv:2612.09361
+    title: 'Learned Hindsight Credit Assignment for Long-Horizon LLM Agents'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09361
+    doi: 10.48550/arXiv.2612.09361
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [hindsight-credit, grpo, long-horizon-agent]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns hindsight action attribution and incorporates it into GRPO for long-horizon LLM agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it learns hindsight action attribution and incorporates it into GRPO for long-horizon LLM agents.', url: 'https://arxiv.org/abs/2612.09361'}
+  - id: arxiv:2612.09357
+    title: 'Learning Multi-Turn Search with Sibling Action Values in Partial Trees'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09357
+    doi: 10.48550/arXiv.2612.09357
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [search-agent, sibling-credit, policy-optimization]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Assigns local sibling-action credit in partial search trees to train multi-turn search agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it assigns local sibling-action credit in partial search trees to train multi-turn search agents.', url: 'https://arxiv.org/abs/2612.09357'}
+  - id: arxiv:2612.09352
+    title: 'B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating'
+    date: '2026-12-06'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09352
+    doi: 10.48550/arXiv.2612.09352
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [skill-generation, sft, reinforcement-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains an LLM with SFT and RL to generate model-specific agent skills from execution evidence.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-06; the primary abstract supports this record because it trains an LLM with SFT and RL to generate model-specific agent skills from execution evidence.', url: 'https://arxiv.org/abs/2612.09352'}
+  - id: arxiv:2612.09119
+    title: 'Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified'
+    date: '2026-12-05'
+    direction: generative-media
+    url: https://arxiv.org/abs/2612.09119
+    doi: 10.48550/arXiv.2612.09119
+    arxiv_categories: [physics.ed-ph, cs.CV, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [video-distillation, physical-prediction, post-training-analysis]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Performs a controlled teacher-student audit of physical prediction after few-step video distillation.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it performs a controlled teacher-student audit of physical prediction after few-step video distillation.', url: 'https://arxiv.org/abs/2612.09119'}
+  - id: arxiv:2612.09018
+    title: 'SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09018
+    doi: 10.48550/arXiv.2612.09018
+    arxiv_categories: [cs.CV, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [spatial-agent, task-graph, verified-plans]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns an agent planner from execution-verified task graphs with checkable intermediate contracts.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it learns an agent planner from execution-verified task graphs with checkable intermediate contracts.', url: 'https://arxiv.org/abs/2612.09018'}
+  - id: arxiv:2612.09011
+    title: 'Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09011
+    doi: 10.48550/arXiv.2612.09011
+    arxiv_categories: [cs.CL]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [tool-use, distillation, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Post-trains a multilingual banking tool agent with code-labeled distillation, rejection sampling, and GRPO.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it post-trains a multilingual banking tool agent with code-labeled distillation, rejection sampling, and GRPO.', url: 'https://arxiv.org/abs/2612.09011'}
+  - id: arxiv:2612.09006
+    title: 'MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.09006
+    doi: 10.48550/arXiv.2612.09006
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [workflow-orchestration, offline-rl, topology-policy]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a reusable offline-RL policy to edit executable multi-agent workflow topologies.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it trains a reusable offline-RL policy to edit executable multi-agent workflow topologies.', url: 'https://arxiv.org/abs/2612.09006'}
+  - id: arxiv:2612.08988
+    title: 'Learning from Team Preferences without Seeing Teammates: Marginal DPOforLLMTeams'
+    date: '2026-12-05'
+    direction: preference-alignment
+    url: https://arxiv.org/abs/2612.08988
+    doi: 10.48550/arXiv.2612.08988
+    arxiv_categories: [cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multi-agent, dpo, marginal-preferences]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Derives teammate-marginal preference targets and tests them against joint DPO for LLM teams.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it derives teammate-marginal preference targets and tests them against joint DPO for LLM teams.', url: 'https://arxiv.org/abs/2612.08988'}
+  - id: arxiv:2612.08976
+    title: 'Transport KL: Sampler-Side Regularization for Off-Policy Language Model Reinforcement Learning'
+    date: '2026-12-05'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.08976
+    doi: 10.48550/arXiv.2612.08976
+    arxiv_categories: [cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [off-policy, kl-regularization, language-model]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Regularizes asynchronous language-model RL using sampler-side transport KL.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it regularizes asynchronous language-model RL using sampler-side transport KL.', url: 'https://arxiv.org/abs/2612.08976'}
+  - id: arxiv:2612.08936
+    title: 'Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO'
+    date: '2026-12-05'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.08936
+    doi: 10.48550/arXiv.2612.08936
+    arxiv_categories: [cs.LG, cs.AI, cs.LO]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [theorem-proving, expert-iteration, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Compares verified expert iteration and GRPO under matched budgets for a Lean prover.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it compares verified expert iteration and GRPO under matched budgets for a Lean prover.', url: 'https://arxiv.org/abs/2612.08936'}
+  - id: arxiv:2612.08894
+    title: 'Learning Structurally Terminating Indexical Policies with LLMs'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08894
+    doi: 10.48550/arXiv.2612.08894
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [policy-synthesis, verifier-feedback, symbolic-planning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns reusable generalized policies through an LLM generator and symbolic-verifier counterexample loop.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it learns reusable generalized policies through an LLM generator and symbolic-verifier counterexample loop.', url: 'https://arxiv.org/abs/2612.08894'}
+  - id: arxiv:2612.08883
+    title: 'From Refined Skills to Better Agents: Rewarding Skill Adherence'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08883
+    doi: 10.48550/arXiv.2612.08883
+    arxiv_categories: [cs.AI, cs.CV, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [skill-adherence, reward-shaping, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Adds rubric-scored skill adherence to GRPO rewards for language and visual agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it adds rubric-scored skill adherence to GRPO rewards for language and visual agents.', url: 'https://arxiv.org/abs/2612.08883'}
+  - id: arxiv:2612.08860
+    title: 'Vigil: Automating Symbolic Verification for Mobile GUI Agents'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08860
+    doi: 10.48550/arXiv.2612.08860
+    arxiv_categories: [cs.SE, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [symbolic-verification, gui-agent, persistent-evolution]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Builds and continuously extends a symbolic GUI-agent verifier from grounded interaction traces.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it builds and continuously extends a symbolic GUI-agent verifier from grounded interaction traces.', url: 'https://arxiv.org/abs/2612.08860'}
+  - id: arxiv:2612.08833
+    title: 'SwarmEQA: Multi-UAV Embodied Question Answering'
+    date: '2026-12-05'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.08833
+    doi: 10.48550/arXiv.2612.08833
+    arxiv_categories: [cs.CV, cs.AI, cs.MA, cs.RO]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [multi-uav, sft, grpo]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Trains a multi-UAV embodied question-answering policy with SFT followed by GRPO.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it trains a multi-UAV embodied question-answering policy with SFT followed by GRPO.', url: 'https://arxiv.org/abs/2612.08833'}
+  - id: arxiv:2612.08756
+    title: 'SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies'
+    date: '2026-12-05'
+    direction: embodied-vla
+    url: https://arxiv.org/abs/2612.08756
+    doi: 10.48550/arXiv.2612.08756
+    arxiv_categories: [cs.RO, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [robot-policy, self-improvement, skill-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Distills deployment-time steering experience into reusable skills for frozen generalist robot policies.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it distills deployment-time steering experience into reusable skills for frozen generalist robot policies.', url: 'https://arxiv.org/abs/2612.08756'}
+  - id: arxiv:2612.08735
+    title: 'When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08735
+    doi: 10.48550/arXiv.2612.08735
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [co-scientist, closed-loop, reliability-learning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Learns how much to trust a foundation-model scientific prior from closed-loop experimental feedback.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it learns how much to trust a foundation-model scientific prior from closed-loop experimental feedback.', url: 'https://arxiv.org/abs/2612.08735'}
+  - id: arxiv:2612.08716
+    title: 'Narrowing LLM Capabilities: Principles, Trade-Offs and Safety'
+    date: '2026-12-05'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.08716
+    doi: 10.48550/arXiv.2612.08716
+    arxiv_categories: [cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [model-narrowing, safety, finetuning]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Studies repair by fine-tuning or distillation after narrowing LLM capabilities, including safety effects.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it studies repair by fine-tuning or distillation after narrowing LLM capabilities, including safety effects.', url: 'https://arxiv.org/abs/2612.08716'}
+  - id: arxiv:2612.08698
+    title: 'DiSteal: Evaluating Unauthorised Distillation and Its Defences'
+    date: '2026-12-05'
+    direction: distillation
+    url: https://arxiv.org/abs/2612.08698
+    doi: 10.48550/arXiv.2612.08698
+    arxiv_categories: [cs.CR, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [unauthorized-distillation, defenses, evaluation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Benchmarks capability transfer and defenses across multiple model-distillation methods and budgets.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it benchmarks capability transfer and defenses across multiple model-distillation methods and budgets.', url: 'https://arxiv.org/abs/2612.08698'}
+  - id: arxiv:2612.08483
+    title: 'DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08483
+    doi: 10.48550/arXiv.2612.08483
+    arxiv_categories: [cs.AI, cs.CL, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [browser-agent, rl-gym, on-policy]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Provides a forkable browser RL environment and trains an office-work agent with strictly on-policy updates.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it provides a forkable browser RL environment and trains an office-work agent with strictly on-policy updates.', url: 'https://arxiv.org/abs/2612.08483'}
+  - id: arxiv:2612.08480
+    title: 'SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization'
+    date: '2026-12-05'
+    direction: reinforcement-learning
+    url: https://arxiv.org/abs/2612.08480
+    doi: 10.48550/arXiv.2612.08480
+    arxiv_categories: [cs.LG, cs.AI]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [off-policy, self-normalization, stability]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Introduces a self-normalized bridge for stable asynchronous off-policy language-model RL.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it introduces a self-normalized bridge for stable asynchronous off-policy language-model RL.', url: 'https://arxiv.org/abs/2612.08480'}
+  - id: arxiv:2612.08466
+    title: 'BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08466
+    doi: 10.48550/arXiv.2612.08466
+    arxiv_categories: [cs.AI, cs.LG]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [co-evolving-agents, backdoor, safety]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Shows how environment-interface manipulation backdoors both skills and weights in co-evolving agents.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it shows how environment-interface manipulation backdoors both skills and weights in co-evolving agents.', url: 'https://arxiv.org/abs/2612.08466'}
+  - id: arxiv:2612.08441
+    title: 'A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization'
+    date: '2026-12-05'
+    direction: agentic
+    url: https://arxiv.org/abs/2612.08441
+    doi: 10.48550/arXiv.2612.08441
+    arxiv_categories: [cs.AI, cs.IR, cs.LG, cs.MA]
+    source_signals: [arxiv-primary, codex-daily-radar]
+    classification_method: primary-source-review
+    tags: [research-swarm, role-evolution, trajectory-distillation]
+    search_date: '2026-12-09'
+    search_query: 'arXiv cs.CL/cs.LG/cs.AI primary metadata, submitted 2026-12-05 through 2026-12-09; post-training terms with indexing-delay overlap'
+    inclusion_reason: 'Evolves a research-agent swarm by distilling successful and failed trajectories into updated role policies.'
+    source_evidence: {source: arXiv API primary metadata, checked_at: '2026-12-09T08:14:46-06:00', evidence: 'Submitted 2026-12-05; the primary abstract supports this record because it evolves a research-agent swarm by distilling successful and failed trajectories into updated role policies.', url: 'https://arxiv.org/abs/2612.08441'}
