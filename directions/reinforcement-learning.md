@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**889 papers**: 4 curated and 885 academic discovery candidates.
+**892 papers**: 4 curated and 888 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐24 · [Nov](#2026-11) ◐22 · [Oct](#2026-10) ✓97 · [Sep](#2026-09) ✓13 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓81 · [Apr](#2026-04) ✓31 · [Mar](#2026-03) ✓47 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐27 · [Nov](#2026-11) ◐22 · [Oct](#2026-10) ✓97 · [Sep](#2026-09) ✓13 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓81 · [Apr](#2026-04) ✓31 · [Mar](#2026-03) ✓47 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓50 · [Nov](#2025-11) ✓43 · [Oct](#2025-10) ✓65 · [Sep](#2025-09) ✓32 · [Aug](#2025-08) ✓47 · [Jul](#2025-07) ✓43 · [Jun](#2025-06) ✓38 · [May](#2025-05) ✓44 · [Apr](#2025-04) ✓29 · [Mar](#2025-03) ✓18 · [Feb](#2025-02) ✓11 · [Jan](#2025-01) ✓2
 - [2024](#2024) — [Dec](#2024-12) ✓1 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓1 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓0 · [Jul](#2024-07) ✓1 · [Jun](#2024-06) ✓2 · [May](#2024-05) ✓1 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓0 · [Feb](#2024-02) ✓2 · [Jan](#2024-01) ✓1
 - [2017](#2017) — [Jul](#2017-07) ◐1
@@ -26,6 +26,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design](https://arxiv.org/abs/2612.15018)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning](https://arxiv.org/abs/2612.14890)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
 
 - 🔎 **[LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution](https://arxiv.org/abs/2612.13521)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -43,6 +53,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Authors: metadata pending
 
 - 🔎 **[ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting](https://arxiv.org/abs/2612.12443)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR](https://arxiv.org/abs/2612.14065)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
