@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**575 papers**: 25 curated and 550 academic discovery candidates.
+**583 papers**: 25 curated and 558 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐37 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
+- [2026](#2026) — [Dec](#2026-12) ◐45 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
 - [2025](#2025) — [Dec](#2025-12) ✓4 · [Nov](#2025-11) ✓6 · [Oct](#2025-10) ✓6 · [Sep](#2025-09) ✓3 · [Aug](#2025-08) ✓6 · [Jul](#2025-07) ✓5 · [Jun](#2025-06) ✓3 · [May](#2025-05) ✓4 · [Apr](#2025-04) ✓2 · [Mar](#2025-03) ✓4 · [Feb](#2025-02) ✓5 · [Jan](#2025-01) ✓0
 - [2024](#2024) — [Dec](#2024-12) ✓3 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓3 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓1 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓0 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓3 · [Feb](#2024-02) ✓1 · [Jan](#2024-01) ✓1
 
@@ -25,6 +25,41 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[When Logits Lie: Attacking and Defending Federated LLM Distillation](https://arxiv.org/abs/2612.15974)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](https://arxiv.org/abs/2612.15943)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
 
 - 🔎 **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://arxiv.org/abs/2612.15491)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -52,6 +87,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Authors: metadata pending
 
 - 🔎 **[CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation](https://arxiv.org/abs/2612.14442)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: metadata pending
+
+- 🔎 **[Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training](https://arxiv.org/abs/2612.15723)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending

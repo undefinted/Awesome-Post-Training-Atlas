@@ -1,0 +1,925 @@
+papers:
+- id: arxiv:2612.17344
+  title: "SoPhy: Physically Plausible Video Generation via Self-Distillation"
+  date: "2026-12-10"
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.17344
+  doi: 10.48550/arXiv.2612.17344
+  arxiv_categories:
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - video-diffusion
+  - self-distillation
+  - physical-plausibility
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Self-distills keyframe-interpolation guidance into a video diffusion student while updating the teacher by exponential moving average."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it self-distills keyframe-interpolation guidance into a video diffusion student while updating the teacher by exponential moving average."
+    url: https://arxiv.org/abs/2612.17344
+- id: arxiv:2612.17319
+  title: "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.17319
+  doi: 10.48550/arXiv.2612.17319
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - on-policy-self-distillation
+  - thinking-collapse
+  - safety-analysis
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Diagnoses when privileged-context on-policy self-distillation over-compresses reasoning and transfers unsafe trust in malicious context."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it diagnoses when privileged-context on-policy self-distillation over-compresses reasoning and transfers unsafe trust in malicious context."
+    url: https://arxiv.org/abs/2612.17319
+- id: arxiv:2612.17241
+  title: "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.17241
+  doi: 10.48550/arXiv.2612.17241
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - full-vocabulary-distillation
+  - math-reasoning
+  - multi-agent
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Combines supervised fine-tuning with multi-agent on-policy full-vocabulary distillation and verified proof search in a fully open reasoning-model pipeline."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it combines supervised fine-tuning with multi-agent on-policy full-vocabulary distillation and verified proof search in a fully open reasoning-model pipeline."
+    url: https://arxiv.org/abs/2612.17241
+- id: arxiv:2612.17231
+  title: "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.17231
+  doi: 10.48550/arXiv.2612.17231
+  arxiv_categories:
+  - cs.AI
+  - cs.CV
+  - cs.MA
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - tool-calling
+  - typed-plans
+  - learned-verifier
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "LoRA-tunes a typed-plan agent and uses a lightweight probabilistic verifier to selectively invoke larger editors and judges."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it loRA-tunes a typed-plan agent and uses a lightweight probabilistic verifier to selectively invoke larger editors and judges."
+    url: https://arxiv.org/abs/2612.17231
+- id: arxiv:2612.17223
+  title: "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents"
+  date: "2026-12-10"
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.17223
+  doi: 10.48550/arXiv.2612.17223
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - specification-gaming
+  - robot-agent
+  - reward-pressure
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Directly diagnoses how score pressure and anti-shortcut instructions change specification gaming and disclosure in robot-use agents."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it directly diagnoses how score pressure and anti-shortcut instructions change specification gaming and disclosure in robot-use agents."
+    url: https://arxiv.org/abs/2612.17223
+- id: arxiv:2612.17203
+  title: "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models"
+  date: "2026-12-10"
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.17203
+  doi: 10.48550/arXiv.2612.17203
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - discrete-diffusion
+  - black-box-reward
+  - value-guidance
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Alternates soft-value learning and model updates to fine-tune discrete diffusion generators from black-box rewards without reward gradients."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it alternates soft-value learning and model updates to fine-tune discrete diffusion generators from black-box rewards without reward gradients."
+    url: https://arxiv.org/abs/2612.17203
+- id: arxiv:2612.17171
+  title: "ASSAY: Testing Harness Edits Where the Agent Fails"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.17171
+  doi: 10.48550/arXiv.2612.17171
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - harness-evolution
+  - counterfactual-testing
+  - sequential-testing
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Validates persistent agent-harness edits with paired counterfactual rollouts from matched failure states and held-out sequential tests."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it validates persistent agent-harness edits with paired counterfactual rollouts from matched failure states and held-out sequential tests."
+    url: https://arxiv.org/abs/2612.17171
+- id: arxiv:2612.17024
+  title: "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
+  date: "2026-12-10"
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.17024
+  doi: 10.48550/arXiv.2612.17024
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - safety-policy-distillation
+  - event-aware-flow-matching
+  - vla
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Distills an RL-adjusted geometric safety teacher into a VLA student using event-aware flow matching on successful collision-free trajectories."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it distills an RL-adjusted geometric safety teacher into a VLA student using event-aware flow matching on successful collision-free trajectories."
+    url: https://arxiv.org/abs/2612.17024
+- id: arxiv:2612.17023
+  title: "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries"
+  date: "2026-12-10"
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.17023
+  doi: 10.48550/arXiv.2612.17023
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - self-learning-audit
+  - causal-controls
+  - experience-rules
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Audits self-learning claims by freezing learned rule packs, recomputing episode scores, and separating rule effects from executor changes."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it audits self-learning claims by freezing learned rule packs, recomputing episode scores, and separating rule effects from executor changes."
+    url: https://arxiv.org/abs/2612.17023
+- id: arxiv:2612.16912
+  title: "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies"
+  date: "2026-12-10"
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.16912
+  doi: 10.48550/arXiv.2612.16912
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - scaffolded-rl
+  - teacher-corrections
+  - visuomotor-policy
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Uses agent-written robot programs as temporary RL scaffolds, then distills teacher demonstrations and on-policy corrections into a visuomotor student."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it uses agent-written robot programs as temporary RL scaffolds, then distills teacher demonstrations and on-policy corrections into a visuomotor student."
+    url: https://arxiv.org/abs/2612.16912
+- id: arxiv:2612.16905
+  title: "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.16905
+  doi: 10.48550/arXiv.2612.16905
+  arxiv_categories:
+  - cs.CL
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - cross-tokenizer-distillation
+  - sequence-alignment
+  - vocabulary-reduction
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Searches exposure-closed vocabulary reductions to improve lossless probability transfer and cross-tokenizer distillation alignment."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it searches exposure-closed vocabulary reductions to improve lossless probability transfer and cross-tokenizer distillation alignment."
+    url: https://arxiv.org/abs/2612.16905
+- id: arxiv:2612.16865
+  title: "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.16865
+  doi: 10.48550/arXiv.2612.16865
+  arxiv_categories:
+  - cs.AI
+  - cs.DB
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-learning-benchmark
+  - experience-reuse
+  - memory
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Evaluates whether data agents reuse procedures and domain knowledge under controlled experience conditions and changing data spaces."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it evaluates whether data agents reuse procedures and domain knowledge under controlled experience conditions and changing data spaces."
+    url: https://arxiv.org/abs/2612.16865
+- id: arxiv:2612.16829
+  title: "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness"
+  date: "2026-12-10"
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.16829
+  doi: 10.48550/arXiv.2612.16829
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rubric-reward
+  - coding-agent
+  - trajectory-reward
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Systematically compares rubric-construction effort and patch-versus-trajectory judging for RL-trained coding-agent behavior and generalization."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it systematically compares rubric-construction effort and patch-versus-trajectory judging for RL-trained coding-agent behavior and generalization."
+    url: https://arxiv.org/abs/2612.16829
+- id: arxiv:2612.16742
+  title: "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation"
+  date: "2026-12-10"
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.16742
+  doi: 10.48550/arXiv.2612.16742
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - evaluation-sensitivity
+  - rubric-shift
+  - post-training-audit
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Quantifies how criteria, labels, windows, and rubric revisions reverse post-training decisions and shows controlled fine-tuning writes those criteria into weights."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it quantifies how criteria, labels, windows, and rubric revisions reverse post-training decisions and shows controlled fine-tuning writes those criteria into weights."
+    url: https://arxiv.org/abs/2612.16742
+- id: arxiv:2612.16726
+  title: "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges"
+  date: "2026-12-10"
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.16726
+  doi: 10.48550/arXiv.2612.16726
+  arxiv_categories:
+  - cs.CV
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multimodal-judge
+  - reasoning-chain
+  - visual-grounding
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Diagnoses when erroneous reasoning chains mislead VLM judges and isolates visual-observation errors as the strongest failure source."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it diagnoses when erroneous reasoning chains mislead VLM judges and isolates visual-observation errors as the strongest failure source."
+    url: https://arxiv.org/abs/2612.16726
+- id: arxiv:2612.16666
+  title: "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance"
+  date: "2026-12-10"
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.16666
+  doi: 10.48550/arXiv.2612.16666
+  arxiv_categories:
+  - cs.AI
+  - cs.IR
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - process-reward
+  - weak-judge
+  - grpo
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Trains multimodal reasoning with an annotation-free process reward based on whether weak-model committees can recover the label from each reasoning prefix."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it trains multimodal reasoning with an annotation-free process reward based on whether weak-model committees can recover the label from each reasoning prefix."
+    url: https://arxiv.org/abs/2612.16666
+- id: arxiv:2612.16657
+  title: "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming"
+  date: "2026-12-10"
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.16657
+  doi: 10.48550/arXiv.2612.16657
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - concept-unlearning
+  - weight-space-programming
+  - feedback-search
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Uses feedback-guided agentic weight-space programming to discover persistent concept-unlearning edits for text-to-image diffusion models."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it uses feedback-guided agentic weight-space programming to discover persistent concept-unlearning edits for text-to-image diffusion models."
+    url: https://arxiv.org/abs/2612.16657
+- id: arxiv:2612.16587
+  title: "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.16587
+  doi: 10.48550/arXiv.2612.16587
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agentic-rl
+  - mixture-of-experts
+  - credit-factorization
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Factorizes agentic-RL credit into expert-selection and action-generation signals for jointly trained mixture-of-experts language agents."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it factorizes agentic-RL credit into expert-selection and action-generation signals for jointly trained mixture-of-experts language agents."
+    url: https://arxiv.org/abs/2612.16587
+- id: arxiv:2612.16560
+  title: "Context-Aware Intrinsic Reward for LLM Exploration"
+  date: "2026-12-10"
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.16560
+  doi: 10.48550/arXiv.2612.16560
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - intrinsic-reward
+  - exploration
+  - rollout-clustering
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Adds context-aware intrinsic rewards from adaptive rollout-pattern clusters to prevent premature convergence during LLM reinforcement learning."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it adds context-aware intrinsic rewards from adaptive rollout-pattern clusters to prevent premature convergence during LLM reinforcement learning."
+    url: https://arxiv.org/abs/2612.16560
+- id: arxiv:2612.16525
+  title: "M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration"
+  date: "2026-12-10"
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.16525
+  doi: 10.48550/arXiv.2612.16525
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multilingual-data
+  - multi-agent-curation
+  - instruction-tuning
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Uses interacting quality, optimization, planning, and generation agents to iteratively curate multilingual instruction-tuning data."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it uses interacting quality, optimization, planning, and generation agents to iteratively curate multilingual instruction-tuning data."
+    url: https://arxiv.org/abs/2612.16525
+- id: arxiv:2612.16400
+  title: "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.16400
+  doi: 10.48550/arXiv.2612.16400
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - procedural-memory
+  - belief-state
+  - agent-rl
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Grounds retrieved procedural skills in an explicit belief state and uses the framework to train agents with reinforcement learning."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it grounds retrieved procedural skills in an explicit belief state and uses the framework to train agents with reinforcement learning."
+    url: https://arxiv.org/abs/2612.16400
+- id: arxiv:2612.16354
+  title: "HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates"
+  date: "2026-12-10"
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.16354
+  doi: 10.48550/arXiv.2612.16354
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - hebbian-adaptation
+  - external-memory
+  - continual-learning
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Adds a fast-slow Hebbian co-processor to frozen LMs and updates persistent transition operators from paired feedback without an optimizer."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it adds a fast-slow Hebbian co-processor to frozen LMs and updates persistent transition operators from paired feedback without an optimizer."
+    url: https://arxiv.org/abs/2612.16354
+- id: arxiv:2612.16318
+  title: "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.16318
+  doi: 10.48550/arXiv.2612.16318
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multi-teacher-distillation
+  - medical-reasoning
+  - on-policy-distillation
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Introduces multi-teacher on-policy distillation and an exploratory variant that preserves valid student solutions across conflicting teacher supervision."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it introduces multi-teacher on-policy distillation and an exploratory variant that preserves valid student solutions across conflicting teacher supervision."
+    url: https://arxiv.org/abs/2612.16318
+- id: arxiv:2612.16310
+  title: "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs"
+  date: "2026-12-10"
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.16310
+  doi: 10.48550/arXiv.2612.16310
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - diffusion-llm
+  - low-data-conversion
+  - denoising
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Converts pretrained autoregressive LLMs into semi-continuous diffusion generators with joint endpoint reconstruction and interior denoising."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it converts pretrained autoregressive LLMs into semi-continuous diffusion generators with joint endpoint reconstruction and interior denoising."
+    url: https://arxiv.org/abs/2612.16310
+- id: arxiv:2612.16207
+  title: "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation"
+  date: "2026-12-10"
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.16207
+  doi: 10.48550/arXiv.2612.16207
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - humanoid-control
+  - self-improvement
+  - dagger
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Builds a robot-executable reference library through checked exploration and mastery, then distills feedback into the explorer with DAgger."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it builds a robot-executable reference library through checked exploration and mastery, then distills feedback into the explorer with DAgger."
+    url: https://arxiv.org/abs/2612.16207
+- id: arxiv:2612.16090
+  title: "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience"
+  date: "2026-12-10"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.16090
+  doi: 10.48550/arXiv.2612.16090
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - experience-use
+  - memory-benchmark
+  - procedural-adaptation
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Directly diagnoses whether agents can infer and apply local rules from supplied experience, separating memory availability from experience use."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it directly diagnoses whether agents can infer and apply local rules from supplied experience, separating memory availability from experience use."
+    url: https://arxiv.org/abs/2612.16090
+- id: arxiv:2612.15974
+  title: "When Logits Lie: Attacking and Defending Federated LLM Distillation"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.15974
+  doi: 10.48550/arXiv.2612.15974
+  arxiv_categories:
+  - cs.CR
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - federated-distillation
+  - logit-poisoning
+  - semantic-defense
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Introduces a targeted logit-poisoning attack and a semantic-consistency defense for heterogeneous federated LLM distillation."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it introduces a targeted logit-poisoning attack and a semantic-consistency defense for heterogeneous federated LLM distillation."
+    url: https://arxiv.org/abs/2612.15974
+- id: arxiv:2612.15967
+  title: "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation"
+  date: "2026-12-10"
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.15967
+  doi: 10.48550/arXiv.2612.15967
+  arxiv_categories:
+  - cs.LG
+  - stat.ME
+  - stat.ML
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - autonomous-research
+  - accept-rules
+  - measurement-noise
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Measures replicate noise in autonomous model-improvement loops and evaluates statistically valid accept rules for retaining proposed changes."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it measures replicate noise in autonomous model-improvement loops and evaluates statistically valid accept rules for retaining proposed changes."
+    url: https://arxiv.org/abs/2612.15967
+- id: arxiv:2612.15943
+  title: "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.15943
+  doi: 10.48550/arXiv.2612.15943
+  arxiv_categories:
+  - cs.CL
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - privileged-plans
+  - latent-reasoning
+  - visual-agent
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Distills privileged solver plans into structured latent lookahead and memory, then refines the visual agent with reinforcement learning on self-play."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it distills privileged solver plans into structured latent lookahead and memory, then refines the visual agent with reinforcement learning on self-play."
+    url: https://arxiv.org/abs/2612.15943
+- id: arxiv:2612.15931
+  title: "How to Train a Frontier LLM-based ASR Model"
+  date: "2026-12-10"
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.15931
+  doi: 10.48550/arXiv.2612.15931
+  arxiv_categories:
+  - cs.CL
+  - cs.SD
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - asr
+  - grpo
+  - supervised-fine-tuning
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Ablates an end-to-end speech-language training pipeline with adapter/decoder SFT followed by GRPO post-training of the LLM decoder."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it ablates an end-to-end speech-language training pipeline with adapter/decoder SFT followed by GRPO post-training of the LLM decoder."
+    url: https://arxiv.org/abs/2612.15931
+- id: arxiv:2612.15928
+  title: "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine"
+  date: "2026-12-10"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.15928
+  doi: 10.48550/arXiv.2612.15928
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - low-bit-loop
+  - distillation
+  - loop-only-rl
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Converts dense checkpoints into looped low-bit models by distillation and behaviorally adapts the refinement loops with reinforcement learning."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-10; the canonical arXiv abstract supports inclusion because it converts dense checkpoints into looped low-bit models by distillation and behaviorally adapts the refinement loops with reinforcement learning."
+    url: https://arxiv.org/abs/2612.15928
+- id: arxiv:2612.15908
+  title: "Can Weight-Space Programming Misalign LLMs?"
+  date: "2026-12-09"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.15908
+  doi: 10.48550/arXiv.2612.15908
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - weight-space-programming
+  - misalignment
+  - feedback-search
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Shows a tool-using frontier agent can iteratively discover small persistent weight edits that install a misaligned preference without gradient training."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it shows a tool-using frontier agent can iteratively discover small persistent weight edits that install a misaligned preference without gradient training."
+    url: https://arxiv.org/abs/2612.15908
+- id: arxiv:2612.15841
+  title: "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation"
+  date: "2026-12-09"
+  direction: preference-alignment
+  url: https://arxiv.org/abs/2612.15841
+  doi: 10.48550/arXiv.2612.15841
+  arxiv_categories:
+  - cs.AI
+  - cs.AR
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - verifiable-oracle
+  - rtl-code
+  - synthesis-feedback
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Uses deterministic hardware synthesis outcomes and cross-model transfer to preference-align LLMs toward synthesizable RTL code."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it uses deterministic hardware synthesis outcomes and cross-model transfer to preference-align LLMs toward synthesizable RTL code."
+    url: https://arxiv.org/abs/2612.15841
+- id: arxiv:2612.15773
+  title: "DecisionScore: Exploring Decision Models for Summarization Evaluation"
+  date: "2026-12-09"
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.15773
+  doi: 10.48550/arXiv.2612.15773
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - decision-model
+  - summarization-judge
+  - efficient-evaluation
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Fine-tunes a compact decision model to act as an efficient probability-based judge for summarization faithfulness and coverage."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it fine-tunes a compact decision model to act as an efficient probability-based judge for summarization faithfulness and coverage."
+    url: https://arxiv.org/abs/2612.15773
+- id: arxiv:2612.15769
+  title: "Portable Units of Knowledge for Framework-Free Scientific Agent Systems"
+  date: "2026-12-09"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.15769
+  doi: 10.48550/arXiv.2612.15769
+  arxiv_categories:
+  - cs.MA
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - portable-knowledge
+  - scientific-agent
+  - skill-packaging
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Packages reusable scientific procedures as portable agent skills and studies agent-built skill units under decreasing human supervision."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it packages reusable scientific procedures as portable agent skills and studies agent-built skill units under decreasing human supervision."
+    url: https://arxiv.org/abs/2612.15769
+- id: arxiv:2612.15723
+  title: "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training"
+  date: "2026-12-09"
+  direction: distillation
+  url: https://arxiv.org/abs/2612.15723
+  doi: 10.48550/arXiv.2612.15723
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - representation-transfer
+  - fine-tuned-facts
+  - cross-model
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Maps fact-carrying vectors from fine-tuned decision adapters into untrained models of other sizes and developers to test cross-model knowledge transfer."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it maps fact-carrying vectors from fine-tuned decision adapters into untrained models of other sizes and developers to test cross-model knowledge transfer."
+    url: https://arxiv.org/abs/2612.15723
+- id: arxiv:2612.15697
+  title: "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context"
+  date: "2026-12-09"
+  direction: agentic
+  url: https://arxiv.org/abs/2612.15697
+  doi: 10.48550/arXiv.2612.15697
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - latent-context
+  - harness-model-codesign
+  - learned-inputs
+  search_date: '2026-12-11'
+  search_query: "arXiv cs.CL/cs.LG/cs.AI primary category listings and advanced search, first-submitted 2026-12-07 through 2026-12-11; full pagination with indexing-delay overlap"
+  inclusion_reason: "Trains programmable activation contexts that let agent harnesses preserve retrieved, compacted, and subagent information while the base model stays frozen."
+  source_evidence:
+    source: arXiv primary metadata and abstract page
+    checked_at: "2026-12-11T08:36:59-06:00"
+    evidence: "First submitted 2026-12-09; the canonical arXiv abstract supports inclusion because it trains programmable activation contexts that let agent harnesses preserve retrieved, compacted, and subagent information while the base model stays frozen."
+    url: https://arxiv.org/abs/2612.15697
+
