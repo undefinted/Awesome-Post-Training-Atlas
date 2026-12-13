@@ -46,7 +46,7 @@ discovery pool so provisional records do not look like confirmed lineage.
 ## Research directions
 
 Each direction has its own chronological page. Counts include curated papers and visibly marked academic discovery candidates.
-Radar last scanned academic sources: **2026-12-12T08:11:01-06:00**. `Latest paper` is the first-publication date.
+Radar last scanned academic sources: **2026-12-13T08:03:16-06:00**. `Latest paper` is the first-publication date.
 
 | Direction | Curated | Discovery | Total | Latest paper |
 |---|---:|---:|---:|---:|
@@ -85,7 +85,7 @@ The operating model is:
    and deployment fallbacks; they no longer schedule paper discovery.
 
 The latest recorded run is the
-[2026-12-12 Codex radar report](data/codex-radar/2026-12-12.md). Full cadence,
+[2026-12-13 Codex radar report](data/codex-radar/2026-12-13.md). Full cadence,
 review rules, and safety constraints are documented in
 [CODEX_RADAR.md](CODEX_RADAR.md).
 
