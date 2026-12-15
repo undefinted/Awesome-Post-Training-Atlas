@@ -51,7 +51,7 @@
 |---|---:|---:|---:|---:|
 | [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3636 | **3638** | 2026-12-14 |
 | [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2881 | **2887** | 2026-12-14 |
-| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3400 | **3402** | 2026-12-14 |
+| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3400 | **3402** | 2026-12-13 |
 | [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 905 | **909** | 2026-12-14 |
 | [蒸馏与策略迁移](directions/distillation.md) | 25 | 571 | **596** | 2026-12-14 |
 | [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 882 | **885** | 2026-12-14 |

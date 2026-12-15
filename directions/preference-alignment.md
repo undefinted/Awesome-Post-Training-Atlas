@@ -33,18 +33,18 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Dongwu Qian
 
-- 🔎 **[JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.21055)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Bao Duong, Kyle Luong, Zhepei Wei, Yu Meng
-
 - 🔎 **[Preference Alignment for Probabilistic Forecasts: The Decision Rule Matters More Than the Objective](https://arxiv.org/abs/2612.22554)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Joao Sousa, Roberto Henriques
 
+- 🔎 **[JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.21055)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Bao Duong, Kyle Luong, Zhepei Wei, Yu Meng
+
 - 🔎 **[Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Bai Chien Kao, Amin Hass, Benjamin Glen McCarty
 

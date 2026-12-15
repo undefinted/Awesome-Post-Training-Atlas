@@ -28,11 +28,6 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
-- 🔎 **[DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience](https://arxiv.org/abs/2612.20113)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Jiawei Xu, Yiming Xiong, Yining Wu, Jinrui Fang, Eunseo Kang, Yan Han, Peihao Wang, Pan Li, et al.
-
 - 🔎 **[From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
@@ -43,25 +38,10 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Zihe Zhao, Yutao Yue
 
-- 🔎 **[Agentic Continual Pre-training for Data Science Agents](https://arxiv.org/abs/2612.20062)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Bingnan Xiao, Shupeng Kang, Mingjun Ma, Keke Han, Jun Xu, Huan Rao, Dong Peng, Liang Chen
-
 - 🔎 **[BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity](https://arxiv.org/abs/2612.21547)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jianshu She, Jiaxuan Chen, Anton Egorov, Lan Wei, Zonghang Li, Wenjiao Feng, Xiaolong Wu, Hong Huang, et al.
-
-- 🔎 **[Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed, Hesham Omran, Mohamed Elhoseiny, Abduallah Mohamed
-
-- 🔎 **[Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](https://arxiv.org/abs/2612.20695)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Wenzhe Zhang, Jiaxin Qi, Jiaying Li, Baisheng Lai, Jianqiang Huang
 
 - 🔎 **[RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](https://arxiv.org/abs/2612.21771)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -72,6 +52,26 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Aonan Su, Zhonghui Xie, Lizhang Yu, Lifen Chen, Liping Ding, Shixing Liang, Yuanpeng Wu, Shuning Liu, et al.
+
+- 🔎 **[Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed, Hesham Omran, Mohamed Elhoseiny, Abduallah Mohamed
+
+- 🔎 **[Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](https://arxiv.org/abs/2612.20695)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wenzhe Zhang, Jiaxin Qi, Jiaying Li, Baisheng Lai, Jianqiang Huang
+
+- 🔎 **[DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience](https://arxiv.org/abs/2612.20113)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiawei Xu, Yiming Xiong, Yining Wu, Jinrui Fang, Eunseo Kang, Yan Han, Peihao Wang, Pan Li, et al.
+
+- 🔎 **[Agentic Continual Pre-training for Data Science Agents](https://arxiv.org/abs/2612.20062)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Bingnan Xiao, Shupeng Kang, Mingjun Ma, Keke Han, Jun Xu, Huan Rao, Dong Peng, Liang Chen
 
 - 🔎 **[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

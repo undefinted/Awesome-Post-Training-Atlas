@@ -37,15 +37,15 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Han Zheng, Jiaqi Weng, Xuekun Zhang, Jialing Tao, Yitong Yang, Hui Xue, Zhixuan Chu
 
-- 🔎 **[Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.19218)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Swastik R, Natesha B V
-
 - 🔎 **[AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
+
+- 🔎 **[Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.19218)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Swastik R, Natesha B V
 
 - 🔎 **[Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance](https://arxiv.org/abs/2612.16666)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

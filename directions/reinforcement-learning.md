@@ -27,25 +27,10 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
-- 🔎 **[APEX: Adaptively Balancing Off-Policy Guidance and On-Policy Exploration for LLM Reasoning](https://arxiv.org/abs/2612.19853)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Yuchen Wang, Zikang Zhang, Duo Xu, Kunpeng Xu, Qihui Zhu, Wei Huang, Siying Wu, Caihong Cheng, et al.
-
 - 🔎 **[HintTrees: Counterfactual Credit Assignment for Self-Guided Agent Reinforcement Learning](https://arxiv.org/abs/2612.21469)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Zhihui Chen
-
-- 🔎 **[Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization](https://arxiv.org/abs/2612.20757)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Wenhao Dong, Jiexiang Wang, Lirong Gao, Jinglei Chen, Sheng Guo, Xiao-Ping Zhang
-
-- 🔎 **[Learning Libraries of Scheduling Heuristics with Verifiable Rewards](https://arxiv.org/abs/2612.20271)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Saif Punjwani, Zhiting Zhu, Wael Boukhobza, Jiang Yan Xu, Cong Ding, Micah Goldblum, Klaus Ma
 
 - 🔎 **[Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](https://arxiv.org/abs/2612.22000)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -62,38 +47,48 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Haotian Xiang, Heng Zhang, Qin Lu
 
-- 🔎 **[MO3: Reward-Triggered Expert Supervision during Reasoning Reinforcement Learning](https://arxiv.org/abs/2612.20453)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Meiru Ye, Xiti Zhao
-
-- 🔎 **[Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.19194)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Runguo Li
-
-- 🔎 **[TanPPO: 4-Bit Reinforcement Learning for Diffusion Models](https://arxiv.org/abs/2612.20643)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Darius O. Simon, Yang Ouyang, Ethan Liang Rong, Jianfei Chen
-
-- 🔎 **[Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning](https://arxiv.org/abs/2612.20265)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Ahmet Salih Yaman, YaÃ…Å¸ar Utku AlÃƒÂ§alar, Yingxue Zhou, Mehmet AkÃƒÂ§akaya
-
 - 🔎 **[Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR](https://arxiv.org/abs/2612.22677)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: An Li, Xuan-Zheng Lin, Min-Ling Zhang, Tong Wei
 
+- 🔎 **[Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization](https://arxiv.org/abs/2612.20757)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wenhao Dong, Jiexiang Wang, Lirong Gao, Jinglei Chen, Sheng Guo, Xiao-Ping Zhang
+
+- 🔎 **[MO3: Reward-Triggered Expert Supervision during Reasoning Reinforcement Learning](https://arxiv.org/abs/2612.20453)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Meiru Ye, Xiti Zhao
+
+- 🔎 **[TanPPO: 4-Bit Reinforcement Learning for Diffusion Models](https://arxiv.org/abs/2612.20643)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Darius O. Simon, Yang Ouyang, Ethan Liang Rong, Jianfei Chen
+
+- 🔎 **[APEX: Adaptively Balancing Off-Policy Guidance and On-Policy Exploration for LLM Reasoning](https://arxiv.org/abs/2612.19853)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuchen Wang, Zikang Zhang, Duo Xu, Kunpeng Xu, Qihui Zhu, Wei Huang, Siying Wu, Caihong Cheng, et al.
+
+- 🔎 **[Learning Libraries of Scheduling Heuristics with Verifiable Rewards](https://arxiv.org/abs/2612.20271)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Saif Punjwani, Zhiting Zhu, Wael Boukhobza, Jiang Yan Xu, Cong Ding, Micah Goldblum, Klaus Ma
+
+- 🔎 **[Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning](https://arxiv.org/abs/2612.20265)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ahmet Salih Yaman, YaÃ…Å¸ar Utku AlÃƒÂ§alar, Yingxue Zhou, Mehmet AkÃƒÂ§akaya
+
 - 🔎 **[DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding](https://arxiv.org/abs/2612.19987)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Wenyu Ruan, Hao Yan, Yuyi Zhang, Xiaojin Zhang, Minghui Liao, Yuliang Liu, Wei Chen, Xiang Bai
 
 - 🔎 **[Probe-Guided Reinforcement Learning for Vision-Language Models](https://arxiv.org/abs/2612.20130)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Sathwik Reddy, Arihant Rastogi, Hari Aakash K, Khai-Nguyen Nguyen, Ponnurangam Kumaraguru, Chirag Agarwal
 
@@ -111,6 +106,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
+
+- 🔎 **[Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.19194)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Runguo Li
 
 - 🔎 **[Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design](https://arxiv.org/abs/2612.15018)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-09 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
