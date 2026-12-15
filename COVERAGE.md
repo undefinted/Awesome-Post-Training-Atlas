@@ -10,7 +10,7 @@ Coverage window: **2024-01 through 2026-12**.
 
 | Month | supervised adaptation | preference alignment | reward verifiers | reinforcement learning | distillation | reasoning self improvement | agentic | multimodal | generative media | embodied vla | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 20 | 11 | 14 | 30 | 48 | 9 | 82 | 20 | 25 | 29 | **288** |
+| 2026-12 | 25 | 15 | 17 | 44 | 58 | 14 | 91 | 23 | 25 | 37 | **349** |
 | 2026-11 | 14 | 10 | 11 | 22 | 21 | 7 | 17 | 6 | 8 | 21 | **137** |
 | 2026-10 | 260 | 114 | 338 | 97 | 146 | 136 | 66 | 57 | 34 | 52 | **1300** |
 | 2026-09 | 12 | 20 | 44 | 13 | 14 | 11 | 27 | 10 | 4 | 20 | **175** |

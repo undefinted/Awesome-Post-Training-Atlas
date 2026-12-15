@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**586 papers**: 25 curated and 561 academic discovery candidates.
+**596 papers**: 25 curated and 571 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐48 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
+- [2026](#2026) — [Dec](#2026-12) ◐58 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓14 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
 - [2025](#2025) — [Dec](#2025-12) ✓4 · [Nov](#2025-11) ✓6 · [Oct](#2025-10) ✓6 · [Sep](#2025-09) ✓3 · [Aug](#2025-08) ✓6 · [Jul](#2025-07) ✓5 · [Jun](#2025-06) ✓3 · [May](#2025-05) ✓4 · [Apr](#2025-04) ✓2 · [Mar](#2025-03) ✓4 · [Feb](#2025-02) ✓5 · [Jan](#2025-01) ✓0
 - [2024](#2024) — [Dec](#2024-12) ✓3 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓3 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓1 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓0 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓3 · [Feb](#2024-02) ✓1 · [Jan](#2024-01) ✓1
 
@@ -25,6 +25,56 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents](https://arxiv.org/abs/2612.22025)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Nanbeige Lab, Chen Yang, Chengrui Huang, Fufeng Lan, Hanhui Chen, Hao Zhou, Haojia Lin, Jianyong Xia, et al.
+
+- 🔎 **[Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models](https://arxiv.org/abs/2612.21229)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Guibin Chen
+
+- 🔎 **[DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks](https://arxiv.org/abs/2612.20878)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, Haoyuan Xu, Zhenyu Hu, Zhihao Zhu, Yaqi Li, et al.
+
+- 🔎 **[Structured Category-wise Selective On-Policy Distillation](https://arxiv.org/abs/2612.21381)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuhan Liu, Lichao Ni, Shuaishuai Zu, Cen Yan, Pengfei Li, Guanghuan Fang, Jingyuan Zou
+
+- 🔎 **[Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability](https://arxiv.org/abs/2612.21617)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ling Dai, Le Chen, Tianyi Zhao, Qingpeng Du, Lei Sun, Chao Feng
+
+- 🔎 **[Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse](https://arxiv.org/abs/2612.20324)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yu Fei, Simin Fan, Genglin Liu, Feng Yao, Jingbo Shang, Sameer Singh
+
+- 🔎 **[Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs](https://arxiv.org/abs/2612.19665)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wenhao Yuan, Chenchen Lin, Jian Chen, Jinfeng Xu, Shuo Yang, Zewei Liu, Edith Cheuk Han Ngai
+
+- 🔎 **[Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](https://arxiv.org/abs/2612.19098)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiayu Li
+
+- 🔎 **[DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models](https://arxiv.org/abs/2612.21380)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xiangyu Huang, Zhenlin Hua, Qiaoan Shen, Han Zhou, Shounak Sural, Ragunathan Rajkumar
+
+- 🔎 **[One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2612.21623)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Chunze Yang, Yutong Luo, Qidong Liu, Jiaqi Wang, Yongqi Liang, Jiusong Ge, Lei Wu, Di Zhang, et al.
 
 - 🔎 **[MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
