@@ -52,7 +52,7 @@ Radar last scanned academic sources: **2026-12-15T08:10:11-06:00**. `Latest pape
 |---|---:|---:|---:|---:|
 | [Supervised Adaptation & Data](directions/supervised-adaptation.md) | 2 | 3636 | **3638** | 2026-12-14 |
 | [Preference Optimization & Alignment](directions/preference-alignment.md) | 6 | 2881 | **2887** | 2026-12-14 |
-| [Reward Models & Verifiers](directions/reward-verifiers.md) | 2 | 3400 | **3402** | 2026-12-14 |
+| [Reward Models & Verifiers](directions/reward-verifiers.md) | 2 | 3400 | **3402** | 2026-12-13 |
 | [Reinforcement Learning & RL with Verifiable Rewards](directions/reinforcement-learning.md) | 4 | 905 | **909** | 2026-12-14 |
 | [Distillation & Policy Transfer](directions/distillation.md) | 25 | 571 | **596** | 2026-12-14 |
 | [Reasoning & Self-Improvement](directions/reasoning-self-improvement.md) | 3 | 882 | **885** | 2026-12-14 |

@@ -32,25 +32,15 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Zhijian Wei, Guoyi Li, Xiaoliang Shi, Changhua Meng, Shuangjia Zheng, Jing Zhou
 
-- 🔎 **[SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](https://arxiv.org/abs/2612.20551)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Yanfei Zhang, Xu Lin, Gengsheng Li, Guanting Dong, Size Wu, Chengpeng Li, Xiaohui Wu, Shuwei Sun, et al.
-
 - 🔎 **[From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs](https://arxiv.org/abs/2612.21572)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Gang Li, Yuwen Tan, Ming Lin, Boqing Gong, Tianbao Yang
 
-- 🔎 **[Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](https://arxiv.org/abs/2612.19209)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+- 🔎 **[SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](https://arxiv.org/abs/2612.20551)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
-  Authors: Jinyuan Liu, Zhicheng Zhao
-
-- 🔎 **[Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Zhe Wang, Siqi Liu, Linyi Li
+  Authors: Yanfei Zhang, Xu Lin, Gengsheng Li, Guanting Dong, Size Wu, Chengpeng Li, Xiaohui Wu, Shuwei Sun, et al.
 
 - 🔎 **[RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -61,6 +51,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
+
+- 🔎 **[Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](https://arxiv.org/abs/2612.19209)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jinyuan Liu, Zhicheng Zhao
+
+- 🔎 **[Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zhe Wang, Siqi Liu, Linyi Li
 
 - 🔎 **[RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries](https://arxiv.org/abs/2612.17023)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

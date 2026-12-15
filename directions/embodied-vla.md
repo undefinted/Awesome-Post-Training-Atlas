@@ -27,43 +27,33 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
-- 🔎 **[Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](https://arxiv.org/abs/2612.20734)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Saptarshi Pani, Jotiraditya Banerjee, Rajdeep Pal
-
 - 🔎 **[WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jia Luo, Jiaqi Bai
 
+- 🔎 **[Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](https://arxiv.org/abs/2612.20734)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Saptarshi Pani, Jotiraditya Banerjee, Rajdeep Pal
+
 - 🔎 **[REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning](https://arxiv.org/abs/2612.20363)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Prajwal Koirala, Mark Campbell
 
-- 🔎 **[KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Wenqi Jia, Sian Jin, Sheng Di, Miao Yin
-
-- 🔎 **[JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards](https://arxiv.org/abs/2612.19163)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Haichao Zhang, Yijiang Li, Shwai He, Van Thanh Le, Nuno Vasconcelos, Yun Fu
-
-- 🔎 **[When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](https://arxiv.org/abs/2612.19153)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Liam Chalcroft
-
 - 🔎 **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Zixuan Liu, Mingkai Jia, Ziyue Zhu, Lizhi Bi, Rui Wang, Jinlin Wang, Qixin Zeng, Lin Shao
 
+- 🔎 **[KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wenqi Jia, Sian Jin, Sheng Di, Miao Yin
+
 - 🔎 **[Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](https://arxiv.org/abs/2612.20225)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jonathan Gallagher
 
@@ -151,6 +141,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
+
+- 🔎 **[JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards](https://arxiv.org/abs/2612.19163)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Haichao Zhang, Yijiang Li, Shwai He, Van Thanh Le, Nuno Vasconcelos, Yun Fu
+
+- 🔎 **[When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](https://arxiv.org/abs/2612.19153)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-08 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Liam Chalcroft
 
 - 🔎 **[Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy](https://arxiv.org/abs/2612.11204)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-07 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

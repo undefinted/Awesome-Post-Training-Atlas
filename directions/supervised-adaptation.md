@@ -28,16 +28,6 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
-- 🔎 **[Towards Edit-Adapted LLMs: Learning to Use Edited Knowledge for Multi-Hop Reasoning](https://arxiv.org/abs/2612.20468)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Zilu Dong, Xiangqing Shen, Jianfei Yu, Rui Xia
-
-- 🔎 **[From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs](https://arxiv.org/abs/2612.20252)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Ayush Agarwal, Ashish Talreja, Manasi Patwardhan, Sunita Sarawagi
-
 - 🔎 **[Training Health Agents for Proactive User Understanding](https://arxiv.org/abs/2612.21495)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
@@ -48,10 +38,20 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Killian Dunne, Jatin Agrawal
 
+- 🔎 **[Towards Edit-Adapted LLMs: Learning to Use Edited Knowledge for Multi-Hop Reasoning](https://arxiv.org/abs/2612.20468)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zilu Dong, Xiangqing Shen, Jianfei Yu, Rui Xia
+
 - 🔎 **[Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization](https://arxiv.org/abs/2612.20740)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jiyeon Kim, Shuaichen Chang, Dongkyu Lee, Aditya Chattopadhyay, Peng Shi, Hideo Kobayashi, Yi Xiang, Luca Zancato, et al.
+
+- 🔎 **[From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs](https://arxiv.org/abs/2612.20252)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ayush Agarwal, Ashish Talreja, Manasi Patwardhan, Sunita Sarawagi
 
 - 🔎 **[SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection](https://arxiv.org/abs/2612.18543)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

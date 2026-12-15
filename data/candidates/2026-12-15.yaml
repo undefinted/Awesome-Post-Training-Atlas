@@ -33,7 +33,7 @@ papers:
   - Ziyao Xu
   - Zongchao Chen
   - Zongqiang Li
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -54,13 +54,13 @@ papers:
     url: https://arxiv.org/abs/2612.22025
 - id: arxiv:2612.21229
   title: Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: distillation
   url: https://arxiv.org/abs/2612.21229
   doi: 10.48550/arXiv.2612.21229
   authors:
   - Guibin Chen
-  arxiv_categories: []
+  arxiv_categories: [cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -80,7 +80,7 @@ papers:
     url: https://arxiv.org/abs/2612.21229
 - id: arxiv:2612.20878
   title: 'DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: distillation
   url: https://arxiv.org/abs/2612.20878
   doi: 10.48550/arXiv.2612.20878
@@ -96,7 +96,7 @@ papers:
   - Chenxing Li
   - Liqun Liu
   - Ming Liu
-  arxiv_categories: []
+  arxiv_categories: [cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -128,7 +128,7 @@ papers:
   - Pengfei Li
   - Guanghuan Fang
   - Jingyuan Zou
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -159,7 +159,7 @@ papers:
   - Qingpeng Du
   - Lei Sun
   - Chao Feng
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -179,7 +179,7 @@ papers:
     url: https://arxiv.org/abs/2612.21617
 - id: arxiv:2612.20324
   title: 'Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: distillation
   url: https://arxiv.org/abs/2612.20324
   doi: 10.48550/arXiv.2612.20324
@@ -190,7 +190,7 @@ papers:
   - Feng Yao
   - Jingbo Shang
   - Sameer Singh
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -211,7 +211,7 @@ papers:
     url: https://arxiv.org/abs/2612.20324
 - id: arxiv:2612.19665
   title: Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: distillation
   url: https://arxiv.org/abs/2612.19665
   doi: 10.48550/arXiv.2612.19665
@@ -223,7 +223,7 @@ papers:
   - Shuo Yang
   - Zewei Liu
   - Edith Cheuk Han Ngai
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -244,13 +244,13 @@ papers:
     url: https://arxiv.org/abs/2612.19665
 - id: arxiv:2612.19098
   title: Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation
-  date: '2026-12-14'
+  date: '2026-11-25'
   direction: distillation
   url: https://arxiv.org/abs/2612.19098
   doi: 10.48550/arXiv.2612.19098
   authors:
   - Jiayu Li
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.CR, cs.IT, stat.ML]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -281,7 +281,7 @@ papers:
   - Han Zhou
   - Shounak Sural
   - Ragunathan Rajkumar
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.LG, cs.RO]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -320,7 +320,7 @@ papers:
   - Zeyu Gao
   - Xian Wu
   - Chen Li
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -341,7 +341,7 @@ papers:
     url: https://arxiv.org/abs/2612.21623
 - id: arxiv:2612.19853
   title: 'APEX: Adaptively Balancing Off-Policy Guidance and On-Policy Exploration for LLM Reasoning'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.19853
   doi: 10.48550/arXiv.2612.19853
@@ -358,7 +358,7 @@ papers:
   - Yang Yang
   - Guanjun Jiang
   - Xiaoyan Sun
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -385,7 +385,7 @@ papers:
   doi: 10.48550/arXiv.2612.21469
   authors:
   - Zhihui Chen
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -406,7 +406,7 @@ papers:
     url: https://arxiv.org/abs/2612.21469
 - id: arxiv:2612.20757
   title: 'Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20757
   doi: 10.48550/arXiv.2612.20757
@@ -417,7 +417,7 @@ papers:
   - Jinglei Chen
   - Sheng Guo
   - Xiao-Ping Zhang
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -438,7 +438,7 @@ papers:
     url: https://arxiv.org/abs/2612.20757
 - id: arxiv:2612.20271
   title: Learning Libraries of Scheduling Heuristics with Verifiable Rewards
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20271
   doi: 10.48550/arXiv.2612.20271
@@ -450,7 +450,7 @@ papers:
   - Cong Ding
   - Micah Goldblum
   - Klaus Ma
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI, cs.CL, cs.DC]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -480,7 +480,7 @@ papers:
   - Hongbo Wang
   - Yuanhao Li
   - Shaochen Lin
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -518,7 +518,7 @@ papers:
   - Ion Stoica
   - Matei Zaharia
   - Joseph E. Gonzalez
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -546,7 +546,7 @@ papers:
   - Haotian Xiang
   - Heng Zhang
   - Qin Lu
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -567,14 +567,14 @@ papers:
     url: https://arxiv.org/abs/2612.21493
 - id: arxiv:2612.20453
   title: 'MO3: Reward-Triggered Expert Supervision during Reasoning Reinforcement Learning'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20453
   doi: 10.48550/arXiv.2612.20453
   authors:
   - Meiru Ye
   - Xiti Zhao
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -594,13 +594,13 @@ papers:
     url: https://arxiv.org/abs/2612.20453
 - id: arxiv:2612.19194
   title: Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards
-  date: '2026-12-14'
+  date: '2026-12-10'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.19194
   doi: 10.48550/arXiv.2612.19194
   authors:
   - Runguo Li
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -620,7 +620,7 @@ papers:
     url: https://arxiv.org/abs/2612.19194
 - id: arxiv:2612.20643
   title: 'TanPPO: 4-Bit Reinforcement Learning for Diffusion Models'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20643
   doi: 10.48550/arXiv.2612.20643
@@ -629,7 +629,7 @@ papers:
   - Yang Ouyang
   - Ethan Liang Rong
   - Jianfei Chen
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -650,7 +650,7 @@ papers:
     url: https://arxiv.org/abs/2612.20643
 - id: arxiv:2612.20265
   title: Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20265
   doi: 10.48550/arXiv.2612.20265
@@ -659,7 +659,7 @@ papers:
   - YaÃ…Å¸ar Utku AlÃƒÂ§alar
   - Yingxue Zhou
   - Mehmet AkÃƒÂ§akaya
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -689,7 +689,7 @@ papers:
   - Xuan-Zheng Lin
   - Min-Ling Zhang
   - Tong Wei
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -710,7 +710,7 @@ papers:
     url: https://arxiv.org/abs/2612.22677
 - id: arxiv:2612.19987
   title: 'DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.19987
   doi: 10.48550/arXiv.2612.19987
@@ -723,7 +723,7 @@ papers:
   - Yuliang Liu
   - Wei Chen
   - Xiang Bai
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -744,7 +744,7 @@ papers:
     url: https://arxiv.org/abs/2612.19987
 - id: arxiv:2612.20130
   title: Probe-Guided Reinforcement Learning for Vision-Language Models
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reinforcement-learning
   url: https://arxiv.org/abs/2612.20130
   doi: 10.48550/arXiv.2612.20130
@@ -755,7 +755,7 @@ papers:
   - Khai-Nguyen Nguyen
   - Ponnurangam Kumaraguru
   - Chirag Agarwal
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -775,14 +775,14 @@ papers:
     url: https://arxiv.org/abs/2612.20130
 - id: arxiv:2612.20932
   title: Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: reward-verifiers
   url: https://arxiv.org/abs/2612.20932
   doi: 10.48550/arXiv.2612.20932
   authors:
   - Jiahao Cui
   - Wei Wang
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -803,7 +803,7 @@ papers:
     url: https://arxiv.org/abs/2612.20932
 - id: arxiv:2612.19505
   title: Understanding Complementarity Among Process Reward Models
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: reward-verifiers
   url: https://arxiv.org/abs/2612.19505
   doi: 10.48550/arXiv.2612.19505
@@ -814,7 +814,7 @@ papers:
   - Hua Wang
   - He Zhang
   - Ruohua Xu
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -835,7 +835,7 @@ papers:
     url: https://arxiv.org/abs/2612.19505
 - id: arxiv:2612.19314
   title: 'Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy'
-  date: '2026-12-14'
+  date: '2026-12-11'
   direction: reward-verifiers
   url: https://arxiv.org/abs/2612.19314
   doi: 10.48550/arXiv.2612.19314
@@ -846,7 +846,7 @@ papers:
   - Jingru Cheng
   - Huiyuan Chen
   - Wensheng Zhang
-  arxiv_categories: []
+  arxiv_categories: [cs.RO, cs.CV, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -873,7 +873,7 @@ papers:
   doi: 10.48550/arXiv.2612.22409
   authors:
   - Dongwu Qian
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -894,7 +894,7 @@ papers:
     url: https://arxiv.org/abs/2612.22409
 - id: arxiv:2612.21055
   title: 'JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: preference-alignment
   url: https://arxiv.org/abs/2612.21055
   doi: 10.48550/arXiv.2612.21055
@@ -903,7 +903,7 @@ papers:
   - Kyle Luong
   - Zhepei Wei
   - Yu Meng
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.CL, cs.CV]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -931,7 +931,7 @@ papers:
   authors:
   - Joao Sousa
   - Roberto Henriques
-  arxiv_categories: []
+  arxiv_categories: [stat.ML, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -951,7 +951,7 @@ papers:
     url: https://arxiv.org/abs/2612.22554
 - id: arxiv:2612.19522
   title: Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: preference-alignment
   url: https://arxiv.org/abs/2612.19522
   doi: 10.48550/arXiv.2612.19522
@@ -959,7 +959,7 @@ papers:
   - Bai Chien Kao
   - Amin Hass
   - Benjamin Glen McCarty
-  arxiv_categories: []
+  arxiv_categories: [cs.CR, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -990,7 +990,7 @@ papers:
   - Changhua Meng
   - Shuangjia Zheng
   - Jing Zhou
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.AI, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1010,7 +1010,7 @@ papers:
     url: https://arxiv.org/abs/2612.21750
 - id: arxiv:2612.20551
   title: 'SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: reasoning-self-improvement
   url: https://arxiv.org/abs/2612.20551
   doi: 10.48550/arXiv.2612.20551
@@ -1024,7 +1024,7 @@ papers:
   - Xiaohui Wu
   - Shuwei Sun
   - Jiayi Zhang
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1055,7 +1055,7 @@ papers:
   - Ming Lin
   - Boqing Gong
   - Tianbao Yang
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1075,14 +1075,14 @@ papers:
     url: https://arxiv.org/abs/2612.21572
 - id: arxiv:2612.19209
   title: Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification
-  date: '2026-12-14'
+  date: '2026-12-11'
   direction: reasoning-self-improvement
   url: https://arxiv.org/abs/2612.19209
   doi: 10.48550/arXiv.2612.19209
   authors:
   - Jinyuan Liu
   - Zhicheng Zhao
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1103,7 +1103,7 @@ papers:
     url: https://arxiv.org/abs/2612.19209
 - id: arxiv:2612.19383
   title: Adaptive Supervision Helps Tiny Recursive Models Learn Better
-  date: '2026-12-14'
+  date: '2026-12-11'
   direction: reasoning-self-improvement
   url: https://arxiv.org/abs/2612.19383
   doi: 10.48550/arXiv.2612.19383
@@ -1111,7 +1111,7 @@ papers:
   - Zhe Wang
   - Siqi Liu
   - Linyi Li
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1132,7 +1132,7 @@ papers:
     url: https://arxiv.org/abs/2612.19383
 - id: arxiv:2612.20113
   title: 'DxSkill: How Feedback Shapes Clinical Agents'' Learning from Experience'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: agentic
   url: https://arxiv.org/abs/2612.20113
   doi: 10.48550/arXiv.2612.20113
@@ -1146,7 +1146,7 @@ papers:
   - Peihao Wang
   - Pan Li
   - Ying Ding
-  arxiv_categories: []
+  arxiv_categories: [cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1177,7 +1177,7 @@ papers:
   - Solha Park
   - Tianming Sha
   - Jiawei Zhou
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1205,7 +1205,7 @@ papers:
   authors:
   - Zihe Zhao
   - Yutao Yue
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1227,7 +1227,7 @@ papers:
     url: https://arxiv.org/abs/2612.22787
 - id: arxiv:2612.20062
   title: Agentic Continual Pre-training for Data Science Agents
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: agentic
   url: https://arxiv.org/abs/2612.20062
   doi: 10.48550/arXiv.2612.20062
@@ -1240,7 +1240,7 @@ papers:
   - Huan Rao
   - Dong Peng
   - Liang Chen
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1276,7 +1276,7 @@ papers:
   - Xue Liu
   - Oana Balmau
   - Qirong Ho
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1297,7 +1297,7 @@ papers:
     url: https://arxiv.org/abs/2612.21547
 - id: arxiv:2612.21080
   title: 'Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: agentic
   url: https://arxiv.org/abs/2612.21080
   doi: 10.48550/arXiv.2612.21080
@@ -1309,7 +1309,7 @@ papers:
   - Hesham Omran
   - Mohamed Elhoseiny
   - Abduallah Mohamed
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.MA]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1330,7 +1330,7 @@ papers:
     url: https://arxiv.org/abs/2612.21080
 - id: arxiv:2612.20695
   title: Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: agentic
   url: https://arxiv.org/abs/2612.20695
   doi: 10.48550/arXiv.2612.20695
@@ -1340,7 +1340,7 @@ papers:
   - Jiaying Li
   - Baisheng Lai
   - Jianqiang Huang
-  arxiv_categories: []
+  arxiv_categories: [cs.LG, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1367,7 +1367,7 @@ papers:
   authors:
   - Xianyang Liu
   - Shangding Gu
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1403,7 +1403,7 @@ papers:
   - Shuning Liu
   - Chong Xue
   - Wenjian Liu
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1423,7 +1423,7 @@ papers:
     url: https://arxiv.org/abs/2612.21618
 - id: arxiv:2612.20468
   title: 'Towards Edit-Adapted LLMs: Learning to Use Edited Knowledge for Multi-Hop Reasoning'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: supervised-adaptation
   url: https://arxiv.org/abs/2612.20468
   doi: 10.48550/arXiv.2612.20468
@@ -1432,7 +1432,7 @@ papers:
   - Xiangqing Shen
   - Jianfei Yu
   - Rui Xia
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1453,7 +1453,7 @@ papers:
     url: https://arxiv.org/abs/2612.20468
 - id: arxiv:2612.20252
   title: 'From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: supervised-adaptation
   url: https://arxiv.org/abs/2612.20252
   doi: 10.48550/arXiv.2612.20252
@@ -1462,7 +1462,7 @@ papers:
   - Ashish Talreja
   - Manasi Patwardhan
   - Sunita Sarawagi
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.DB]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1495,7 +1495,7 @@ papers:
   - John Canny
   - Arthur Gretton
   - Maja J Mataric
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1523,7 +1523,7 @@ papers:
   authors:
   - Killian Dunne
   - Jatin Agrawal
-  arxiv_categories: []
+  arxiv_categories: [cs.CL]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1544,7 +1544,7 @@ papers:
     url: https://arxiv.org/abs/2612.21459
 - id: arxiv:2612.20740
   title: 'Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: supervised-adaptation
   url: https://arxiv.org/abs/2612.20740
   doi: 10.48550/arXiv.2612.20740
@@ -1558,7 +1558,7 @@ papers:
   - Yi Xiang
   - Luca Zancato
   - Jiarong Jiang
-  arxiv_categories: []
+  arxiv_categories: [cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1579,7 +1579,7 @@ papers:
     url: https://arxiv.org/abs/2612.20740
 - id: arxiv:2612.20734
   title: 'Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.20734
   doi: 10.48550/arXiv.2612.20734
@@ -1587,7 +1587,7 @@ papers:
   - Saptarshi Pani
   - Jotiraditya Banerjee
   - Rajdeep Pal
-  arxiv_categories: []
+  arxiv_categories: [cs.CL, cs.AI, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1615,7 +1615,7 @@ papers:
   authors:
   - Jia Luo
   - Jiaqi Bai
-  arxiv_categories: []
+  arxiv_categories: [cs.AI, cs.LG, cs.RO]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1635,14 +1635,14 @@ papers:
     url: https://arxiv.org/abs/2612.21440
 - id: arxiv:2612.20363
   title: 'REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.20363
   doi: 10.48550/arXiv.2612.20363
   authors:
   - Prajwal Koirala
   - Mark Campbell
-  arxiv_categories: []
+  arxiv_categories: [cs.RO, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1662,7 +1662,7 @@ papers:
     url: https://arxiv.org/abs/2612.20363
 - id: arxiv:2612.19717
   title: 'KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.19717
   doi: 10.48550/arXiv.2612.19717
@@ -1671,7 +1671,7 @@ papers:
   - Sian Jin
   - Sheng Di
   - Miao Yin
-  arxiv_categories: []
+  arxiv_categories: [cs.RO, cs.CV, cs.DC, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1692,7 +1692,7 @@ papers:
     url: https://arxiv.org/abs/2612.19717
 - id: arxiv:2612.19163
   title: 'JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards'
-  date: '2026-12-14'
+  date: '2026-12-08'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.19163
   doi: 10.48550/arXiv.2612.19163
@@ -1703,7 +1703,7 @@ papers:
   - Van Thanh Le
   - Nuno Vasconcelos
   - Yun Fu
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.LG, cs.RO]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1724,13 +1724,13 @@ papers:
     url: https://arxiv.org/abs/2612.19163
 - id: arxiv:2612.19153
   title: When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation
-  date: '2026-12-14'
+  date: '2026-12-08'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.19153
   doi: 10.48550/arXiv.2612.19153
   authors:
   - Liam Chalcroft
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.AI, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1751,7 +1751,7 @@ papers:
     url: https://arxiv.org/abs/2612.19153
 - id: arxiv:2612.20951
   title: 'AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control'
-  date: '2026-12-14'
+  date: '2026-12-13'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.20951
   doi: 10.48550/arXiv.2612.20951
@@ -1764,7 +1764,7 @@ papers:
   - Jinlin Wang
   - Qixin Zeng
   - Lin Shao
-  arxiv_categories: []
+  arxiv_categories: [cs.RO, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1785,13 +1785,13 @@ papers:
     url: https://arxiv.org/abs/2612.20951
 - id: arxiv:2612.20225
   title: 'Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control'
-  date: '2026-12-14'
+  date: '2026-12-12'
   direction: embodied-vla
   url: https://arxiv.org/abs/2612.20225
   doi: 10.48550/arXiv.2612.20225
   authors:
   - Jonathan Gallagher
-  arxiv_categories: []
+  arxiv_categories: [cs.RO, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1818,7 +1818,7 @@ papers:
   authors:
   - Jaewoo Jeong
   - Sangdon Park
-  arxiv_categories: []
+  arxiv_categories: [cs.SE, cs.LG]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1850,7 +1850,7 @@ papers:
   - Yitong Yang
   - Hui Xue
   - Zhixuan Chu
-  arxiv_categories: []
+  arxiv_categories: [cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar
@@ -1871,14 +1871,14 @@ papers:
     url: https://arxiv.org/abs/2612.21562
 - id: arxiv:2612.19218
   title: 'Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models'
-  date: '2026-12-14'
+  date: '2026-12-11'
   direction: multimodal
   url: https://arxiv.org/abs/2612.19218
   doi: 10.48550/arXiv.2612.19218
   authors:
   - Swastik R
   - Natesha B V
-  arxiv_categories: []
+  arxiv_categories: [cs.CV, cs.AI]
   source_signals:
   - arxiv-primary
   - codex-daily-radar

@@ -28,24 +28,24 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
 - 🔎 **[Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap](https://arxiv.org/abs/2612.20932)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jiahao Cui, Wei Wang
 
 - 🔎 **[Understanding Complementarity Among Process Reward Models](https://arxiv.org/abs/2612.19505)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Xungang Gu, Ming Liu, Gang Li, Hua Wang, He Zhang, Ruohua Xu
-
-- 🔎 **[Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314)** — `discovery candidate`; awaiting primary-paper curation.  
-  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
-  Labels: pending  
-  Authors: Ming Liu, Liwen Wang, Yunbei Zhang, Jingru Cheng, Huiyuan Chen, Wensheng Zhang
 
 - 🔎 **[MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](https://arxiv.org/abs/2612.18013)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: metadata pending
+
+- 🔎 **[Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-11 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ming Liu, Liwen Wang, Yunbei Zhang, Jingru Cheng, Huiyuan Chen, Wensheng Zhang
 
 - 🔎 **[The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](https://arxiv.org/abs/2612.17223)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-10 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
