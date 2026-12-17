@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**484 papers**: 1 curated and 483 academic discovery candidates.
+**496 papers**: 1 curated and 495 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐37 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓52 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓22 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓23 · [May](#2026-05) ✓28 · [Apr](#2026-04) ✓9 · [Mar](#2026-03) ✓19 · [Feb](#2026-02) ✓26 · [Jan](#2026-01) ✓19
+- [2026](#2026) — [Dec](#2026-12) ◐49 · [Nov](#2026-11) ◐21 · [Oct](#2026-10) ✓52 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓22 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓23 · [May](#2026-05) ✓28 · [Apr](#2026-04) ✓9 · [Mar](#2026-03) ✓19 · [Feb](#2026-02) ✓26 · [Jan](#2026-01) ✓19
 - [2025](#2025) — [Dec](#2025-12) ✓23 · [Nov](#2025-11) ✓17 · [Oct](#2025-10) ✓19 · [Sep](#2025-09) ✓25 · [Aug](#2025-08) ✓7 · [Jul](#2025-07) ✓6 · [Jun](#2025-06) ✓16 · [May](#2025-05) ✓21 · [Apr](#2025-04) ✓1 · [Mar](#2025-03) ✓11 · [Feb](#2025-02) ✓3 · [Jan](#2025-01) ✓1
 - [2024](#2024) — [Dec](#2024-12) ✓5 · [Nov](#2024-11) ✓2 · [Oct](#2024-10) ✓2 · [Sep](#2024-09) ✓3 · [Aug](#2024-08) ✓0 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓4 · [May](#2024-05) ✓1 · [Apr](#2024-04) ✓1 · [Mar](#2024-03) ✓0 · [Feb](#2024-02) ✓2 · [Jan](#2024-01) ✓0
 - [2023](#2023) — [Jul](#2023-07) ◐1
@@ -27,10 +27,70 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
+- 🔎 **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Feng Jiang, YuAn Wang, Yuntian Wang, Yue Zhang, Shawn Xie, Yu Sun, Yifan Xie, Qian Li, et al.
+
+- 🔎 **[FourSight: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies](https://arxiv.org/abs/2612.25992)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuefeng Shi, Han Dong, Ran Zhao, Yichao Zhu, Zhi Lu
+
+- 🔎 **[Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jianfei Guo, Yufeng Jin, Weiran Liao, Qian Wang, Anrui Wang, Xiaogang Jia
+
+- 🔎 **[Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](https://arxiv.org/abs/2612.26909)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Qihang Chen, Tengjie Li, Hongwei Lu, Shikui Tu
+
+- 🔎 **[EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shiqin Nie, Junyu Wu, Youyi Kou, Xiang Liu, Brian Qiu, Yinchen Tian, Baohua Yin, Jiajun Liu, et al.
+
+- 🔎 **[Act to See: Evolving Articulated Memory for Vision-Language Manipulation](https://arxiv.org/abs/2612.27082)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yifeng Liu, Yuzhen Chen, Bingyang Wang, Chengqi Li, Jingyi Lu, Han Li, Yuelei Li, Mazeyu Ji, et al.
+
+- 🔎 **[Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control](https://arxiv.org/abs/2612.23741)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yongxin Zhang, Xiaodong Ma, Shuai Song, Yipeng Liu, Zihao Zhan, Songyan Guo, Yongji Fu, Yuhao Wang, et al.
+
+- 🔎 **[ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](https://arxiv.org/abs/2612.24235)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Mu Huang, Yubin Hu, Liangjun Xing, Kerui Ren, Tao Lu, Bo Dai, Yinghao Xu
+
+- 🔎 **[Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xudong Li, Wenqi Guo, Yingxiang Xu, Xueyuan Wei, Kaiwen Song, Xijie Yang, Junting Dong, Haoyu Guo, et al.
+
+- 🔎 **[Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](https://arxiv.org/abs/2612.24820)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Guiyi Wu, Zhuzi Cheng, Siyuan Xu
+
+- 🔎 **[Improving Counterfactual Action Faithfulness for Surgical World Models](https://arxiv.org/abs/2612.25474)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ziyan Wu, Zhongpai Gao, Benjamin Planche, Meng Zheng, Chaoyi Zhou, Anwesa Choudhuri, Terrence Chen
+
 - 🔎 **[WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Jia Luo, Jiaqi Bai
+
+- 🔎 **[Semi-Privileged Critics for Real-World RL](https://arxiv.org/abs/2612.23433)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Himanshu Gaurav Singh, Fazal Mittu, Pieter Abbeel, Jitendra Malik, Angjoo Kanazawa, Abhishek Gupta
 
 - 🔎 **[Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](https://arxiv.org/abs/2612.20734)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

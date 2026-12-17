@@ -46,20 +46,20 @@ discovery pool so provisional records do not look like confirmed lineage.
 ## Research directions
 
 Each direction has its own chronological page. Counts include curated papers and visibly marked academic discovery candidates.
-Radar last scanned academic sources: **2026-12-15T08:10:11-06:00**. `Latest paper` is the first-publication date.
+Radar last scanned academic sources: **2026-12-17T08:33:38-06:00**. `Latest paper` is the first-publication date.
 
 | Direction | Curated | Discovery | Total | Latest paper |
 |---|---:|---:|---:|---:|
-| [Supervised Adaptation & Data](directions/supervised-adaptation.md) | 2 | 3636 | **3638** | 2026-12-14 |
-| [Preference Optimization & Alignment](directions/preference-alignment.md) | 6 | 2881 | **2887** | 2026-12-14 |
-| [Reward Models & Verifiers](directions/reward-verifiers.md) | 2 | 3400 | **3402** | 2026-12-13 |
-| [Reinforcement Learning & RL with Verifiable Rewards](directions/reinforcement-learning.md) | 4 | 905 | **909** | 2026-12-14 |
-| [Distillation & Policy Transfer](directions/distillation.md) | 25 | 571 | **596** | 2026-12-14 |
-| [Reasoning & Self-Improvement](directions/reasoning-self-improvement.md) | 3 | 882 | **885** | 2026-12-14 |
-| [Agentic & Interactive Post-Training](directions/agentic.md) | 3 | 713 | **716** | 2026-12-14 |
-| [Multimodal, VLM & MLLM Post-Training](directions/multimodal.md) | 3 | 912 | **915** | 2026-12-14 |
-| [Generative Media Post-Training](directions/generative-media.md) | 2 | 466 | **468** | 2026-12-11 |
-| [Embodied & VLA Post-Training](directions/embodied-vla.md) | 1 | 483 | **484** | 2026-12-14 |
+| [Supervised Adaptation & Data](directions/supervised-adaptation.md) | 2 | 3647 | **3649** | 2026-12-16 |
+| [Preference Optimization & Alignment](directions/preference-alignment.md) | 6 | 2889 | **2895** | 2026-12-16 |
+| [Reward Models & Verifiers](directions/reward-verifiers.md) | 2 | 3408 | **3410** | 2026-12-16 |
+| [Reinforcement Learning & RL with Verifiable Rewards](directions/reinforcement-learning.md) | 4 | 912 | **916** | 2026-12-16 |
+| [Distillation & Policy Transfer](directions/distillation.md) | 25 | 590 | **615** | 2026-12-16 |
+| [Reasoning & Self-Improvement](directions/reasoning-self-improvement.md) | 3 | 896 | **899** | 2026-12-16 |
+| [Agentic & Interactive Post-Training](directions/agentic.md) | 3 | 747 | **750** | 2026-12-16 |
+| [Multimodal, VLM & MLLM Post-Training](directions/multimodal.md) | 3 | 924 | **927** | 2026-12-16 |
+| [Generative Media Post-Training](directions/generative-media.md) | 2 | 476 | **478** | 2026-12-16 |
+| [Embodied & VLA Post-Training](directions/embodied-vla.md) | 1 | 495 | **496** | 2026-12-16 |
 <!-- PAPERS:END -->
 
 ## Codex Paper Radar
@@ -85,7 +85,7 @@ The operating model is:
    and deployment fallbacks; they no longer schedule paper discovery.
 
 The latest recorded run is the
-[2026-12-15 Codex radar report](data/codex-radar/2026-12-15.md). Full cadence,
+[2026-12-17 Codex radar report](data/codex-radar/2026-12-17.md). Full cadence,
 review rules, and safety constraints are documented in
 [CODEX_RADAR.md](CODEX_RADAR.md).
 

@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**2887 papers**: 6 curated and 2881 academic discovery candidates.
+**2895 papers**: 6 curated and 2889 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐15 · [Nov](#2026-11) ◐10 · [Oct](#2026-10) ✓114 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓72 · [Jun](#2026-06) ✓101 · [May](#2026-05) ✓133 · [Apr](#2026-04) ✓101 · [Mar](#2026-03) ✓104 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ✓96
+- [2026](#2026) — [Dec](#2026-12) ◐22 · [Nov](#2026-11) ◐10 · [Oct](#2026-10) ✓115 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓72 · [Jun](#2026-06) ✓101 · [May](#2026-05) ✓133 · [Apr](#2026-04) ✓101 · [Mar](#2026-03) ✓104 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ✓96
 - [2025](#2025) — [Dec](#2025-12) ✓76 · [Nov](#2025-11) ✓85 · [Oct](#2025-10) ✓128 · [Sep](#2025-09) ✓109 · [Aug](#2025-08) ✓94 · [Jul](#2025-07) ✓81 · [Jun](#2025-06) ✓120 · [May](#2025-05) ✓149 · [Apr](#2025-04) ✓96 · [Mar](#2025-03) ✓110 · [Feb](#2025-02) ✓132 · [Jan](#2025-01) ✓72
 - [2024](#2024) — [Dec](#2024-12) ✓75 · [Nov](#2024-11) ✓53 · [Oct](#2024-10) ✓145 · [Sep](#2024-09) ✓57 · [Aug](#2024-08) ✓46 · [Jul](#2024-07) ✓49 · [Jun](#2024-06) ✓101 · [May](#2024-05) ✓68 · [Apr](#2024-04) ✓57 · [Mar](#2024-03) ✓51 · [Feb](#2024-02) ✓76 · [Jan](#2024-01) ✓29
 - [2023](#2023) — [May](#2023-05) ◐1
@@ -28,6 +28,31 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
 
+- 🔎 **[Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment](https://arxiv.org/abs/2612.25747)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Tiansheng Huang, Virat Shejwalkar, Oscar Chang, Ling Liu
+
+- 🔎 **[Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Andrew Salij, Taylor A. Cole, Megan C. Davis, R. Seaton Ullberg, Ryan C. Fortenberry, Edward F. Holby, Christopher J. Snyder, Ivana Matanovic, et al.
+
+- 🔎 **[Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit](https://arxiv.org/abs/2612.26595)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xiaoyu Li, Lanxin Zhao, Dai Shi, Jiaojiao Jiang, Junbin Gao, Andi Han
+
+- 🔎 **[Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](https://arxiv.org/abs/2612.23707)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Mickel Liu, Arman Zharmagambetov, Liwei Jiang, Jacqueline He, Luke Zettlemoyer, Natasha Jaques
+
+- 🔎 **[Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment](https://arxiv.org/abs/2612.25563)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Markus Hisch, Yi Ren, Yarin Gal, Lin Li
+
 - 🔎 **[No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
@@ -38,10 +63,20 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Labels: pending  
   Authors: Joao Sousa, Roberto Henriques
 
+- 🔎 **[Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning](https://arxiv.org/abs/2612.23314)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Subramanyam Sahoo, Aman Chadha, Divya Chaudhary, Vinija Jain
+
 - 🔎 **[JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.21055)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Bao Duong, Kyle Luong, Zhepei Wei, Yu Meng
+
+- 🔎 **[Length Feedback and Reversed Sample Rankings in Direct Preference Optimization](https://arxiv.org/abs/2612.23080)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hua Qu, Yifan Li, Xiaodong Yuan, Jihong Zhao, Zhaodong Wang
 
 - 🔎 **[Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-12 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -525,6 +560,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-10-13 · `direction-month-query` · `arxiv-monthly-backfill`  
   Labels: pending  
   Authors: Ruomeng Ding, Tianwei Gao, Lianrui Geng, Mohit Bansal, Zhun Deng
+
+- 🔎 **[Retrieval Usefulness as an Automatic Preference Signal for Small RAG Models](https://arxiv.org/abs/2612.25176)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-10-13 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuxu Ge
 
 - 🔎 **[IsoVRBench: Video Reward Modeling Without Human Feedback](https://arxiv.org/abs/2610.17234)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-10-12 · `direction-month-query` · `arxiv-monthly-backfill`  
