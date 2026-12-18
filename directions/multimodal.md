@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**927 papers**: 3 curated and 924 academic discovery candidates.
+**936 papers**: 3 curated and 933 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐35 · [Nov](#2026-11) ◐6 · [Oct](#2026-10) ✓57 · [Sep](#2026-09) ✓10 · [Aug](#2026-08) ✓68 · [Jul](#2026-07) ✓34 · [Jun](#2026-06) ✓46 · [May](#2026-05) ✓48 · [Apr](#2026-04) ✓55 · [Mar](#2026-03) ✓54 · [Feb](#2026-02) ✓110 · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐44 · [Nov](#2026-11) ◐6 · [Oct](#2026-10) ✓57 · [Sep](#2026-09) ✓10 · [Aug](#2026-08) ✓68 · [Jul](#2026-07) ✓34 · [Jun](#2026-06) ✓46 · [May](#2026-05) ✓48 · [Apr](#2026-04) ✓55 · [Mar](#2026-03) ✓54 · [Feb](#2026-02) ✓110 · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓32 · [Nov](#2025-11) ✓36 · [Oct](#2025-10) ✓43 · [Sep](#2025-09) ✓37 · [Aug](#2025-08) ✓26 · [Jul](#2025-07) ✓26 · [Jun](#2025-06) ✓34 · [May](#2025-05) ✓35 · [Apr](#2025-04) ✓12 · [Mar](#2025-03) ✓18 · [Feb](#2025-02) ✓20 · [Jan](#2025-01) ✓7
 - [2024](#2024) — [Dec](#2024-12) ✓4 · [Nov](#2024-11) ✓3 · [Oct](#2024-10) ✓12 · [Sep](#2024-09) ✓7 · [Aug](#2024-08) ✓7 · [Jul](#2024-07) ✓10 · [Jun](#2024-06) ✓4 · [May](#2024-05) ✓9 · [Apr](#2024-04) ✓3 · [Mar](#2024-03) ✓10 · [Feb](#2024-02) ✓6 · [Jan](#2024-01) ✓1
 - [2023](#2023) — [Sep](#2023-09) ◐1 · [Apr](#2023-04) ◐1
@@ -26,6 +26,41 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering](https://arxiv.org/abs/2612.28042)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Huiseung Ryu, Sion An, Soopil Kim, Sang Hyun Park
+
+- 🔎 **[Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models](https://arxiv.org/abs/2612.28142)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Liang Cao, Xize Cheng, Dongjie Fu, Weihao Wu, Fuming You, Zhiyong Wu, Haifeng Hu
+
+- 🔎 **[Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News](https://arxiv.org/abs/2612.28186)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Junfei Zhang, Jinzhi Liao, Hao Guo, Jiuyang Tang, Xiang Zhao
+
+- 🔎 **[Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks](https://arxiv.org/abs/2612.28729)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Aradhye Agarwal
+
+- 🔎 **[LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education](https://arxiv.org/abs/2612.28730)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hao Wu, Zhenhong Zhou, Zherui Li, Tianlong Xu, Haoyang Li, Xing Fan, Qingsong Wen
+
+- 🔎 **[Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation](https://arxiv.org/abs/2612.28781)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuanpeng He, Lijian Li, Chung-ju Huang, Wenpin Jiao
+
+- 🔎 **[EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](https://arxiv.org/abs/2612.29397)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Fanzhe Yan, An Wang, Hankun Dai, Ming Hu, Jiaqi Yu, Xuanyu Zheng, Kaiyu Jiang, Bin Wen, et al.
 
 - 🔎 **[Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators](https://arxiv.org/abs/2612.25678)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -51,6 +86,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Xinkun Wang, Linjie Li, Jiawei Gu, Ranjay Krishna
+
+- 🔎 **[SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard](https://arxiv.org/abs/2612.27653)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shahrzad Esmat, Sriram Chakaravarthy, Kiran Byadarhaly, Ali Jannesari, Harish Kashyap
+
+- 🔎 **[Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Mohammad Sadegh Rasooli, Chao-Wei Huang, Suwon Shon
 
 - 🔎 **[RuleZero: Rule-First Self-Play for Visual Reasoning](https://arxiv.org/abs/2612.23921)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

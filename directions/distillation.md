@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**615 papers**: 25 curated and 590 academic discovery candidates.
+**627 papers**: 25 curated and 602 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐75 · [Nov](#2026-11) ◐22 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓15 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
+- [2026](#2026) — [Dec](#2026-12) ◐87 · [Nov](#2026-11) ◐22 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓15 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
 - [2025](#2025) — [Dec](#2025-12) ✓4 · [Nov](#2025-11) ✓6 · [Oct](#2025-10) ✓6 · [Sep](#2025-09) ✓3 · [Aug](#2025-08) ✓6 · [Jul](#2025-07) ✓5 · [Jun](#2025-06) ✓3 · [May](#2025-05) ✓4 · [Apr](#2025-04) ✓2 · [Mar](#2025-03) ✓4 · [Feb](#2025-02) ✓5 · [Jan](#2025-01) ✓0
 - [2024](#2024) — [Dec](#2024-12) ✓3 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓3 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓1 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓0 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓3 · [Feb](#2024-02) ✓1 · [Jan](#2024-01) ✓1
 
@@ -25,6 +25,56 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2612.28156)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Vuong Hoang Tran, Chi Khanh Pham, Linh Van Ngo, Ngoc-Thanh Dinh, Thien Huu Nguyen
+
+- 🔎 **[Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning](https://arxiv.org/abs/2612.28168)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zinan Liu, Soumyaratna Debnath, Zhaolin Men, Lin Wang
+
+- 🔎 **[A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](https://arxiv.org/abs/2612.28238)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Runyang You, Zhiyuan Liu, Juntao Cheng, Tiezheng Yu, Yongqi Li, Wenjie Li
+
+- 🔎 **[Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents](https://arxiv.org/abs/2612.28253)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xinyu Yang, Qinghua Lin, Xin Liu
+
+- 🔎 **[WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation](https://arxiv.org/abs/2612.28382)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Dailiang Wen, Zhaocheng Lin, Yijun Liang, Zhaokai Liang
+
+- 🔎 **[Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2612.28478)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yongxian Wei, Jiafei Lyu, Saiyong Yang, Chun Yuan, Li Shen
+
+- 🔎 **[Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Marc Lafon, Elias Ramzi, Monika Wysoczańska, Spyros Gidaris, Renaud Marlet
+
+- 🔎 **[Kwen: From Post-Trained Qwen to Fixed-State Recurrence](https://arxiv.org/abs/2612.28848)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiajun Huang, Chengyuan Li, Feiyu Yin, TungYu Yeung
+
+- 🔎 **[What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?](https://arxiv.org/abs/2612.29026)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Chaofan Pan, Yonghao Li, Xin Yang
+
+- 🔎 **[Logical Distillation of Transformer Encoders](https://arxiv.org/abs/2612.29214)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz, Sagar Malhotra
 
 - 🔎 **[Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla](https://arxiv.org/abs/2612.25654)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -70,6 +120,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, et al.
+
+- 🔎 **[VLM-Guided Cross-Encoders for Scalable Search Relevance](https://arxiv.org/abs/2612.27420)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Austin Jenkins, Han Wang, Sheng-Min Shih, Mukuntha Narayanan Sundararaman, Bonnie Liu, Manas Pathak, Pak-Ming Cheung, Xi Chen, et al.
+
+- 🔎 **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Daniel Agyei Asante, Yang Li
 
 - 🔎 **[SAFER: Saturation-Aware Supervision Allocation for Feedback-Conditioned Self-Distillation](https://arxiv.org/abs/2612.23791)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

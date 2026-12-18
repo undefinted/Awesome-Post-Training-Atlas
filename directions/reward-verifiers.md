@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**3410 papers**: 2 curated and 3408 academic discovery candidates.
+**3423 papers**: 2 curated and 3421 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐25 · [Nov](#2026-11) ◐11 · [Oct](#2026-10) ◐338 · [Sep](#2026-09) ✓44 · [Aug](#2026-08) ◐228 · [Jul](#2026-07) ✓229 · [Jun](#2026-06) ✓322 · [May](#2026-05) ◐368 · [Apr](#2026-04) ✓218 · [Mar](#2026-03) ✓237 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐36 · [Nov](#2026-11) ◐11 · [Oct](#2026-10) ◐338 · [Sep](#2026-09) ✓44 · [Aug](#2026-08) ◐230 · [Jul](#2026-07) ✓229 · [Jun](#2026-06) ✓322 · [May](#2026-05) ◐368 · [Apr](#2026-04) ✓218 · [Mar](#2026-03) ✓237 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓92 · [Nov](#2025-11) ✓104 · [Oct](#2025-10) ✓178 · [Sep](#2025-09) ✓132 · [Aug](#2025-08) ✓83 · [Jul](#2025-07) ✓60 · [Jun](#2025-06) ✓102 · [May](#2025-05) ✓119 · [Apr](#2025-04) ✓41 · [Mar](#2025-03) ✓69 · [Feb](#2025-02) ✓70 · [Jan](#2025-01) ✓23
 - [2024](#2024) — [Dec](#2024-12) ✓48 · [Nov](#2024-11) ✓26 · [Oct](#2024-10) ✓64 · [Sep](#2024-09) ✓20 · [Aug](#2024-08) ✓13 · [Jul](#2024-07) ✓18 · [Jun](#2024-06) ✓30 · [May](#2024-05) ✓27 · [Apr](#2024-04) ✓17 · [Mar](#2024-03) ✓17 · [Feb](#2024-02) ✓22 · [Jan](#2024-01) ✓14
 - [2023](#2023) — [May](#2023-05) ◐1
@@ -26,6 +26,61 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Rohith Reddy Bellibatlu, Manpreet Singh, Rahul Joshi
+
+- 🔎 **[Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zahra Sadeghi, Gabriel Spadon, Evangelos Milios
+
+- 🔎 **[When Is Accuracy Enough? Verifiers as Replacements versus Verifiers as Tests under Correlated AI Experts](https://arxiv.org/abs/2612.28564)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Md Shihabul Islam Shovo, Nishi Kanta Paul, Guanghui Wang
+
+- 🔎 **[Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Dat Nguyen, Thong Bach, Truyen Tran
+
+- 🔎 **[Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams](https://arxiv.org/abs/2612.28801)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shahrzad Esmat, Sriram Chakaravarthy, Sanyukta Tuti, Aryan Mistry, Kiran Byadarhaly, Ali Jannesari, Harish Kashyap
+
+- 🔎 **[Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Vicente Barros, Luis Carlos Casanova Afonso, Jorge Miguel Ferreira da Silva, João Rafael Almeida, José Luis Oliveira
+
+- 🔎 **[Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zihan Ma, Taolin Zhang, Jiahao Wang, Shudong Liu, Jiashuai Liu, Yifei Li, Zhuoyi Lin, Minnan Luo
+
+- 🔎 **[To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Adam Karvonen, Johannes Treutlein, Jan Betley, Jorio Cocola, Owain Evans
+
+- 🔎 **[Training Thermodynamic Language Models for Code by Semantic Mutational Learning](https://arxiv.org/abs/2612.29391)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli, Thomas Bikias
+
+- 🔎 **[CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness](https://arxiv.org/abs/2612.29399)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn
+
+- 🔎 **[Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation](https://arxiv.org/abs/2612.29410)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Arnav Mantro, Leslie Barrett
 
 - 🔎 **[ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.26013)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -2236,6 +2291,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   Authors: Yepeng Liu, Tianyi Chen, Xuandong Zhao, Dawn Song, Yuheng Bu  
   Institutions*: University of California, Santa Barbara
 
+- 🔎 **[Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes](https://arxiv.org/abs/2612.28080)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-08-29 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hadi Mohammadi
+
 - 🔎 **[Moving the Mean Toward the Known Good, Not Beyond It: What Inference-Time Interventions and Weight Consolidation Buy in Open-Ended Generation](https://arxiv.org/abs/2608.28886)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-08-28 · `academic-query-vote` · `arxiv-backfill`  
   Labels: `SFT` · `Verifier`  
@@ -2290,6 +2350,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-08-27 · `academic-query-vote` · `arxiv-backfill`  
   Labels: `Distillation` · `SFT` · `Reward Model`  
   Authors: Markus Frohmann, Mahdiyar Alavi, Elizabeth Lingg, Navid Rekabsaz
+
+- 🔎 **[Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation](https://arxiv.org/abs/2612.28076)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-08-27 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Adarsh Agrawal
 
 - 🔎 **[SpeechGym: An Audio-Native Gym for Training Voice Agents via Reinforcement Learning](https://arxiv.org/abs/2608.26432)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-08-26 · `academic-query-vote` · `arxiv-backfill`  

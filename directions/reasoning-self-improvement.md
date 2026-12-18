@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**899 papers**: 3 curated and 896 academic discovery candidates.
+**905 papers**: 3 curated and 902 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐25 · [Nov](#2026-11) ◐7 · [Oct](#2026-10) ✓139 · [Sep](#2026-09) ✓11 · [Aug](#2026-08) ✓50 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓40 · [Apr](#2026-04) ✓26 · [Mar](#2026-03) ✓39 · [Feb](#2026-02) ✓105 · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐31 · [Nov](#2026-11) ◐7 · [Oct](#2026-10) ✓139 · [Sep](#2026-09) ✓11 · [Aug](#2026-08) ✓50 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓40 · [Apr](#2026-04) ✓26 · [Mar](#2026-03) ✓39 · [Feb](#2026-02) ✓105 · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓31 · [Nov](#2025-11) ✓28 · [Oct](#2025-10) ✓35 · [Sep](#2025-09) ✓29 · [Aug](#2025-08) ✓17 · [Jul](#2025-07) ✓18 · [Jun](#2025-06) ✓25 · [May](#2025-05) ✓25 · [Apr](#2025-04) ✓15 · [Mar](#2025-03) ✓13 · [Feb](#2025-02) ✓26 · [Jan](#2025-01) ✓8
 - [2024](#2024) — [Dec](#2024-12) ✓16 · [Nov](#2024-11) ✓8 · [Oct](#2024-10) ✓15 · [Sep](#2024-09) ✓8 · [Aug](#2024-08) ✓6 · [Jul](#2024-07) ✓7 · [Jun](#2024-06) ✓5 · [May](#2024-05) ✓11 · [Apr](#2024-04) ✓7 · [Mar](#2024-03) ✓13 · [Feb](#2024-02) ✓9 · [Jan](#2024-01) ✓1
 - [2022](#2022) — [Mar](#2022-03) ◐1
@@ -26,6 +26,26 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Forging Obstacles into Reasoning via Guided Exploration](https://arxiv.org/abs/2612.27975)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shuyang Jiang, Wei Liu, Peixian Chen, Weibo Gu, Xing Sun, Qiang Lin, Ya Zhang, Yanfeng Wang, et al.
+
+- 🔎 **[Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning](https://arxiv.org/abs/2612.27998)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zehan Qi, Xiaoyu Fan, Wei Xu
+
+- 🔎 **[RootReasoner: Root Cause Analysis with Self-Rectified LLMs](https://arxiv.org/abs/2612.28117)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Pengcheng Zhang, Hui He, Yi Zhang, David Lo, Debin Gao, Guansong Pang
+
+- 🔎 **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, et al.
 
 - 🔎 **[NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.25663)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -46,6 +66,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Tal Oved, Lior Wolf
+
+- 🔎 **[AFTD: An Open Programme for Auto-Formalizing Theoretical Domains](https://arxiv.org/abs/2612.25922)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xinrun Wang, Chang Yang, Shiji Xing, Runsheng Yu, Bo Li
+
+- 🔎 **[Filter, Learn, Anchor: Verified Transition Amplification for Recursive Synthetic Data](https://arxiv.org/abs/2612.28498)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Aarav Kulshrestha, Saisriram Lanke, Tarun Srinivasan Muthumari, Sai Mihir Ganapuram, Shivank Garg
 
 - 🔎 **[FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

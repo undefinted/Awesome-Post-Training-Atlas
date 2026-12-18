@@ -1,0 +1,4278 @@
+papers:
+- id: arxiv:2612.27687
+  title: 'What Adapter Reuse Buys: Early Gains and the Cost of Source Selection'
+  date: '2026-11-18'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.27687
+  doi: 10.48550/arXiv.2612.27687
+  authors:
+  - Mohaddeseh Tabrizian
+  - Islam Mesabah
+  - Sebastian Josef Vollmer
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - adapter
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Measures when copying prior OFT adapters accelerates continual task acquisition and when source-selection
+    cost erases the benefit.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Measures when copying prior OFT adapters accelerates continual task
+      acquisition and when source-selection cost erases the benefit. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27687
+- id: arxiv:2612.27494
+  title: 'Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP'
+  date: '2026-12-15'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.27494
+  doi: 10.48550/arXiv.2612.27494
+  authors:
+  - Uyen N. Le-Khac
+  - Golnoush Abaei
+  - Hieu Thao Nguyen
+  - Vinh Truong
+  arxiv_categories:
+  - cs.CR
+  - cs.AI
+  - cs.CL
+  - cs.LG
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - unlearning
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Stress-tests LLM unlearning with multiple black-box recovery attacks and prompting strategies across recall
+    and recognition.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Stress-tests LLM unlearning with multiple black-box recovery attacks
+      and prompting strategies across recall and recognition. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27494
+- id: arxiv:2612.27328
+  title: 'Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient
+    Prior'
+  date: '2026-12-16'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.27328
+  doi: 10.48550/arXiv.2612.27328
+  authors:
+  - Arsalan Kaleem
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - unlearning
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Shows that concept-erasure leakage is sample-size dependent and uses sparse-autoencoder features as a
+    label-efficient erasure prior.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Shows that concept-erasure leakage is sample-size dependent and uses
+      sparse-autoencoder features as a label-efficient erasure prior. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27328
+- id: arxiv:2612.28354
+  title: Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28354
+  doi: 10.48550/arXiv.2612.28354
+  authors:
+  - Civitarese Gabriele
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - weight-space-programming
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Evaluates LLM-written neural weights as reusable initialization for probing and fine-tuning under limited
+    labeled data.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Evaluates LLM-written neural weights as reusable initialization for
+      probing and fine-tuning under limited labeled data. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28354
+- id: arxiv:2612.28435
+  title: 'GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28435
+  doi: 10.48550/arXiv.2612.28435
+  authors:
+  - Junhua Shi
+  - Qingyun Sun
+  - Haonan Yuan
+  - Jianxin Li
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - lora
+  - adapter
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Unlearns graph-foundation-model data through low-rank adapters, information-bottleneck objectives, and
+    retain-set distillation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Unlearns graph-foundation-model data through low-rank adapters, information-bottleneck
+      objectives, and retain-set distillation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28435
+- id: arxiv:2612.28623
+  title: Tangent Geometry Structures Fine-Tuning Forgetting
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28623
+  doi: 10.48550/arXiv.2612.28623
+  authors:
+  - Ido Nitzan Hidekel
+  - Dan Raviv
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - lora
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Develops a pre-adaptation tangent-geometry diagnostic that predicts vulnerable capabilities and constrains
+    fine-tuning forgetting.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Develops a pre-adaptation tangent-geometry diagnostic that predicts
+      vulnerable capabilities and constrains fine-tuning forgetting. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28623
+- id: arxiv:2612.28713
+  title: 'DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28713
+  doi: 10.48550/arXiv.2612.28713
+  authors:
+  - Yujie Ying
+  - Feiran You
+  - Kang Wei
+  - Yiyang Ni
+  - Hongyang Du
+  - Jun Li
+  - Shi Jin
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Improves private LLM fine-tuning with variance-reduced layerwise zeroth-order gradients and adaptive moment
+    updates.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Improves private LLM fine-tuning with variance-reduced layerwise zeroth-order
+      gradients and adaptive moment updates. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28713
+- id: arxiv:2612.28778
+  title: 'Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28778
+  doi: 10.48550/arXiv.2612.28778
+  authors:
+  - Srivathsa H. Honyal
+  - Pranav M Pawar
+  - Mithun Mukherjee
+  - Raja M
+  arxiv_categories:
+  - cs.CR
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - lora
+  - adapter
+  - safety
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Audits weight-space LoRA backdoor detection and shows that apparent detection can track training distribution
+    rather than functional backdoors.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Audits weight-space LoRA backdoor detection and shows that apparent
+      detection can track training distribution rather than functional backdoors. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28778
+- id: arxiv:2612.28965
+  title: 'Faster, lighter, better: compressed earth observation foundation models'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.28965
+  doi: 10.48550/arXiv.2612.28965
+  authors:
+  - Mengting Ai
+  - Alice L. Fan
+  - Xinrui He
+  - Xinyu He
+  - Sirui Chen
+  - Yikun Han
+  - Maggie Zarekarizi
+  - Kommy Weldemariam
+  - Hanghang Tong
+  - Jingrui He
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Prunes Earth-observation foundation encoders progressively before full downstream fine-tuning using task-sensitive
+    calibration.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Prunes Earth-observation foundation encoders progressively before full
+      downstream fine-tuning using task-sensitive calibration. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28965
+- id: arxiv:2612.29121
+  title: 'Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.29121
+  doi: 10.48550/arXiv.2612.29121
+  authors:
+  - Lorenzo Calisti
+  - Leonardo Bigelli
+  - Emanuele Lattanzi
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - weight-space-programming
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Tests direct LLM weight programming with progressively richer feedback and labeled examples against conventional
+    training.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Tests direct LLM weight programming with progressively richer feedback
+      and labeled examples against conventional training. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29121
+- id: arxiv:2612.29203
+  title: 'Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets'
+  date: '2026-12-17'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.29203
+  doi: 10.48550/arXiv.2612.29203
+  authors:
+  - Alexis Fox
+  - David Alvarez-Melis
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - safety
+  - fine-tuning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Backpropagates behavior objectives through training to steer datasets for refusal, sycophancy, and multi-objective
+    behavior control.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Backpropagates behavior objectives through training to steer datasets
+      for refusal, sycophancy, and multi-objective behavior control. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29203
+- id: arxiv:2612.27282
+  title: Reliable Activation Steering under Sampling
+  date: '2026-12-16'
+  direction: preference-alignment
+  url: https://arxiv.org/abs/2612.27282
+  doi: 10.48550/arXiv.2612.27282
+  authors:
+  - Kristiyan Sakalyan
+  - Niklas Herbster
+  - Tommaso Tosato
+  - Gauthier Gidel
+  - Leo Schwinn
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - alignment
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Learns activation-steering directions and token-wise strengths with reinforcement learning over sampled
+    responses to reduce tail failures.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Learns activation-steering directions and token-wise strengths with
+      reinforcement learning over sampled responses to reduce tail failures. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.27282
+- id: arxiv:2612.27884
+  title: 'NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents'
+  date: '2026-12-17'
+  direction: preference-alignment
+  url: https://arxiv.org/abs/2612.27884
+  doi: 10.48550/arXiv.2612.27884
+  authors:
+  - Zhiguo Ding
+  - Zhengyu Wang
+  - Liu Yang
+  - Xiaoyang Zhang
+  - Yang Zhao
+  - Tao Liu
+  - Jin Nie
+  - Xiaolong Wu
+  - Wanpeng Pan
+  arxiv_categories:
+  - cs.AI
+  - cs.CR
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - safety
+  - alignment
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Jointly optimizes content-safety and action-risk heads for mobile GUI agents with trajectory data and
+    group-normalized policy updates.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Jointly optimizes content-safety and action-risk heads for mobile GUI
+      agents with trajectory data and group-normalized policy updates. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27884
+- id: arxiv:2612.28076
+  title: 'Text Judges Can''t Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation'
+  date: '2026-08-27'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.28076
+  doi: 10.48550/arXiv.2612.28076
+  authors:
+  - Adarsh Agrawal
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Demonstrates systematic modality bias in transcript-only voice judges and motivates audio-aware evaluator
+    design.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Demonstrates systematic modality bias in transcript-only voice judges
+      and motivates audio-aware evaluator design. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28076
+- id: arxiv:2612.28080
+  title: 'Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes'
+  date: '2026-08-29'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.28080
+  doi: 10.48550/arXiv.2612.28080
+  authors:
+  - Hadi Mohammadi
+  arxiv_categories:
+  - cs.CL
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Develops and validates a gold-free protocol for estimating LLM-judge sensitivity and specificity while
+    diagnosing correlated-judge bias.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Develops and validates a gold-free protocol for estimating LLM-judge
+      sensitivity and specificity while diagnosing correlated-judge bias. Title, authors, identifier, normalized arXiv DOI,
+      categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28080
+- id: arxiv:2612.27710
+  title: Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.27710
+  doi: 10.48550/arXiv.2612.27710
+  authors:
+  - Rohith Reddy Bellibatlu
+  - Manpreet Singh
+  - Rahul Joshi
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.CY
+  - cs.DL
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Audits LLM coders against expert labels and exposes cases where judge-to-judge agreement overstates external
+    validity.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Audits LLM coders against expert labels and exposes cases where judge-to-judge
+      agreement overstates external validity. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27710
+- id: arxiv:2612.27932
+  title: Representation Regularization and Human Alignment in Embedding-Based Text Evaluation
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.27932
+  doi: 10.48550/arXiv.2612.27932
+  authors:
+  - Zahra Sadeghi
+  - Gabriel Spadon
+  - Evangelos Milios
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Regularizes BERT evaluator representations and measures how sparsity, magnitude, and attention objectives
+    change alignment with human judgments.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Regularizes BERT evaluator representations and measures how sparsity,
+      magnitude, and attention objectives change alignment with human judgments. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.27932
+- id: arxiv:2612.28564
+  title: When Is Accuracy Enough? Verifiers as Replacements versus Verifiers as Tests under Correlated AI Experts
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.28564
+  doi: 10.48550/arXiv.2612.28564
+  authors:
+  - Md Shihabul Islam Shovo
+  - Nishi Kanta Paul
+  - Guanghui Wang
+  arxiv_categories:
+  - cs.LG
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Models coincident errors so systems can select verifiers by marginal decision value rather than standalone
+    accuracy.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Models coincident errors so systems can select verifiers by marginal
+      decision value rather than standalone accuracy. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28564
+- id: arxiv:2612.28745
+  title: Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.28745
+  doi: 10.48550/arXiv.2612.28745
+  authors:
+  - Dat Nguyen
+  - Thong Bach
+  - Truyen Tran
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - diffusion
+  - safety
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains a two-stage hidden-state safety monitor for masked diffusion language models using natural prompts
+    and refusal-aware probes.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains a two-stage hidden-state safety monitor for masked diffusion
+      language models using natural prompts and refusal-aware probes. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28745
+- id: arxiv:2612.28801
+  title: 'Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams'
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.28801
+  doi: 10.48550/arXiv.2612.28801
+  authors:
+  - Shahrzad Esmat
+  - Sriram Chakaravarthy
+  - Sanyukta Tuti
+  - Aryan Mistry
+  - Kiran Byadarhaly
+  - Ali Jannesari
+  - Harish Kashyap
+  arxiv_categories:
+  - cs.SE
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Builds and audits per-problem LLM-written diagram verifiers using vacuity detection, mutation testing,
+    and human review.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Builds and audits per-problem LLM-written diagram verifiers using vacuity
+      detection, mutation testing, and human review. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28801
+- id: arxiv:2612.29096
+  title: 'Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback'
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29096
+  doi: 10.48550/arXiv.2612.29096
+  authors:
+  - Vicente Barros
+  - Luis Carlos Casanova Afonso
+  - Jorge Miguel Ferreira da Silva
+  - João Rafael Almeida
+  - José Luis Oliveira
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Measures effective verifier-constraint diversity and shows that diverse execution tests improve RLVR single-attempt
+    reliability under a fixed test budget.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Measures effective verifier-constraint diversity and shows that diverse
+      execution tests improve RLVR single-attempt reliability under a fixed test budget. Title, authors, identifier, normalized
+      arXiv DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the
+      2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29096
+- id: arxiv:2612.29253
+  title: Generative Verification of Evolving Code States for Early Feedback and RL Rewards
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29253
+  doi: 10.48550/arXiv.2612.29253
+  authors:
+  - Zihan Ma
+  - Taolin Zhang
+  - Jiahao Wang
+  - Shudong Liu
+  - Jiashuai Liu
+  - Yifei Li
+  - Zhuoyi Lin
+  - Minnan Luo
+  arxiv_categories:
+  - cs.AI
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains CodeVerifier to turn execution outcomes and successful repairs into structured verdict, rationale,
+    and repair-region signals for RL rewards.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains CodeVerifier to turn execution outcomes and successful repairs
+      into structured verdict, rationale, and repair-region signals for RL rewards. Title, authors, identifier, normalized
+      arXiv DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the
+      2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29253
+- id: arxiv:2612.29341
+  title: 'To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges'
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29341
+  doi: 10.48550/arXiv.2612.29341
+  authors:
+  - Adam Karvonen
+  - Johannes Treutlein
+  - Jan Betley
+  - Jorio Cocola
+  - Owain Evans
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Shows that LLM-judge RL can teach motivated reasoning that chain-of-thought and white-box monitors frequently
+    miss.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Shows that LLM-judge RL can teach motivated reasoning that chain-of-thought
+      and white-box monitors frequently miss. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29341
+- id: arxiv:2612.29391
+  title: Training Thermodynamic Language Models for Code by Semantic Mutational Learning
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29391
+  doi: 10.48550/arXiv.2612.29391
+  authors:
+  - Sai T. Reddy
+  - Evangelos Stamkopoulos
+  - Théo Schifferli
+  - Thomas Bikias
+  arxiv_categories:
+  - cs.AI
+  - q-bio.BM
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains verifier-style heads and a decoder on semantic code mutations to distinguish and generate specification-satisfying
+    programs.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains verifier-style heads and a decoder on semantic code mutations
+      to distinguish and generate specification-satisfying programs. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29391
+- id: arxiv:2612.29399
+  title: 'CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness'
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29399
+  doi: 10.48550/arXiv.2612.29399
+  authors:
+  - Soroosh Tayebi Arasteh
+  - Andreas Maier
+  - Daniel Truhn
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reasoning
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Adds replay and intervention validity checks so chain-of-thought faithfulness measurements are interpretable.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Adds replay and intervention validity checks so chain-of-thought faithfulness
+      measurements are interpretable. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission date
+      matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29399
+- id: arxiv:2612.29410
+  title: 'Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation'
+  date: '2026-12-17'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.29410
+  doi: 10.48550/arXiv.2612.29410
+  authors:
+  - Arnav Mantro
+  - Leslie Barrett
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - evaluation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Introduces a lightweight bidirectional cross-encoder for claim-attribution faithfulness evaluation and
+    tests its out-of-distribution behavior.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Introduces a lightweight bidirectional cross-encoder for claim-attribution
+      faithfulness evaluation and tests its out-of-distribution behavior. Title, authors, identifier, normalized arXiv DOI,
+      categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.29410
+  publication_doi: 10.18653/2026.aacl-long.24
+- id: arxiv:2612.28233
+  title: Do LLMs Know Where Constraints Bite? Towards Fine-Grained Reward Signals for Instruction Following
+  date: '2026-11-02'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28233
+  doi: 10.48550/arXiv.2612.28233
+  authors:
+  - Zhiyuan Yu
+  - Jianhai Zhang
+  - Yuchuan Wu
+  - Chengsheng Zhang
+  - Bingxue Qiu
+  - Yongbin Li
+  - Wenzhong Li
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - distillation
+  - reinforcement-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Introduces constraint-level token credit and demonstration-conditioned self-distillation for instruction-following
+    RLVR.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Introduces constraint-level token credit and demonstration-conditioned
+      self-distillation for instruction-following RLVR. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28233
+- id: arxiv:2612.27534
+  title: 'IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems'
+  date: '2026-12-16'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.27534
+  doi: 10.48550/arXiv.2612.27534
+  authors:
+  - Alexander Jiang
+  - Han-Ju Chen
+  - Jia-Wei Jiang
+  - Charlie Ruan
+  - Shushi Hong
+  - Sumanth Hegde
+  - Eric Tang
+  - Philipp Moritz
+  - Lingxiao Ma
+  - Tianqi Chen
+  - Ion Stoica
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - policy-optimization
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Enforces bitwise-consistent numerical schedules across LLM RL training and rollout engines to eliminate
+    log-probability mismatch.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Enforces bitwise-consistent numerical schedules across LLM RL training
+      and rollout engines to eliminate log-probability mismatch. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27534
+- id: arxiv:2612.27713
+  title: 'REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.27713
+  doi: 10.48550/arXiv.2612.27713
+  authors:
+  - Jian Hu
+  - Yifan Zhang
+  - Binfeng Xu
+  - Hao Zhang
+  - Linglin Jing
+  - Shaokun Zhang
+  - Yunheng Zou
+  - Huiying Li
+  - Jan Kautz
+  - Yi Dong
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - coding-agent
+  - reasoning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Stabilizes asynchronous LLM reinforcement learning with unclipped importance sampling and a forward-KL
+    penalty covering weight and kernel mismatch.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Stabilizes asynchronous LLM reinforcement learning with unclipped importance
+      sampling and a forward-KL penalty covering weight and kernel mismatch. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.27713
+- id: arxiv:2612.28033
+  title: 'The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28033
+  doi: 10.48550/arXiv.2612.28033
+  authors:
+  - Guhan Chen
+  - Zixiong Yu
+  - Bohan Li
+  - Hejin Wang
+  - Songtao Tian
+  - Yexin Xie
+  - Peng Yuan
+  - Xiaojun Meng
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Derives task-topology quantities that predict credit-assignment difficulty in verifiable RL beyond success
+    rate and reward variance.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Derives task-topology quantities that predict credit-assignment difficulty
+      in verifiable RL beyond success rate and reward variance. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28033
+- id: arxiv:2612.28051
+  title: 'SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28051
+  doi: 10.48550/arXiv.2612.28051
+  authors:
+  - Songyan Dai
+  arxiv_categories:
+  - cs.LG
+  - cs.CL
+  - cs.DC
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Lets a target verifier choose which tokens from cheaper or stale rollout engines enter LLM reinforcement-learning
+    updates.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Lets a target verifier choose which tokens from cheaper or stale rollout
+      engines enter LLM reinforcement-learning updates. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28051
+- id: arxiv:2612.28220
+  title: 'SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28220
+  doi: 10.48550/arXiv.2612.28220
+  authors:
+  - Ming Xu
+  - Yiding Sun
+  - Lingxiang Hu
+  - Linfang Shang
+  - Ning Zheng
+  - Wei Xu
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - adapter
+  - reasoning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Uses SelfLoop-RL to separate reasoning-accuracy gains from token savings under fixed recurrent depth.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Uses SelfLoop-RL to separate reasoning-accuracy gains from token savings
+      under fixed recurrent depth. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission date
+      matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28220
+- id: arxiv:2612.28305
+  title: 'VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28305
+  doi: 10.48550/arXiv.2612.28305
+  authors:
+  - Van Thanh Pham
+  - Duy Tung Doan
+  - Dzung Nguyen
+  - Dinh Viet Sang
+  - Dung D. Le
+  - Khac Hoai Nam Bui
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Allocates segment-level RLVR rollouts by prospective value dispersion and propagated sampling error.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Allocates segment-level RLVR rollouts by prospective value dispersion
+      and propagated sampling error. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission date
+      matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28305
+- id: arxiv:2612.28864
+  title: 'APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR'
+  date: '2026-12-17'
+  direction: reinforcement-learning
+  url: https://arxiv.org/abs/2612.28864
+  doi: 10.48550/arXiv.2612.28864
+  authors:
+  - Junbin Qiu
+  - Yao Shu
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - grpo
+  - sft
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Derives APEX as an accuracy-optimal reference projection for offline RLVR from cached verifier-labeled
+    rollouts.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Derives APEX as an accuracy-optimal reference projection for offline
+      RLVR from cached verifier-labeled rollouts. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28864
+- id: arxiv:2612.27420
+  title: VLM-Guided Cross-Encoders for Scalable Search Relevance
+  date: '2026-12-16'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.27420
+  doi: 10.48550/arXiv.2612.27420
+  authors:
+  - Austin Jenkins
+  - Han Wang
+  - Sheng-Min Shih
+  - Mukuntha Narayanan Sundararaman
+  - Bonnie Liu
+  - Manas Pathak
+  - Pak-Ming Cheung
+  - Xi Chen
+  - Roberto Konow
+  arxiv_categories:
+  - cs.IR
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - reward-verifier
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Fine-tunes a multimodal judge and distills its graded search-relevance labels into a deployable cross-encoder
+    student.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Fine-tunes a multimodal judge and distills its graded search-relevance
+      labels into a deployable cross-encoder student. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27420
+  publication_doi: 10.1145/3862868.3871507
+- id: arxiv:2612.27611
+  title: Uncovering the Agentic Cost of Low-Rank Compression
+  date: '2026-12-16'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.27611
+  doi: 10.48550/arXiv.2612.27611
+  authors:
+  - Daniel Agyei Asante
+  - Yang Li
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - tool-use
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Audits how low-rank compression harms agent capabilities and evaluates logit distillation and attention
+    alignment as recovery methods.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Audits how low-rank compression harms agent capabilities and evaluates
+      logit distillation and attention alignment as recovery methods. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27611
+- id: arxiv:2612.28156
+  title: 'IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28156
+  doi: 10.48550/arXiv.2612.28156
+  authors:
+  - Vuong Hoang Tran
+  - Chi Khanh Pham
+  - Linh Van Ngo
+  - Ngoc-Thanh Dinh
+  - Thien Huu Nguyen
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Aligns teacher and student prefix updates across different tokenizers while weighting informative teacher
+    layers.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Aligns teacher and student prefix updates across different tokenizers
+      while weighting informative teacher layers. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28156
+- id: arxiv:2612.28168
+  title: Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28168
+  doi: 10.48550/arXiv.2612.28168
+  authors:
+  - Zinan Liu
+  - Soumyaratna Debnath
+  - Zhaolin Men
+  - Lin Wang
+  arxiv_categories:
+  - cs.CV
+  - cs.LG
+  - cs.NE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - vlm
+  - multimodal
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Distills continuous VLM representations into a compact spiking student for energy-efficient multimodal
+    reasoning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Distills continuous VLM representations into a compact spiking student
+      for energy-efficient multimodal reasoning. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28168
+- id: arxiv:2612.28238
+  title: 'A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28238
+  doi: 10.48550/arXiv.2612.28238
+  authors:
+  - Runyang You
+  - Zhiyuan Liu
+  - Juntao Cheng
+  - Tiezheng Yu
+  - Yongqi Li
+  - Wenjie Li
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - on-policy-distillation
+  - distillation
+  - reinforcement-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Introduces Depth-MOPD, which dynamically distills intermediate-layer predictions from multiple RL specialists
+    into one student.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Introduces Depth-MOPD, which dynamically distills intermediate-layer
+      predictions from multiple RL specialists into one student. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28238
+- id: arxiv:2612.28253
+  title: 'Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28253
+  doi: 10.48550/arXiv.2612.28253
+  authors:
+  - Xinyu Yang
+  - Qinghua Lin
+  - Xin Liu
+  arxiv_categories:
+  - cs.AI
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - on-policy-distillation
+  - distillation
+  - reinforcement-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Projects privileged teacher targets into an executable KL neighborhood using advantages from student continuations.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Projects privileged teacher targets into an executable KL neighborhood
+      using advantages from student continuations. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28253
+- id: arxiv:2612.28382
+  title: 'WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28382
+  doi: 10.48550/arXiv.2612.28382
+  authors:
+  - Dailiang Wen
+  - Zhaocheng Lin
+  - Yijun Liang
+  - Zhaokai Liang
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - multimodal
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Distills large text-image embedding teachers directly into a compact low-bit student using similarity-ranking
+    supervision.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Distills large text-image embedding teachers directly into a compact
+      low-bit student using similarity-ranking supervision. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28382
+- id: arxiv:2612.28478
+  title: 'Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28478
+  doi: 10.48550/arXiv.2612.28478
+  authors:
+  - Yongxian Wei
+  - Jiafei Lyu
+  - Saiyong Yang
+  - Chun Yuan
+  - Li Shen
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - on-policy-distillation
+  - sft
+  - distillation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Initializes multi-teacher on-policy distillation from merged experts and selectively preserves verified
+    student strengths.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Initializes multi-teacher on-policy distillation from merged experts
+      and selectively preserves verified student strengths. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28478
+- id: arxiv:2612.28714
+  title: 'Don''t Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28714
+  doi: 10.48550/arXiv.2612.28714
+  authors:
+  - Marc Lafon
+  - Elias Ramzi
+  - Monika Wysoczańska
+  - Spyros Gidaris
+  - Renaud Marlet
+  arxiv_categories:
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - data-selection
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Softly gates alignment-sensitive losses while retaining teacher representation supervision for weak image-text
+    pairs.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Softly gates alignment-sensitive losses while retaining teacher representation
+      supervision for weak image-text pairs. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28714
+- id: arxiv:2612.28848
+  title: 'Kwen: From Post-Trained Qwen to Fixed-State Recurrence'
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.28848
+  doi: 10.48550/arXiv.2612.28848
+  authors:
+  - Jiajun Huang
+  - Chengyuan Li
+  - Feiyu Yin
+  - TungYu Yeung
+  arxiv_categories:
+  - cs.LG
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reasoning
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Converts post-trained Qwen teachers into fixed-state recurrent students through parameter transfer, mixer
+    supervision, and fine-tuning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Converts post-trained Qwen teachers into fixed-state recurrent students
+      through parameter transfer, mixer supervision, and fine-tuning. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28848
+- id: arxiv:2612.29026
+  title: What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.29026
+  doi: 10.48550/arXiv.2612.29026
+  authors:
+  - Chaofan Pan
+  - Yonghao Li
+  - Xin Yang
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - continual-learning
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Isolates which stored-logit coordinates preserve cross-task discrimination during class-incremental distillation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Isolates which stored-logit coordinates preserve cross-task discrimination
+      during class-incremental distillation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29026
+- id: arxiv:2612.29214
+  title: Logical Distillation of Transformer Encoders
+  date: '2026-12-17'
+  direction: distillation
+  url: https://arxiv.org/abs/2612.29214
+  doi: 10.48550/arXiv.2612.29214
+  authors:
+  - Matteo Forasassi
+  - Thomas Gärtner
+  - Thomas Lukasiewicz
+  - Sagar Malhotra
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - safety
+  - knowledge-transfer
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Extracts interpretable temporal-logic formulas from transformer encoders through iterative logical distillation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Extracts interpretable temporal-logic formulas from transformer encoders
+      through iterative logical distillation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29214
+- id: arxiv:2612.25922
+  title: 'AFTD: An Open Programme for Auto-Formalizing Theoretical Domains'
+  date: '2026-12-16'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.25922
+  doi: 10.48550/arXiv.2612.25922
+  authors:
+  - Xinrun Wang
+  - Chang Yang
+  - Shiji Xing
+  - Runsheng Yu
+  - Bo Li
+  arxiv_categories:
+  - cs.LO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - coding-agent
+  - self-improvement
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Runs a verifier-grounded autonomous theorem-proving loop that lets Lean decide which agent-generated proofs
+    and prover changes persist.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Runs a verifier-grounded autonomous theorem-proving loop that lets Lean
+      decide which agent-generated proofs and prover changes persist. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.25922
+- id: arxiv:2612.28498
+  title: 'Filter, Learn, Anchor: Verified Transition Amplification for Recursive Synthetic Data'
+  date: '2026-12-16'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.28498
+  doi: 10.48550/arXiv.2612.28498
+  authors:
+  - Aarav Kulshrestha
+  - Saisriram Lanke
+  - Tarun Srinivasan Muthumari
+  - Sai Mihir Ganapuram
+  - Shivank Garg
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - self-improvement
+  - synthetic-data
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Tests verified transition amplification as a constructive safeguard for recursive synthetic-data training
+    and identifies distributional drift that verification misses.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Tests verified transition amplification as a constructive safeguard
+      for recursive synthetic-data training and identifies distributional drift that verification misses. Title, authors,
+      identifier, normalized arXiv DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier
+      also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28498
+- id: arxiv:2612.27975
+  title: Forging Obstacles into Reasoning via Guided Exploration
+  date: '2026-12-17'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.27975
+  doi: 10.48550/arXiv.2612.27975
+  authors:
+  - Shuyang Jiang
+  - Wei Liu
+  - Peixian Chen
+  - Weibo Gu
+  - Xing Sun
+  - Qiang Lin
+  - Ya Zhang
+  - Yanfeng Wang
+  - Yu Wang
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - reinforcement-learning
+  - reasoning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Turns failed mathematical attempts into self-generated subproblems that restore contrastive reward for
+    all-incorrect RL groups.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Turns failed mathematical attempts into self-generated subproblems that
+      restore contrastive reward for all-incorrect RL groups. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27975
+- id: arxiv:2612.27998
+  title: Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning
+  date: '2026-12-17'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.27998
+  doi: 10.48550/arXiv.2612.27998
+  authors:
+  - Zehan Qi
+  - Xiaoyu Fan
+  - Wei Xu
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - sft
+  - reinforcement-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Separates recall from inference and trains AgentTool RL with distinct objectives for medical reasoning
+    and on-demand parametric recall.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Separates recall from inference and trains AgentTool RL with distinct
+      objectives for medical reasoning and on-demand parametric recall. Title, authors, identifier, normalized arXiv DOI,
+      categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.27998
+- id: arxiv:2612.28117
+  title: 'RootReasoner: Root Cause Analysis with Self-Rectified LLMs'
+  date: '2026-12-17'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.28117
+  doi: 10.48550/arXiv.2612.28117
+  authors:
+  - Pengcheng Zhang
+  - Hui He
+  - Yi Zhang
+  - David Lo
+  - Debin Gao
+  - Guansong Pang
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reasoning
+  - self-improvement
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Optimizes token-level reasoning distributions with self-rectification and synthetic structured rationales
+    for root-cause analysis.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Optimizes token-level reasoning distributions with self-rectification
+      and synthetic structured rationales for root-cause analysis. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28117
+- id: arxiv:2612.29132
+  title: 'Recurva: Explicit Recursive Self-Improvement via Nested Loops'
+  date: '2026-12-17'
+  direction: reasoning-self-improvement
+  url: https://arxiv.org/abs/2612.29132
+  doi: 10.48550/arXiv.2612.29132
+  authors:
+  - Yilong Xu
+  - Zilin Wang
+  - Hangyu Ran
+  - Shuangjie Fan
+  - Zhuang Yu
+  - Minrui Xu
+  - Jiaqi Yuan
+  - Haochen Tan
+  - Zhong-Zhi Li
+  - Chang Shu
+  - Zihao Zhou
+  - Xiao Liang
+  - Shiyu Ni
+  - Jingzhe Zhu
+  - Shijie Zhang
+  - Qingqing Sun
+  - Yinhong Liu
+  - Zhijiang Guo
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - self-improvement
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Makes recursive self-improvement explicit through nested optimization loops, sealed evaluation, snapshots,
+    and resource accounting.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Makes recursive self-improvement explicit through nested optimization
+      loops, sealed evaluation, snapshots, and resource accounting. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29132
+- id: arxiv:2612.28107
+  title: '0xClaw: Autonomous Open-ended Agents with Phase-aware Budget Allocation and Temporal Pressure'
+  date: '2026-09-02'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28107
+  doi: 10.48550/arXiv.2612.28107
+  authors:
+  - Yu Zhou
+  - Xinyuan Dou
+  - Yudong Cao
+  - Junhao Song
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reasoning
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Fine-tunes a small budget router to allocate time, tokens, reasoning effort, and repairs across phases
+    of open-ended agent work.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Fine-tunes a small budget router to allocate time, tokens, reasoning
+      effort, and repairs across phases of open-ended agent work. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28107
+- id: arxiv:2612.29140
+  title: 'Verifiable Literature Surveys with an Agent Skill: Evaluation on Three Benchmarks and Refinement from Its Own Traces'
+  date: '2026-10-08'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29140
+  doi: 10.48550/arXiv.2612.29140
+  authors:
+  - Li Ju
+  - Hanyu Zhang
+  - Yage Geng
+  - Songyuan Zhang
+  - Yuankai Ying
+  - Yang Shi
+  - Yue Zhang
+  - Qi Zhang
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - agent-skill
+  - coding-agent
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Evaluates a provenance-constrained literature-survey skill and refines it from diagnosed execution traces.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Evaluates a provenance-constrained literature-survey skill and refines
+      it from diagnosed execution traces. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29140
+- id: arxiv:2612.28207
+  title: 'Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf'
+  date: '2026-10-31'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28207
+  doi: 10.48550/arXiv.2612.28207
+  authors:
+  - Seungjae Ryan Lee
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  - cs.LG
+  - cs.MA
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Tests static warnings, verbatim history, and structured scratchpads as memory interventions for consistency
+    in multi-agent dialogue.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Tests static warnings, verbatim history, and structured scratchpads
+      as memory interventions for consistency in multi-agent dialogue. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28207
+- id: arxiv:2612.27408
+  title: 'Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents'
+  date: '2026-12-16'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27408
+  doi: 10.48550/arXiv.2612.27408
+  authors:
+  - Zijian Xu
+  - Hongyu Chen
+  - Tahmid Hussain
+  - Qi Xu
+  - Md Mahmudul Hasan
+  - Mei Liu
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - self-improvement
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Qualifies case-derived clinical-agent memories on patient-disjoint outcomes before allowing later reuse.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Qualifies case-derived clinical-agent memories on patient-disjoint outcomes
+      before allowing later reuse. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission date
+      matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27408
+- id: arxiv:2612.27552
+  title: 'acumen: optimizing package-specific agentic skills'
+  date: '2026-12-16'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27552
+  doi: 10.48550/arXiv.2612.27552
+  authors:
+  - Pau Badia-i-Mompel
+  - Severin Dicks
+  - Tim Treis
+  - Fabian J. Theis
+  - Anshul Kundaje
+  arxiv_categories:
+  - cs.AI
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - agent-skill
+  - coding-agent
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Iteratively optimizes package-specific coding-agent skills from held-out task outcomes, loading behavior,
+    and execution cost.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Iteratively optimizes package-specific coding-agent skills from held-out
+      task outcomes, loading behavior, and execution cost. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27552
+- id: arxiv:2612.27557
+  title: 'Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models'
+  date: '2026-12-16'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27557
+  doi: 10.48550/arXiv.2612.27557
+  authors:
+  - Eyal Weiss
+  - Yulun Zhang
+  - Philip Huang
+  - He Jiang
+  - Jiaoyang Li
+  arxiv_categories:
+  - cs.AI
+  - cs.MA
+  - cs.RO
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Uses an LLM inside an evolutionary loop to rewrite path-planning decision functions for new robot footprints
+    and dynamics.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Uses an LLM inside an evolutionary loop to rewrite path-planning decision
+      functions for new robot footprints and dynamics. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27557
+- id: arxiv:2612.28492
+  title: 'Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE'
+  date: '2026-12-16'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28492
+  doi: 10.48550/arXiv.2612.28492
+  authors:
+  - Jie Wu
+  - Qian Li
+  - Yixiong Zou
+  - Cong Xiang
+  - Yangru Huang
+  - Xun Liu
+  - Xin Xu
+  - Haibin Lv
+  - Jianyong Wang
+  - Jun Zhang
+  - Jie Jiang
+  arxiv_categories:
+  - cs.MA
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Evolves multi-agent search rules for proposal, allocation, rewards, disclosure, and contribution credit
+    from execution feedback.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Evolves multi-agent search rules for proposal, allocation, rewards,
+      disclosure, and contribution credit from execution feedback. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28492
+- id: arxiv:2612.27692
+  title: 'PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27692
+  doi: 10.48550/arXiv.2612.27692
+  authors:
+  - Fan Shu
+  - Yite Wang
+  - Ruofan Wu
+  - Boyi Liu
+  - Zhewei Yao
+  - Yuxiong He
+  - Feng Yan
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - reward-verifier
+  - agent-skill
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Profiles data-science tasks and repeatedly retrieves stage-specific, validated agent skills from a curated
+    knowledge base.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Profiles data-science tasks and repeatedly retrieves stage-specific,
+      validated agent skills from a curated knowledge base. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27692
+- id: arxiv:2612.27839
+  title: 'VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27839
+  doi: 10.48550/arXiv.2612.27839
+  authors:
+  - Wenzhe Huang
+  - Jiabao Dou
+  - Canran Xiao
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Learns when agent failure memories justify probing or revising a proposed action under regression-risk
+    and compute constraints.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Learns when agent failure memories justify probing or revising a proposed
+      action under regression-risk and compute constraints. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27839
+- id: arxiv:2612.27881
+  title: 'AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.27881
+  doi: 10.48550/arXiv.2612.27881
+  authors:
+  - Yulun Zhang
+  - Yimin Tang
+  - Erdem Bıyık
+  - Sven Koenig
+  - Jiaoyang Li
+  arxiv_categories:
+  - cs.MA
+  - cs.AI
+  - cs.RO
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Uses LLMs and simulation feedback to discover interpretable guidance-graph algorithms that transfer across
+    multi-agent maps.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Uses LLMs and simulation feedback to discover interpretable guidance-graph
+      algorithms that transfer across multi-agent maps. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27881
+- id: arxiv:2612.28037
+  title: How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA
+    for Tool Use
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28037
+  doi: 10.48550/arXiv.2612.28037
+  authors:
+  - Sirisilp Kongsilp
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - agent-skill
+  - tool-use
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Compares notes, retrieval, and LoRA under perfect feedback to measure how small language models acquire
+    multi-turn tool-use skills on the job.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Compares notes, retrieval, and LoRA under perfect feedback to measure
+      how small language models acquire multi-turn tool-use skills on the job. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28037
+- id: arxiv:2612.28144
+  title: 'Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28144
+  doi: 10.48550/arXiv.2612.28144
+  authors:
+  - Takumi Otsuka
+  - Kentaroh Toyoda
+  - Alex Leung
+  - Bhuvaneswari U
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Audits source revocation in persistent agent memories and shows that support-set tracking prevents specific
+    over-retention and over-redaction failures.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Audits source revocation in persistent agent memories and shows that
+      support-set tracking prevents specific over-retention and over-redaction failures. Title, authors, identifier, normalized
+      arXiv DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the
+      2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28144
+- id: arxiv:2612.28175
+  title: 'WeLA: Everything as Evidence for Local Personal Agents'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28175
+  doi: 10.48550/arXiv.2612.28175
+  authors:
+  - Zhiqiang Yuan
+  - Jinzhe Liu
+  - Liwei Yang
+  - Yang Liu
+  - Qiwei Yan
+  - Zhongyan Hou
+  - Yu Qiu
+  - Xudong Yan
+  - Peixiang Luo
+  - Jiapei Zhang
+  - Ying Deng
+  - Jie Zhou
+  - Jinchao Zhang
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  - cs.IR
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reasoning
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains an evidence-role classifier and outcome-gated trajectory reward for bounded, provenance-preserving
+    personal-agent memory.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains an evidence-role classifier and outcome-gated trajectory reward
+      for bounded, provenance-preserving personal-agent memory. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28175
+- id: arxiv:2612.28290
+  title: 'Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28290
+  doi: 10.48550/arXiv.2612.28290
+  authors:
+  - Siqi Miao
+  - Xuehan Xiong
+  - Youbao Tang
+  - Bo Wu
+  - Pan Li
+  - Ting Yu
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reinforcement-learning
+  - reward-verifier
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Post-trains a search agent with self-guided task synthesis, supervised fine-tuning, and asynchronous reinforcement
+    learning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Post-trains a search agent with self-guided task synthesis, supervised
+      fine-tuning, and asynchronous reinforcement learning. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28290
+- id: arxiv:2612.28293
+  title: 'GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28293
+  doi: 10.48550/arXiv.2612.28293
+  authors:
+  - Xinyi Zhou
+  - Yi Li
+  - Weiheng Li
+  - Yipeng Wei
+  - Hongda Li
+  - Shuo Sun
+  - Yajiao Wang
+  - Yu Lei
+  - Hongcheng Gao
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - coding-agent
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines evolving-requirement evaluation, active specification memory, and trajectory fine-tuning for
+    multimodal coding agents.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines evolving-requirement evaluation, active specification memory,
+      and trajectory fine-tuning for multimodal coding agents. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28293
+- id: arxiv:2612.28330
+  title: 'FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28330
+  doi: 10.48550/arXiv.2612.28330
+  authors:
+  - Ziming Dai
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains a contrastive translator that preserves content-dependent KV transfer between heterogeneous language
+    models.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains a contrastive translator that preserves content-dependent KV
+      transfer between heterogeneous language models. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28330
+- id: arxiv:2612.28436
+  title: 'RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28436
+  doi: 10.48550/arXiv.2612.28436
+  authors:
+  - Shukai Liu
+  - Yu Zhou
+  - Qimin Xu
+  - Siyu Wang
+  - Cailian Chen
+  - Xinping Guan
+  arxiv_categories:
+  - cs.AI
+  - cs.AR
+  - cs.MA
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - sft
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains an RTL strategy planner with SFT and field-attributed GRPO to revise multi-agent workflows from
+    tool feedback.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains an RTL strategy planner with SFT and field-attributed GRPO to
+      revise multi-agent workflows from tool feedback. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28436
+- id: arxiv:2612.28456
+  title: 'When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28456
+  doi: 10.48550/arXiv.2612.28456
+  authors:
+  - Zihang Yu
+  - Ruitong Liu
+  - Siyuan Li
+  - Junyu Lin
+  - Yuxuan Tian
+  - Xiaocen Liu
+  - Lai Wei
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Shows how token-loss normalization and action-aligned observation targets determine whether world-model
+    supervision helps multi-turn agent control.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Shows how token-loss normalization and action-aligned observation targets
+      determine whether world-model supervision helps multi-turn agent control. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28456
+- id: arxiv:2612.28517
+  title: 'From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28517
+  doi: 10.48550/arXiv.2612.28517
+  authors:
+  - Ruohan Xu
+  - Anjie Xu
+  - Leye Wang
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Packages closed-loop LaTeX verification as reusable agent skills that evolve from repository-level failures.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Packages closed-loop LaTeX verification as reusable agent skills that
+      evolve from repository-level failures. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28517
+- id: arxiv:2612.28558
+  title: 'Let It Go: Reliable Online Evolution of System Policies with Humans Out of the Loop'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28558
+  doi: 10.48550/arXiv.2612.28558
+  authors:
+  - Jiahao Zhou
+  - Chengliang Lin
+  - Mingkai Dong
+  - Haibo Chen
+  arxiv_categories:
+  - cs.OS
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Evolves LLM-written system policies online while proof-backed checkers, sandboxing, and fallbacks constrain
+    every decision.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Evolves LLM-written system policies online while proof-backed checkers,
+      sandboxing, and fallbacks constrain every decision. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28558
+- id: arxiv:2612.28614
+  title: 'Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent
+    Continuity'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28614
+  doi: 10.48550/arXiv.2612.28614
+  authors:
+  - Heinrich von Helmolt
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Separates facts, abstractions, perspectives, and goals in provenance-typed agent memory and audits retraction
+    behavior.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Separates facts, abstractions, perspectives, and goals in provenance-typed
+      agent memory and audits retraction behavior. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28614
+- id: arxiv:2612.28647
+  title: Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28647
+  doi: 10.48550/arXiv.2612.28647
+  authors:
+  - Junlong Li
+  - Chao Hao
+  - Zhengru Fang
+  - Lap-Pui Chau
+  - Yi Wang
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - reinforcement-learning
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Creates a continuous self-verification reward for label-free GUI grounding and uses it for test-time RL
+    and GRPO augmentation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Creates a continuous self-verification reward for label-free GUI grounding
+      and uses it for test-time RL and GRPO augmentation. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28647
+- id: arxiv:2612.28717
+  title: Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28717
+  doi: 10.48550/arXiv.2612.28717
+  authors:
+  - Xuyuan Liu
+  - Yeon Seonwoo
+  - Limeng Cui
+  - Tianyu Cao
+  - Duanshun Li
+  - Zhenyu Liao
+  - Sheikh Muhammad Sarwar
+  - Haiyang Zhang
+  - Yujun Yan
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - tool-use
+  - credit-assignment
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Reattributes sparse terminal rewards to early agent turns through counterfactual local influence and terminal
+    hindsight.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Reattributes sparse terminal rewards to early agent turns through counterfactual
+      local influence and terminal hindsight. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28717
+- id: arxiv:2612.28888
+  title: History-Aware and Scope-Constrained Skill Evolution for Coding Agents
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28888
+  doi: 10.48550/arXiv.2612.28888
+  authors:
+  - Xuyang Zheng
+  - Zhonghao Jiang
+  - Zhongxin Liu
+  - Tao Jiang
+  - Jianfeng Chen
+  - Shuiguang Deng
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - coding-agent
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Constrains coding-agent skill retrieval and revision with repository scope and a versioned evolution-history
+    graph.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Constrains coding-agent skill retrieval and revision with repository
+      scope and a versioned evolution-history graph. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28888
+- id: arxiv:2612.28909
+  title: 'EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28909
+  doi: 10.48550/arXiv.2612.28909
+  authors:
+  - Matvey Kairov
+  - Ivan Rodkin
+  - Mikhail Burtsev
+  - Yuri Kuratov
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Learns a query-independent energy function whose test-time optimization writes compact downstream-supervised
+    memory states.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Learns a query-independent energy function whose test-time optimization
+      writes compact downstream-supervised memory states. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28909
+- id: arxiv:2612.28910
+  title: 'GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.28910
+  doi: 10.48550/arXiv.2612.28910
+  authors:
+  - Seyed Mehdi Ayyoubzadeh
+  - Yang Wang
+  - Yuanhao Yu
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - vlm
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Learns a goal-conditioned representation that retrieves functionally useful prior GUI states for application-specific
+    agents.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Learns a goal-conditioned representation that retrieves functionally
+      useful prior GUI states for application-specific agents. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28910
+- id: arxiv:2612.29005
+  title: 'Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29005
+  doi: 10.48550/arXiv.2612.29005
+  authors:
+  - Junjie Chen
+  - Yanbin Hao
+  - Pengyu Liu
+  - Meng Wang
+  arxiv_categories:
+  - cs.CL
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multimodal
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Co-evolves concise multimodal guidelines and tools for agents that detect subtle nonverbal changes in
+    long interactions.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Co-evolves concise multimodal guidelines and tools for agents that detect
+      subtle nonverbal changes in long interactions. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29005
+- id: arxiv:2612.29028
+  title: 'MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29028
+  doi: 10.48550/arXiv.2612.29028
+  authors:
+  - Yukai Wu
+  - Yunpeng Huan
+  - Shuai Zheng
+  - Hongguang Zhu
+  - Zhenfeng Zhu
+  - Chuangchuang Tan
+  - Yao Zhao
+  - Kunlun He
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - agent-memory
+  - agent-skill
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains a GRPO policy router to choose structured writing, conflict, retrieval, fusion, and answering skills
+    for persistent memory.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains a GRPO policy router to choose structured writing, conflict,
+      retrieval, fusion, and answering skills for persistent memory. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29028
+- id: arxiv:2612.29038
+  title: 'daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29038
+  doi: 10.48550/arXiv.2612.29038
+  authors:
+  - Yikun Wang
+  - Zhen Huang
+  - Xuefeng Li
+  - Chenglin Li
+  - Shijie Xia
+  - Pengfei Liu
+  arxiv_categories:
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reward-verifier
+  - data-selection
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Fine-tunes deep-research agents on selected synthetic search trajectories while filtering looping teacher
+    behavior.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Fine-tunes deep-research agents on selected synthetic search trajectories
+      while filtering looping teacher behavior. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29038
+- id: arxiv:2612.29065
+  title: 'Stability of deep test-time-training memories: divergence and silent collapse'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29065
+  doi: 10.48550/arXiv.2612.29065
+  authors:
+  - Joseph Léger
+  - Amaury Planquart
+  - Lai Xing Ng
+  - Joo Hwee Lim
+  - Christophe Jouffrais
+  - Benoit R Cottereau
+  - Qianli Xu
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Audits divergence and silent rank collapse in continuously updated neural test-time memories and derives
+    concrete stability diagnostics.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Audits divergence and silent rank collapse in continuously updated neural
+      test-time memories and derives concrete stability diagnostics. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29065
+- id: arxiv:2612.29081
+  title: 'From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29081
+  doi: 10.48550/arXiv.2612.29081
+  authors:
+  - Hao Zhou
+  - Yan Xin
+  - Mandar Kulkarni
+  - William Xia
+  - Eyong Kim
+  - Jianzhong
+  - Zhang
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - tool-use
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Values agent memories by marginal downstream utility and selects them from accumulated task trajectories
+    without new rollouts.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Values agent memories by marginal downstream utility and selects them
+      from accumulated task trajectories without new rollouts. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29081
+- id: arxiv:2612.29131
+  title: 'EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29131
+  doi: 10.48550/arXiv.2612.29131
+  authors:
+  - Yifan Zhou
+  - Wenhao Wang
+  - Ruiwen Hu
+  - Yaxin Du
+  - Yijun Lu
+  - Lifeng Fan
+  - Siheng Chen
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - tool-use
+  - self-improvement
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Diagnoses tool-agent weaknesses, synthesizes targeted trajectories with a world simulator, and applies
+    supervised fine-tuning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Diagnoses tool-agent weaknesses, synthesizes targeted trajectories with
+      a world simulator, and applies supervised fine-tuning. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29131
+- id: arxiv:2612.29210
+  title: 'TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery'
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29210
+  doi: 10.48550/arXiv.2612.29210
+  authors:
+  - Jiawei Wang
+  - Shenghao Wang
+  - Zexin Huang
+  - Peijie Ye
+  - Chuanqi Wang
+  - Qiwei Ma
+  - Quanlin Chen
+  - Zheqi Lv
+  - Xueqi Li
+  - Da Cao
+  - Tat-Seng Chua
+  arxiv_categories:
+  - cs.AI
+  - cs.CV
+  - cs.IR
+  - cs.MM
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - self-improvement
+  - multimodal
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Iteratively improves a multimodal taxonomy agent's tools and skills using versioned traces and evaluation
+    scores.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Iteratively improves a multimodal taxonomy agent''s tools and skills
+      using versioned traces and evaluation scores. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29210
+- id: arxiv:2612.29296
+  title: Executable contracts and version selection govern capability retention in artificial intelligence agents
+  date: '2026-12-17'
+  direction: agentic
+  url: https://arxiv.org/abs/2612.29296
+  doi: 10.48550/arXiv.2612.29296
+  authors:
+  - Tianyi Yu
+  - Lilin Wang
+  arxiv_categories:
+  - cs.AI
+  - cs.RO
+  - cs.SE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Uses executable contracts, qualification checks, version selection, and rollback gates to preserve transferable
+    agent programs across handoffs.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Uses executable contracts, qualification checks, version selection,
+      and rollback gates to preserve transferable agent programs across handoffs. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.29296
+- id: arxiv:2612.27653
+  title: 'SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard'
+  date: '2026-12-16'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.27653
+  doi: 10.48550/arXiv.2612.27653
+  authors:
+  - Shahrzad Esmat
+  - Sriram Chakaravarthy
+  - Kiran Byadarhaly
+  - Ali Jannesari
+  - Harish Kashyap
+  arxiv_categories:
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - rlvr
+  - reinforcement-learning
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Selects hard-but-not-hardest visual questions for VLM RLVR and compares the resulting generalization with
+    random and confidence-band curricula.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Selects hard-but-not-hardest visual questions for VLM RLVR and compares
+      the resulting generalization with random and confidence-band curricula. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.27653
+- id: arxiv:2612.27663
+  title: Streaming Contextual Biasing for On-Device Speech LLMs
+  date: '2026-12-16'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.27663
+  doi: 10.48550/arXiv.2612.27663
+  authors:
+  - Mohammad Sadegh Rasooli
+  - Chao-Wei Huang
+  - Suwon Shon
+  arxiv_categories:
+  - cs.CL
+  - cs.SD
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reinforcement-learning
+  - multimodal-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines contextual-biasing SFT and reward-aware RL to adapt a streaming on-device speech language model.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines contextual-biasing SFT and reward-aware RL to adapt a streaming
+      on-device speech language model. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27663
+- id: arxiv:2612.28042
+  title: Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in
+    Medical Visual Question Answering
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28042
+  doi: 10.48550/arXiv.2612.28042
+  authors:
+  - Huiseung Ryu
+  - Sion An
+  - Soopil Kim
+  - Sang Hyun Park
+  arxiv_categories:
+  - cs.CV
+  - cs.AI
+  - cs.CL
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - vlm
+  - multimodal-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Fine-tunes medical VLMs with a lightweight router trained to amplify input-specific important attention
+    heads.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Fine-tunes medical VLMs with a lightweight router trained to amplify
+      input-specific important attention heads. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28042
+- id: arxiv:2612.28142
+  title: 'Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28142
+  doi: 10.48550/arXiv.2612.28142
+  authors:
+  - Liang Cao
+  - Xize Cheng
+  - Dongjie Fu
+  - Weihao Wu
+  - Fuming You
+  - Zhiyong Wu
+  - Haifeng Hu
+  arxiv_categories:
+  - cs.SD
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - multimodal-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Activates parallel audio-token generation in a pretrained audio-language model through blockwise, modality-aware
+    supervised fine-tuning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Activates parallel audio-token generation in a pretrained audio-language
+      model through blockwise, modality-aware supervised fine-tuning. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28142
+- id: arxiv:2612.28186
+  title: 'Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28186
+  doi: 10.48550/arXiv.2612.28186
+  authors:
+  - Junfei Zhang
+  - Jinzhi Liao
+  - Hao Guo
+  - Jiuyang Tang
+  - Xiang Zhao
+  arxiv_categories:
+  - cs.CL
+  - cs.CV
+  - cs.MM
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multimodal
+  - safety
+  - reasoning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Creates a harmful-intent multimodal benchmark and shows that fine-tuning transfers sensitivity to real-world
+    reframing attacks.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Creates a harmful-intent multimodal benchmark and shows that fine-tuning
+      transfers sensitivity to real-world reframing attacks. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28186
+- id: arxiv:2612.28729
+  title: 'Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28729
+  doi: 10.48550/arXiv.2612.28729
+  authors:
+  - Aradhye Agarwal
+  arxiv_categories:
+  - cs.CL
+  - cs.SD
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - multimodal-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Adapts Qwen into a full-duplex conversational model using time-aligned synthetic dialogues and self-play-ready
+    stream training.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Adapts Qwen into a full-duplex conversational model using time-aligned
+      synthetic dialogues and self-play-ready stream training. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28729
+- id: arxiv:2612.28730
+  title: 'LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28730
+  doi: 10.48550/arXiv.2612.28730
+  authors:
+  - Hao Wu
+  - Zhenhong Zhou
+  - Zherui Li
+  - Tianlong Xu
+  - Haoyang Li
+  - Xing Fan
+  - Qingsong Wen
+  arxiv_categories:
+  - cs.AI
+  - cs.CL
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - sft
+  - distillation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines evidence-first multimodal SFT, verifier-backed GRPO, and harness-driven data refinement for mathematical
+    error diagnosis.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines evidence-first multimodal SFT, verifier-backed GRPO, and harness-driven
+      data refinement for mathematical error diagnosis. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28730
+- id: arxiv:2612.28781
+  title: 'Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.28781
+  doi: 10.48550/arXiv.2612.28781
+  authors:
+  - Yuanpeng He
+  - Lijian Li
+  - Chung-ju Huang
+  - Wenpin Jiao
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - test-time-adaptation
+  - multimodal-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Updates a small audiovisual fusion module at test time using reliability-routed alignment, entropy, and
+    diversity objectives.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Updates a small audiovisual fusion module at test time using reliability-routed
+      alignment, entropy, and diversity objectives. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28781
+- id: arxiv:2612.29397
+  title: 'EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration'
+  date: '2026-12-17'
+  direction: multimodal
+  url: https://arxiv.org/abs/2612.29397
+  doi: 10.48550/arXiv.2612.29397
+  authors:
+  - Fanzhe Yan
+  - An Wang
+  - Hankun Dai
+  - Ming Hu
+  - Jiaqi Yu
+  - Xuanyu Zheng
+  - Kaiyu Jiang
+  - Bin Wen
+  - Lin Wang
+  - Chengru Song
+  arxiv_categories:
+  - cs.LG
+  - cs.CV
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - reinforcement-learning
+  - vlm
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Reuses visual features and shared prefixes across rollout, training, and inference stages of long-video
+    VLM reinforcement learning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Reuses visual features and shared prefixes across rollout, training,
+      and inference stages of long-video VLM reinforcement learning. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29397
+- id: arxiv:2612.26436
+  title: 'FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation'
+  date: '2026-12-16'
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.26436
+  doi: 10.48550/arXiv.2612.26436
+  authors:
+  - Jiahao Pi
+  - Yijun Li
+  - Shiqian Tan
+  - Caiyuan Ye
+  - Canhui Li
+  - Hanyu Gao
+  - Quansheng Wu
+  - Chenlin Chai
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - sft
+  - reinforcement-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Unifies supervised fine-tuning and GRPO-style reinforcement learning inside a pretrained flow-based crystal
+    generator.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Unifies supervised fine-tuning and GRPO-style reinforcement learning
+      inside a pretrained flow-based crystal generator. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.26436
+- id: arxiv:2612.29305
+  title: 'ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation'
+  date: '2026-12-17'
+  direction: generative-media
+  url: https://arxiv.org/abs/2612.29305
+  doi: 10.48550/arXiv.2612.29305
+  authors:
+  - Hao Shi
+  - Yongxin Guo
+  - Xingyuan Bu
+  - Shilong Li
+  - Hao Zhou
+  - Kai Fan
+  - Qiangpeng Yang
+  - Shilei Wen
+  arxiv_categories:
+  - cs.AI
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - credit-assignment
+  - generative-model-post-training
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Assigns local reinforcement-learning credit to video-agent tool choices before their long-horizon renders
+    finish.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Assigns local reinforcement-learning credit to video-agent tool choices
+      before their long-horizon renders finish. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29305
+- id: arxiv:2612.27239
+  title: Offline Abstract World Model for Autonomous Racing from LiDAR
+  date: '2026-10-23'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27239
+  doi: 10.48550/arXiv.2612.27239
+  authors:
+  - Aimen Boukhari
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - reinforcement-learning
+  - robot-policy
+  - world-model
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Adapts an offline skill-world-model planning method to LiDAR racing and evaluates policy generalization
+    to unseen tracks.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Adapts an offline skill-world-model planning method to LiDAR racing
+      and evaluates policy generalization to unseen tracks. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27239
+- id: arxiv:2612.27250
+  title: Online Predictive Coding for Adaptive Shape Control of Soft Robots
+  date: '2026-10-26'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27250
+  doi: 10.48550/arXiv.2612.27250
+  authors:
+  - Baljinder Singh Bal
+  - Muhammad Sunny Nazeer
+  - Alexandre Pitti
+  - Laura Cohen
+  - Lola Cañamero
+  - Cecilia Laschi
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Uses online predictive coding and precision updates to adapt soft-robot control without another offline
+    dataset.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Uses online predictive coding and precision updates to adapt soft-robot
+      control without another offline dataset. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.27250
+- id: arxiv:2612.27251
+  title: 'AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control'
+  date: '2026-10-26'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27251
+  doi: 10.48550/arXiv.2612.27251
+  authors:
+  - Xianghui Ze
+  - Jiayu Ying
+  - Xin Jiang
+  - Xusen Guo
+  - Miaokun Chen
+  - Zixing Guo
+  - Shaoguo Wen
+  - Yijiao Zhu
+  - Zhibin Wang
+  - Xinyan Chen
+  - Tianle Feng
+  - Xin Zheng
+  - Jianyu Wu
+  - Wen Gao
+  - Junle Wang
+  - Xin Tan
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-memory
+  - multimodal
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines waypoint-conditioned visuomotor control with persistent topological memory for long-horizon vision-language
+    navigation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines waypoint-conditioned visuomotor control with persistent topological
+      memory for long-horizon vision-language navigation. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27251
+- id: arxiv:2612.27496
+  title: End-to-End Test-Time Training for Object Navigation
+  date: '2026-12-16'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27496
+  doi: 10.48550/arXiv.2612.27496
+  authors:
+  - Xinhao Li
+  - Hanrong Ye
+  - Yukang Chen
+  - Pavlo Molchanov
+  - Jan Kautz
+  - Sifei Liu
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - continual-learning
+  - test-time-adaptation
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Meta-learns an object-navigation policy initialization that can improve online from sparse DAgger corrections
+    at test time.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Meta-learns an object-navigation policy initialization that can improve
+      online from sparse DAgger corrections at test time. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27496
+- id: arxiv:2612.27750
+  title: 'Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27750
+  doi: 10.48550/arXiv.2612.27750
+  authors:
+  - Prathap Selvakumar
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - vlm
+  - safety
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines physical probes, Bayesian rejection, and a learned credit-assignment policy to verify VLM claims
+    before robot actions.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines physical probes, Bayesian rejection, and a learned credit-assignment
+      policy to verify VLM claims before robot actions. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27750
+- id: arxiv:2612.27871
+  title: Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27871
+  doi: 10.48550/arXiv.2612.27871
+  authors:
+  - Zesen Wang
+  - Ruixiao Zhu
+  - Wei Chen
+  - Ruihao Xiao
+  - Xinhai Sun
+  arxiv_categories:
+  - cs.AI
+  - cs.RO
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - distillation
+  - vla
+  - diffusion
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Introduces path-wise velocity distillation for flow-matching VLA policies, supervising the frozen teacher
+    field on student solver states.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Introduces path-wise velocity distillation for flow-matching VLA policies,
+      supervising the frozen teacher field on student solver states. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27871
+- id: arxiv:2612.27965
+  title: Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.27965
+  doi: 10.48550/arXiv.2612.27965
+  authors:
+  - Wenhao Li
+  - Yurong Liu
+  - Kai Kang
+  - Yilong Yin
+  - Liqiang Nie
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - synthetic-data
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Co-trains a VLA policy on time-aligned synthetic and real demonstrations, then averages training seeds
+    and guards deployed action chunks.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Co-trains a VLA policy on time-aligned synthetic and real demonstrations,
+      then averages training seeds and guards deployed action chunks. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.27965
+- id: arxiv:2612.28005
+  title: 'Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28005
+  doi: 10.48550/arXiv.2612.28005
+  authors:
+  - Yongjae Shin
+  - Seongmin Kim
+  - Jongseong Chae
+  - Jongeui Park
+  - Jeongwoo Park
+  - Youngchul Sung
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reinforcement-learning
+  - robot-policy
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Improves frozen pretrained robot policies through online-RL steering, action refinement, and candidate
+    selection modules.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Improves frozen pretrained robot policies through online-RL steering,
+      action refinement, and candidate selection modules. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28005
+- id: arxiv:2612.28265
+  title: 'Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28265
+  doi: 10.48550/arXiv.2612.28265
+  authors:
+  - Jingchen Nie
+  - Ningyue Wang
+  - Rongjin Zheng
+  - Guangqi Jiang
+  - Yuxuan Xu
+  - Kunqi Xu
+  - Mengdi Xu
+  - Mingyu Ding
+  - Xueyan Zou
+  arxiv_categories:
+  - cs.RO
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - world-model
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Co-evolves deformable-object simulation assets and robot policies through real-world experiments and deployment
+    feedback.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Co-evolves deformable-object simulation assets and robot policies through
+      real-world experiments and deployment feedback. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28265
+- id: arxiv:2612.28405
+  title: Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28405
+  doi: 10.48550/arXiv.2612.28405
+  authors:
+  - Daniel Jost
+  - Luca Paparusso
+  - Jörg Wagner
+  - Anna Rothenhäusler
+  - Raghu Rajan
+  - Joschka Bödecker
+  arxiv_categories:
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains driving adversaries with counterfactual value attribution so self-play exposes policy weaknesses
+    without rewarding trivial crashes.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains driving adversaries with counterfactual value attribution so
+      self-play exposes policy weaknesses without rewarding trivial crashes. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28405
+- id: arxiv:2612.28528
+  title: 'A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28528
+  doi: 10.48550/arXiv.2612.28528
+  authors:
+  - Jin Li
+  - Yijun Shen
+  - Mingxi Huang
+  - Boyao Yang
+  - Jingheng Ma
+  - Zhiwei Yu
+  - Sen Cui
+  - Changshui Zhang
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  - cs.RO
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - world-model
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains robot world models on deliberately perturbed actions so they learn consequences beyond expert demonstrations.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains robot world models on deliberately perturbed actions so they
+      learn consequences beyond expert demonstrations. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28528
+- id: arxiv:2612.28589
+  title: 'ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28589
+  doi: 10.48550/arXiv.2612.28589
+  authors:
+  - Xiefeng Wu
+  - Shu Zhang
+  - Gengyou Liu
+  - Yilan Lv
+  - Qixiang Han
+  - Zhiyang Han
+  - Xinchen Ma
+  - Yisong Ding
+  - Zhenhao Ma
+  - Mingyu Hu
+  arxiv_categories:
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - coding-agent
+  - self-improvement
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Recursively improves humanoid soccer policies with offline-to-online Q-learning, inherited rollouts, and
+    feedback-guided agent design.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Recursively improves humanoid soccer policies with offline-to-online
+      Q-learning, inherited rollouts, and feedback-guided agent design. Title, authors, identifier, normalized arXiv DOI,
+      categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28589
+- id: arxiv:2612.28667
+  title: 'SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28667
+  doi: 10.48550/arXiv.2612.28667
+  authors:
+  - Nilay Kushawaha
+  - Carlo Alessi
+  - Satvik Sharma
+  - Lorenzo Natale
+  - Egidio Falotico
+  - Fares Abu Dakka
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - agent-skill
+  - vla
+  - multimodal
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains a compact vision-language-action policy for proprioception-free soft-robot control with replay-based
+    continual skill retention.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains a compact vision-language-action policy for proprioception-free
+      soft-robot control with replay-based continual skill retention. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.28667
+- id: arxiv:2612.28804
+  title: 'SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28804
+  doi: 10.48550/arXiv.2612.28804
+  authors:
+  - Zinan Liu
+  - Zhaolin Men
+  - Chengbo Yan
+  - Qiutian Li
+  - Yawei Li
+  - Cheston Tan
+  - Lin Wang
+  arxiv_categories:
+  - cs.RO
+  - cs.LG
+  - cs.NE
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - world-model
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Combines a spiking world-action model with population search to refine robot plans under a fixed compute
+    budget.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Combines a spiking world-action model with population search to refine
+      robot plans under a fixed compute budget. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28804
+- id: arxiv:2612.28879
+  title: 'Native-RUA: Learning to Use Robots Beyond Action Policies'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28879
+  doi: 10.48550/arXiv.2612.28879
+  authors:
+  - Zidong Wang
+  - Bolun Wang
+  - Zile Wang
+  - Runjia Qian
+  - Guanjie Chen
+  - Fan Xie
+  - Xiaoyang Tang
+  - Yaokun Li
+  - Yuhan Zhou
+  - Xingyu Lai
+  - Zeyu Lu
+  - Xiangyuan Xue
+  - Fan Wu
+  - Yunyi Li
+  - Zexiang Liu
+  - Fei Kang
+  - Mengyin An
+  - Yaohui Wang
+  - Wanli Ouyang
+  - Yang Liu
+  - Yangguang Li
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - sft
+  - reinforcement-learning
+  - vla
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Post-trains a VLM for executable robot subgoals using continual pretraining, SFT, online RL, and consolidation
+    SFT.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Post-trains a VLM for executable robot subgoals using continual pretraining,
+      SFT, online RL, and consolidation SFT. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.28879
+- id: arxiv:2612.28974
+  title: 'FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.28974
+  doi: 10.48550/arXiv.2612.28974
+  authors:
+  - Tengteng Zhu
+  - Can Liu
+  - Feng Liang
+  - Wen Xiaolin
+  - Kai Yin
+  - Hao Wang
+  - Yong Wang
+  arxiv_categories:
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Federates shared language modules, pseudo-instruction generation, and feature alignment across heterogeneous
+    vision-language navigation agents.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Federates shared language modules, pseudo-instruction generation, and
+      feature alignment across heterogeneous vision-language navigation agents. Title, authors, identifier, normalized arXiv
+      DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.28974
+- id: arxiv:2612.29191
+  title: 'DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29191
+  doi: 10.48550/arXiv.2612.29191
+  authors:
+  - Jai Bardhan
+  - Elizaveta Isianova
+  - Josef Sivic
+  - Vladimir Petrik
+  arxiv_categories:
+  - cs.RO
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - world-model
+  - diffusion
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains one diffusion world model to provide both fast feature-space robot planning and full video generation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains one diffusion world model to provide both fast feature-space
+      robot planning and full video generation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29191
+- id: arxiv:2612.29249
+  title: Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29249
+  doi: 10.48550/arXiv.2612.29249
+  authors:
+  - Yuxiao Chen
+  - Maximilian Igl
+  - Peter Karkus
+  - Alexander Naumann
+  - Jef Packer
+  - Bertrand Douillard
+  - Michael Watson
+  - Lan Feng
+  - Boris Ivanovic
+  - Marco Pavone
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - grpo
+  - sft
+  - distillation
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Post-trains driving VLAs in closed loop with Flow-GRPO, supervised fine-tuning, and corrected self-distillation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Post-trains driving VLAs in closed loop with Flow-GRPO, supervised fine-tuning,
+      and corrected self-distillation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29249
+- id: arxiv:2612.29261
+  title: Imitative Autonomous Play for Robotic World Model Data Collection
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29261
+  doi: 10.48550/arXiv.2612.29261
+  authors:
+  - Albert J. Zhai
+  - Huang Huang
+  - Yide Shentu
+  - Philipp Wu
+  arxiv_categories:
+  - cs.RO
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - robot-policy
+  - world-model
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Learns an autonomous robot-play policy from limited teleoperation to collect diverse world-model training
+    data with less human effort.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Learns an autonomous robot-play policy from limited teleoperation to
+      collect diverse world-model training data with less human effort. Title, authors, identifier, normalized arXiv DOI,
+      categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18
+      primary category listing.'
+    url: https://arxiv.org/abs/2612.29261
+- id: arxiv:2612.29342
+  title: 'SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29342
+  doi: 10.48550/arXiv.2612.29342
+  authors:
+  - Hao Chen
+  - Guodong Lv
+  - Kewei Zhang
+  - Wenbo Huang
+  - Yintianrun Zhang
+  - Daquan Zhou
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - vla
+  - world-model
+  - diffusion
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Trains a compact flow-matching world-action model on frozen visual features for real-time closed-loop
+    manipulation.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Trains a compact flow-matching world-action model on frozen visual features
+      for real-time closed-loop manipulation. Title, authors, identifier, normalized arXiv DOI, categories, and first-submission
+      date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29342
+- id: arxiv:2612.29367
+  title: 'DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29367
+  doi: 10.48550/arXiv.2612.29367
+  authors:
+  - Shuhong Zheng
+  - Sushant Veer
+  - Thomas Tian
+  - Han Qi
+  - Yulong Cao
+  - Chaowei Xiao
+  - Yan Wang
+  - Igor Gilitschenski
+  - Boris Ivanovic
+  - Marco Pavone
+  - Xinshuo Weng
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - world-model
+  - safety
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Adapts a pretrained world model to unsafe driving footage, synthesizes safety-critical data, and fine-tunes
+    driving policies on recovery trajectories.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Adapts a pretrained world model to unsafe driving footage, synthesizes
+      safety-critical data, and fine-tunes driving policies on recovery trajectories. Title, authors, identifier, normalized
+      arXiv DOI, categories, and first-submission date matched canonical arXiv metadata; the identifier also appeared in the
+      2026-12-18 primary category listing.'
+    url: https://arxiv.org/abs/2612.29367
+- id: arxiv:2612.29375
+  title: 'WAMology: What Matters in World Action Modeling'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29375
+  doi: 10.48550/arXiv.2612.29375
+  authors:
+  - Elie Aljalbout
+  - Moritz Reuss
+  - Alperen Degirmenci
+  - Jenai Xuning Yang
+  - Yashraj Narang
+  - Fabio Ramos
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  - cs.CV
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - vlm
+  - world-model
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Ablates video pretraining, joint video loss, future conditioning, and architecture across more than 200
+    world-action policies.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Ablates video pretraining, joint video loss, future conditioning, and
+      architecture across more than 200 world-action policies. Title, authors, identifier, normalized arXiv DOI, categories,
+      and first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29375
+- id: arxiv:2612.29411
+  title: 'What Your Policy Cannot See: Robot Data Curation via Observability Estimation'
+  date: '2026-12-17'
+  direction: embodied-vla
+  url: https://arxiv.org/abs/2612.29411
+  doi: 10.48550/arXiv.2612.29411
+  authors:
+  - Tian Gao
+  - Zhengxu Yan
+  - Anubha Mahajan
+  - Rohan Tan Bhowmik
+  - Joey Hejna
+  - Dorsa Sadigh
+  - Chelsea Finn
+  arxiv_categories:
+  - cs.RO
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - codex-daily-radar
+  classification_method: primary-source-review
+  tags:
+  - data-selection
+  - robot-policy
+  - embodied-policy-learning
+  search_date: '2026-12-18'
+  search_query: authoritative arXiv cs.CL/cs.LG/cs.AI past-week listings, announced 2026-12-18 with overlap through 2026-12-14;
+    canonical abstract review
+  inclusion_reason: Ranks robot demonstrations by action-relevant observability and filters low-information examples before
+    imitation learning.
+  source_evidence:
+    source: arXiv category listing and canonical abstract page
+    checked_at: '2026-12-18T08:28:09-06:00'
+    evidence: 'Canonical abstract supports inclusion: Ranks robot demonstrations by action-relevant observability and filters
+      low-information examples before imitation learning. Title, authors, identifier, normalized arXiv DOI, categories, and
+      first-submission date matched canonical arXiv metadata; the identifier also appeared in the 2026-12-18 primary category
+      listing.'
+    url: https://arxiv.org/abs/2612.29411
