@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**2897 papers**: 6 curated and 2891 academic discovery candidates.
+**2921 papers**: 6 curated and 2915 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐24 · [Nov](#2026-11) ◐10 · [Oct](#2026-10) ✓115 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓72 · [Jun](#2026-06) ✓101 · [May](#2026-05) ✓133 · [Apr](#2026-04) ✓101 · [Mar](#2026-03) ✓104 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ✓96
+- [2026](#2026) — [Dec](#2026-12) ◐48 · [Nov](#2026-11) ◐10 · [Oct](#2026-10) ✓115 · [Sep](#2026-09) ✓20 · [Aug](#2026-08) ✓59 · [Jul](#2026-07) ✓72 · [Jun](#2026-06) ✓101 · [May](#2026-05) ✓133 · [Apr](#2026-04) ✓101 · [Mar](#2026-03) ✓104 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ✓96
 - [2025](#2025) — [Dec](#2025-12) ✓76 · [Nov](#2025-11) ✓85 · [Oct](#2025-10) ✓128 · [Sep](#2025-09) ✓109 · [Aug](#2025-08) ✓94 · [Jul](#2025-07) ✓81 · [Jun](#2025-06) ✓120 · [May](#2025-05) ✓149 · [Apr](#2025-04) ✓96 · [Mar](#2025-03) ✓110 · [Feb](#2025-02) ✓132 · [Jan](#2025-01) ✓72
 - [2024](#2024) — [Dec](#2024-12) ✓75 · [Nov](#2024-11) ✓53 · [Oct](#2024-10) ✓145 · [Sep](#2024-09) ✓57 · [Aug](#2024-08) ✓46 · [Jul](#2024-07) ✓49 · [Jun](#2024-06) ✓101 · [May](#2024-05) ✓68 · [Apr](#2024-04) ✓57 · [Mar](#2024-03) ✓51 · [Feb](#2024-02) ✓76 · [Jan](#2024-01) ✓29
 - [2023](#2023) — [May](#2023-05) ◐1
@@ -27,6 +27,121 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Binwei Yao, Zhengguang Zhou, Rheeya Uppaal, Junjie Hu
+
+- 🔎 **[Preference-Optimised Music Mastering under Degradation Chains](https://arxiv.org/abs/2612.37037)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ambuj Mehrish, Abhinaba Roy, Dorien Herremans
+
+- 🔎 **[Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design](https://arxiv.org/abs/2612.37335)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiawei Xu, Zhuo-Yong Huang, Feng-Feng Wei, Wei-Neng Chen
+
+- 🔎 **[Evidence Grounding Without the Global Caution Shortcut](https://arxiv.org/abs/2612.37616)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Leiyue Chen, Hailun Xu, Kun Xu, Kanchan Sarkar
+
+- 🔎 **[Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF](https://arxiv.org/abs/2612.34066)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Tian Xu, Bohan Yang, Chenyang Wang, Runze Wang, Zhiheng Yao, Yi-Chen Li, Pengyuan Wang, Yang Yu
+
+- 🔎 **[Preference Optimization for LLM-Native Music Recommendation](https://arxiv.org/abs/2612.34227)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yihan Wu, Longfei Yun, Zhuosheng Liu, Ziyun Xu, Fei Liu, Xuexin Ren, Yiting Kong, Mingze Gao, et al.
+
+- 🔎 **[SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization](https://arxiv.org/abs/2612.34791)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Lubingzhi Guo, Zixuan Yi, Javier Sanz-Cruzado, Richard McCreadie
+
+- 🔎 **[Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation](https://arxiv.org/abs/2612.34794)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Sangho Kim, Jae Sang Rho, Hyekyung Ryu, Jiwon Sung, Changwan Jo
+
+- 🔎 **["Should I Follow My Heart or Focus on My Career?": Identity Disclosure Shapes Sycophancy in LLM Personal Advice](https://arxiv.org/abs/2612.35209)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Vera Neplenbroek, Arianna Muti, Arianna Bisazza, Raquel Fernández, Debora Nozza
+
+- 🔎 **[Monitoring Reward Hacking in Preference Training and Coding RL](https://arxiv.org/abs/2612.35224)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Eric Ye, Tom Yan, Yining Zhao, Natasha Jaques
+
+- 🔎 **[SightFirst: When Reasoning Amplifies Visual Sycophancy](https://arxiv.org/abs/2612.35340)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zuowei Zhang, Siyuan Li, Xiaotian Li, Hanbo Song
+
+- 🔎 **[Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling](https://arxiv.org/abs/2612.35696)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Kaisheng Liang
+
+- 🔎 **[Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights](https://arxiv.org/abs/2612.32819)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-20 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xingli Fang, Jung-Eun Kim
+
+- 🔎 **[OrdiGrad: Ordinal Gradient Surgery for Multi-Objective Optimization with Ordinal Preferences](https://arxiv.org/abs/2612.32862)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-20 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shiji Zhou, Ruodong Wang, Kunlin Lyu, Lei Zhang, Yifan Sun
+
+- 🔎 **[Learning Soft Constraints from Reversed and Recoverable Preference Pairs](https://arxiv.org/abs/2612.33326)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-20 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yuetian Mao, Chunyang Chen
+
+- 🔎 **[Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation](https://arxiv.org/abs/2612.31934)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hao Liu, Min Hou, Le Wu, Yuxin Liao, Yangyang Dong, Han Wu, Qiuyu Li
+
+- 🔎 **[Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models](https://arxiv.org/abs/2612.32260)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zesheng Shi, Yuxuan Zhou
+
+- 🔎 **[Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning](https://arxiv.org/abs/2612.32469)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Stephanie Milani, Zhicheng Zhang, Nicholay Topin, Lirong Xia, Fei Fang
+
+- 🔎 **[A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization](https://arxiv.org/abs/2612.30134)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Bo Zhang, Junfeng Chen, Pengbo Zhang, Yue Liu
+
+- 🔎 **[KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$](https://arxiv.org/abs/2612.30260)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Minming Ye, Chen Yang, Pengbo Zhang, Yue Liu
+
+- 🔎 **[LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization](https://arxiv.org/abs/2612.30352)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Chen Yang, Pengbo Zhang, Yue Liu
+
+- 🔎 **[Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization](https://arxiv.org/abs/2612.30959)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hussein M. Ali, Abdulhady Abas Abdulla, Moloud Abdar, Fatemeh Daneshfar, Mourad Oussalah
+
+- 🔎 **[Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training](https://arxiv.org/abs/2612.31639)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Junmo Kang, Wei Xu, Alan Ritter
 
 - 🔎 **[NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://arxiv.org/abs/2612.27884)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -62,6 +177,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Markus Hisch, Yi Ren, Yarin Gal, Lin Li
+
+- 🔎 **[Where Preference Signals Vanish: A Difficulty-Aware Diagnosis of Visual Preference Evaluation](https://arxiv.org/abs/2612.32481)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-15 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Fengxian Ji, Haoran Qin, Taipu Hu, Jinri Guo, Yuke Li, Jingpu Yang, Junhong Liang, Fan Zhang, et al.
 
 - 🔎 **[No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-14 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

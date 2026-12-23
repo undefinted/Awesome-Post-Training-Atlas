@@ -49,16 +49,16 @@
 <!-- DIRECTIONS-ZH:START -->
 | 方向 | 精选 | 发现候选 | 总数 | 最新论文发表日期 |
 |---|---:|---:|---:|---:|
-| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3658 | **3660** | 2026-12-17 |
-| [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2891 | **2897** | 2026-12-17 |
-| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3421 | **3423** | 2026-12-17 |
-| [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 920 | **924** | 2026-12-17 |
-| [蒸馏与策略迁移](directions/distillation.md) | 25 | 602 | **627** | 2026-12-17 |
-| [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 902 | **905** | 2026-12-17 |
-| [智能体与交互式后训练](directions/agentic.md) | 3 | 781 | **784** | 2026-12-17 |
-| [多模态 / VLM / MLLM 后训练](directions/multimodal.md) | 3 | 933 | **936** | 2026-12-17 |
-| [生成式媒体后训练](directions/generative-media.md) | 2 | 478 | **480** | 2026-12-17 |
-| [具身智能与 VLA 后训练](directions/embodied-vla.md) | 1 | 518 | **519** | 2026-12-17 |
+| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3785 | **3787** | 2026-12-22 |
+| [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2915 | **2921** | 2026-12-22 |
+| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3458 | **3460** | 2026-12-22 |
+| [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 953 | **957** | 2026-12-22 |
+| [蒸馏与策略迁移](directions/distillation.md) | 25 | 644 | **669** | 2026-12-22 |
+| [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 927 | **930** | 2026-12-22 |
+| [智能体与交互式后训练](directions/agentic.md) | 3 | 896 | **899** | 2026-12-22 |
+| [多模态 / VLM / MLLM 后训练](directions/multimodal.md) | 3 | 972 | **975** | 2026-12-22 |
+| [生成式媒体后训练](directions/generative-media.md) | 2 | 488 | **490** | 2026-12-22 |
+| [具身智能与 VLA 后训练](directions/embodied-vla.md) | 1 | 563 | **564** | 2026-12-22 |
 <!-- DIRECTIONS-ZH:END -->
 
 ## Codex 论文雷达

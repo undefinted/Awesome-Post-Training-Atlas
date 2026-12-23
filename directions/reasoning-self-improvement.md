@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**905 papers**: 3 curated and 902 academic discovery candidates.
+**930 papers**: 3 curated and 927 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐31 · [Nov](#2026-11) ◐7 · [Oct](#2026-10) ✓139 · [Sep](#2026-09) ✓11 · [Aug](#2026-08) ✓50 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓40 · [Apr](#2026-04) ✓26 · [Mar](#2026-03) ✓39 · [Feb](#2026-02) ✓105 · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐56 · [Nov](#2026-11) ◐7 · [Oct](#2026-10) ✓139 · [Sep](#2026-09) ✓11 · [Aug](#2026-08) ✓50 · [Jul](#2026-07) ✓35 · [Jun](#2026-06) ✓45 · [May](#2026-05) ✓40 · [Apr](#2026-04) ✓26 · [Mar](#2026-03) ✓39 · [Feb](#2026-02) ✓105 · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓31 · [Nov](#2025-11) ✓28 · [Oct](#2025-10) ✓35 · [Sep](#2025-09) ✓29 · [Aug](#2025-08) ✓17 · [Jul](#2025-07) ✓18 · [Jun](#2025-06) ✓25 · [May](#2025-05) ✓25 · [Apr](#2025-04) ✓15 · [Mar](#2025-03) ✓13 · [Feb](#2025-02) ✓26 · [Jan](#2025-01) ✓8
 - [2024](#2024) — [Dec](#2024-12) ✓16 · [Nov](#2024-11) ✓8 · [Oct](#2024-10) ✓15 · [Sep](#2024-09) ✓8 · [Aug](#2024-08) ✓6 · [Jul](#2024-07) ✓7 · [Jun](#2024-06) ✓5 · [May](#2024-05) ✓11 · [Apr](#2024-04) ✓7 · [Mar](#2024-03) ✓13 · [Feb](#2024-02) ✓9 · [Jan](#2024-01) ✓1
 - [2022](#2022) — [Mar](#2022-03) ◐1
@@ -26,6 +26,126 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1](https://arxiv.org/abs/2612.36112)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Anpu Li, Wenlan Wei, Wenhe Li
+
+- 🔎 **[One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement](https://arxiv.org/abs/2612.37014)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Paul-Peter Arslan
+
+- 🔎 **[Provenance-Verified Training Signals for Executable Table Reasoning](https://arxiv.org/abs/2612.37298)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Qi Hao, Mingyu Lu, Pengyang
+
+- 🔎 **[Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve](https://arxiv.org/abs/2612.37318)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wenhao Dong, Huashuo Lei, Yudi Zhang, Xiao-Ping Zhang
+
+- 🔎 **[VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, Haoqin Zhang, Xinhao Huang
+
+- 🔎 **[EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement](https://arxiv.org/abs/2612.33875)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zhangye Lin, Hao Xu, Pengcheng Xu
+
+- 🔎 **[Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](https://arxiv.org/abs/2612.34275)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ishaan Bansal, Atharv Gupta, Pratham Singla, Shivank Garg, Vihan Singh
+
+- 🔎 **[Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices](https://arxiv.org/abs/2612.34295)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Emilio Ferrara
+
+- 🔎 **[The Winner's Curse in Recursive Self-Improvement](https://arxiv.org/abs/2612.35155)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Erfan Darzi, Buse Demir
+
+- 🔎 **[Language-Reasoning JEPA: A Latent World Model for Planning over Language](https://arxiv.org/abs/2612.35332)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Filipe Laitenberger, Patrick Haller, Alan Akbik
+
+- 🔎 **[$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Shenxi Wu, Zihe Ji, Xuansheng Wu, Yaojie Lu, Tao Gui, Dahua Lin, Qi Zhang, Yugang Jiang, et al.
+
+- 🔎 **[Chain-of-Thought Controllability Evaluations are Underelicited](https://arxiv.org/abs/2612.35873)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Sebastian Prasanna, Arun Jose, Jurgis Kemeklis
+
+- 🔎 **[Do LLMs Have Research Taste? An Analysis Using BoLeBench](https://arxiv.org/abs/2612.35887)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Minglai Yang, Rethvick Sriram Yugendra Babu, Haris Riaz, Kelvin Luu, Renxiong Wang, Kejian Shi, Corey Hu, Razvan-Gabriel Dumitru, et al.
+
+- 🔎 **[Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-20 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Chenxu Zhang, Jianchao Tan, Jiayu Qin, Pingwei Sun, Zixu Jiang, Yuxuan Sun, Haolin Chu, Jiacheng Li, et al.
+
+- 🔎 **[Beyond Correctness: Measuring Reasoning Diversity in Large Language Models](https://arxiv.org/abs/2612.33618)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-20 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Itai Mondshine, Ido Amos, Liat Ein-Dor, Guy Uziel, Ateret Anaby Tavor, Roy Schwartz
+
+- 🔎 **[Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](https://arxiv.org/abs/2612.31822)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xinyi Liu, Yutong Hu, Yingchuan Zhang, Huimin Cheng, Haoran Lu, Tao Wang, Wenxuan Zhong, Ping Ma
+
+- 🔎 **[Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models](https://arxiv.org/abs/2612.31834)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Rugved Katole, Koyun Chen, Thomas Shore
+
+- 🔎 **[Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes](https://arxiv.org/abs/2612.31836)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Minghan Wang, Hao Yang, Ye Bai, Thuy-Trang Vu, Ehsan Shareghi, Gholamreza Haffari
+
+- 🔎 **[MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis](https://arxiv.org/abs/2612.32345)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-19 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Rui Zhang, Chengzhe Feng, Jiaqi Cui, Chengjun Dai, Junshao Zhang, Hong Zhu
+
+- 🔎 **[Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints](https://arxiv.org/abs/2612.29871)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Devesh Maheshwari, Nicholas E. Corrado, Josiah P. Hanna
+
+- 🔎 **[Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts](https://arxiv.org/abs/2612.30186)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiawei Chen, Ruotong Pan, Boxi Cao, Yunfei Zhang, Lingdi Kong, Wenwu Ou, Xianpei Han, Le Sun, et al.
+
+- 🔎 **[Learning Dynamics for Feedback-Aware Recursive Self-Improvement](https://arxiv.org/abs/2612.30693)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xinrui Chen, Feihu Che, Ou Wu, Yi Du
+
+- 🔎 **[ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](https://arxiv.org/abs/2612.30834)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Guangqi Jiang, Guanxing Qu, Ningyue Wang, Mengyu Chen, Jia Jia, Huazhe Xu, Xueyan Zou
+
+- 🔎 **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-18 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Sitao Cheng, O. Ozan Koyluoglu, Thejas Venkatesh, Richard Diehl Martinez, Ashwin Paranjape, Victor Zhong, Yuhao Zhang
 
 - 🔎 **[Forging Obstacles into Reasoning via Guided Exploration](https://arxiv.org/abs/2612.27975)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -46,6 +166,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan, Zhuang Yu, Minrui Xu, Jiaqi Yuan, Haochen Tan, et al.
+
+- 🔎 **[Measuring and Mitigating Chain-of-Thought Forgery](https://arxiv.org/abs/2612.29723)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-17 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Sanjay Kariyappa, G. Edward Suh
 
 - 🔎 **[NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.25663)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-16 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
