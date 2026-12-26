@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**669 papers**: 25 curated and 644 academic discovery candidates.
+**683 papers**: 25 curated and 658 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐127 · [Nov](#2026-11) ◐23 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓16 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
+- [2026](#2026) — [Dec](#2026-12) ◐141 · [Nov](#2026-11) ◐23 · [Oct](#2026-10) ✓146 · [Sep](#2026-09) ✓16 · [Aug](#2026-08) ✓85 · [Jul](#2026-07) ✓50 · [Jun](#2026-06) ✓39 · [May](#2026-05) ✓58 · [Apr](#2026-04) ✓18 · [Mar](#2026-03) ✓13 · [Feb](#2026-02) ✓14 · [Jan](#2026-01) ✓14
 - [2025](#2025) — [Dec](#2025-12) ✓4 · [Nov](#2025-11) ✓6 · [Oct](#2025-10) ✓6 · [Sep](#2025-09) ✓3 · [Aug](#2025-08) ✓6 · [Jul](#2025-07) ✓5 · [Jun](#2025-06) ✓3 · [May](#2025-05) ✓4 · [Apr](#2025-04) ✓2 · [Mar](#2025-03) ✓4 · [Feb](#2025-02) ✓5 · [Jan](#2025-01) ✓0
 - [2024](#2024) — [Dec](#2024-12) ✓3 · [Nov](#2024-11) ✓1 · [Oct](#2024-10) ✓3 · [Sep](#2024-09) ✓0 · [Aug](#2024-08) ✓1 · [Jul](#2024-07) ✓2 · [Jun](#2024-06) ✓1 · [May](#2024-05) ✓0 · [Apr](#2024-04) ✓2 · [Mar](#2024-03) ✓3 · [Feb](#2024-02) ✓1 · [Jan](#2024-01) ✓1
 
@@ -25,6 +25,66 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning](https://arxiv.org/abs/2612.40394)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Kingshuk Gupta, Varun Gumma, Navonil Majumder, Soujanya Poria
+
+- 🔎 **[Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis](https://arxiv.org/abs/2612.40441)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yifan He, Rui Su, Feng Lv, Yang Yang, Guanjun Jiang
+
+- 🔎 **[Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?](https://arxiv.org/abs/2612.40580)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Rui Su
+
+- 🔎 **[What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](https://arxiv.org/abs/2612.40749)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu, Qiang Lin, Xiaoyun Liang, Hande Dong
+
+- 🔎 **[Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Haobo Fu, Weiming Liu, Zhengcheng Wang, Hanlin Yang, Xinzhe Ni, Liang Zhu, Zhe Ni, Wentao Zhou, et al.
+
+- 🔎 **[Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yisheng Zhong, Sijia Liu, Zhuangdi Zhu
+
+- 🔎 **[Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation](https://arxiv.org/abs/2612.38171)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Seongyun Lee, Minju Seo
+
+- 🔎 **[CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](https://arxiv.org/abs/2612.38488)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Dat Dao, Bach Phan, Linh Ngo Van, Duc Anh Nguyen, Thanh Hong Nguyen
+
+- 🔎 **[Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents](https://arxiv.org/abs/2612.38589)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yiyang Zhao, Qingxuan Le, mingxi Zou, Lizhen Qu, Zenglin Xu
+
+- 🔎 **[Multilingual Financial Embeddings via Multi-Stage Ensemble Distillation: A Controlled Study](https://arxiv.org/abs/2612.38621)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Farizeh Aldabbas, Tobias Deußer, Hossam Elsafty, Rafet Sifa
+
+- 🔎 **[Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation](https://arxiv.org/abs/2612.38783)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yilian Liu, Jiaxi Li, Sicong Leng, Weiwen Xu, Guoshun Nan, Yujie Zhong, Qi She
+
+- 🔎 **[Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yunho Maeng
 
 - 🔎 **[MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations](https://arxiv.org/abs/2612.36143)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -85,6 +145,16 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Ahmed Mujtaba, Gleb Radchenko, March Masana, Radu Prodan
+
+- 🔎 **[The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Kemal Akman, Vanessa Schwarz
+
+- 🔎 **[Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](https://arxiv.org/abs/2612.38031)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Youssef Esseddiq Ouatiti, Yihao Chen, Boyuan Chen, Shaowei Wang, Ahmed E. Hassan
 
 - 🔎 **[Adaptive Distillation via Online Drift Projection for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.33767)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

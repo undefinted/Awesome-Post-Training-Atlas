@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**490 papers**: 2 curated and 488 academic discovery candidates.
+**494 papers**: 2 curated and 492 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐47 · [Nov](#2026-11) ◐8 · [Oct](#2026-10) ✓34 · [Sep](#2026-09) ✓4 · [Aug](#2026-08) ✓34 · [Jul](#2026-07) ✓9 · [Jun](#2026-06) ✓13 · [May](#2026-05) ✓36 · [Apr](#2026-04) ✓19 · [Mar](#2026-03) ✓19 · [Feb](#2026-02) ✓45 · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐51 · [Nov](#2026-11) ◐8 · [Oct](#2026-10) ✓34 · [Sep](#2026-09) ✓4 · [Aug](#2026-08) ✓34 · [Jul](#2026-07) ✓9 · [Jun](#2026-06) ✓13 · [May](#2026-05) ✓36 · [Apr](#2026-04) ✓19 · [Mar](#2026-03) ✓19 · [Feb](#2026-02) ✓45 · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓17 · [Nov](#2025-11) ✓19 · [Oct](#2025-10) ✓26 · [Sep](#2025-09) ✓17 · [Aug](#2025-08) ✓12 · [Jul](#2025-07) ✓9 · [Jun](#2025-06) ✓15 · [May](#2025-05) ✓18 · [Apr](#2025-04) ✓1 · [Mar](#2025-03) ✓11 · [Feb](#2025-02) ✓20 · [Jan](#2025-01) ✓2
 - [2024](#2024) — [Dec](#2024-12) ✓4 · [Nov](#2024-11) ✓3 · [Oct](#2024-10) ✓9 · [Sep](#2024-09) ✓4 · [Aug](#2024-08) ✓3 · [Jul](#2024-07) ✓7 · [Jun](#2024-06) ✓3 · [May](#2024-05) ✓3 · [Apr](#2024-04) ✓3 · [Mar](#2024-03) ✓4 · [Feb](#2024-02) ✓8 · [Jan](#2024-01) ✓2
 - [2023](#2023) — [Nov](#2023-11) ◐1 · [May](#2023-05) ◐1
@@ -26,6 +26,26 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL](https://arxiv.org/abs/2612.40984)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hongyi Fu, Bin Wen, Kai Cheng, Haonan Fan, Changyi Liu, Zeyu Wang, Xuanyu Zheng
+
+- 🔎 **[Creating Music as a Go Player: a Process Reward Model of Music Generation](https://arxiv.org/abs/2612.41009)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ziya Zhou, Hongrui Wang, Haotian Zhou, Jiahao Pan, Bei Liu, Zecheng Li, Jing Li, Jiaxin Yang, et al.
+
+- 🔎 **[Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models](https://arxiv.org/abs/2612.38514)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Ruoyu Wang, Hao Zhong, Yanming Yang, Jiahao Tian, Chunhua Shen, Chi Zhang
+
+- 🔎 **[Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zeyad Asayed, Hossam Elsafty, Farizeh Aldabbas, David Berghaus, Rafet Sifa
 
 - 🔎 **[LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization](https://arxiv.org/abs/2612.36193)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  

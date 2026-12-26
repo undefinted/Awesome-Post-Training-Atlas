@@ -2,7 +2,7 @@
 
 [← Back to the atlas](../README.md)
 
-**3460 papers**: 2 curated and 3458 academic discovery candidates.
+**3473 papers**: 2 curated and 3471 academic discovery candidates.
 
 Curated entries include a reviewed key idea and tags. 🔎 entries were found directly through academic search and remain visibly provisional until primary-paper review.
 
@@ -12,7 +12,7 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 
 `✓N` audited with N visible records · `✓0` audited with no eligible record · `◐N` records exist but the month audit is incomplete · `⏳` not audited · `⚠` failed or truncated.
 
-- [2026](#2026) — [Dec](#2026-12) ◐73 · [Nov](#2026-11) ◐11 · [Oct](#2026-10) ◐338 · [Sep](#2026-09) ✓44 · [Aug](#2026-08) ◐230 · [Jul](#2026-07) ✓229 · [Jun](#2026-06) ✓322 · [May](#2026-05) ◐368 · [Apr](#2026-04) ✓218 · [Mar](#2026-03) ✓237 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
+- [2026](#2026) — [Dec](#2026-12) ◐86 · [Nov](#2026-11) ◐11 · [Oct](#2026-10) ◐338 · [Sep](#2026-09) ✓44 · [Aug](#2026-08) ◐230 · [Jul](#2026-07) ✓229 · [Jun](#2026-06) ✓322 · [May](#2026-05) ◐368 · [Apr](#2026-04) ✓218 · [Mar](#2026-03) ✓237 · [Feb](#2026-02) ⚠ · [Jan](#2026-01) ⚠
 - [2025](#2025) — [Dec](#2025-12) ✓92 · [Nov](#2025-11) ✓104 · [Oct](#2025-10) ✓178 · [Sep](#2025-09) ✓132 · [Aug](#2025-08) ✓83 · [Jul](#2025-07) ✓60 · [Jun](#2025-06) ✓102 · [May](#2025-05) ✓119 · [Apr](#2025-04) ✓41 · [Mar](#2025-03) ✓69 · [Feb](#2025-02) ✓70 · [Jan](#2025-01) ✓23
 - [2024](#2024) — [Dec](#2024-12) ✓48 · [Nov](#2024-11) ✓26 · [Oct](#2024-10) ✓64 · [Sep](#2024-09) ✓20 · [Aug](#2024-08) ✓13 · [Jul](#2024-07) ✓18 · [Jun](#2024-06) ✓30 · [May](#2024-05) ✓27 · [Apr](#2024-04) ✓17 · [Mar](#2024-03) ✓17 · [Feb](#2024-02) ✓22 · [Jan](#2024-01) ✓14
 - [2023](#2023) — [May](#2023-05) ◐1
@@ -26,6 +26,66 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
 ### December
 
 > **Audit status:** ⏳ Not audited yet. No completeness claim is made for this direction-month cell.
+
+- 🔎 **[When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Su Hyeong Lee, Jordan Fisher, Ben Levinstein
+
+- 🔎 **[Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Woo Seob Sim, Yu Rang Park
+
+- 🔎 **[Data-Centric Reward Model Debiasing via Annotation Auditing](https://arxiv.org/abs/2612.40318)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Lijinghua Zhang, Sixing Lu, Ge Li, Tian Xie, Hengrui Cai, Rui Song
+
+- 🔎 **[From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?](https://arxiv.org/abs/2612.40515)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Xing Zhang, Guanghui Wang, Yanwei Cui, Ziyuan Li, Wei Qiu, Bing Zhu, Peiyang He
+
+- 🔎 **[Predicting Chain-of-Thought Correctness from Trajectory Geometry](https://arxiv.org/abs/2612.40886)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Arjun Balaji
+
+- 🔎 **[Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Jiho Choi, Vijay Kumar BG, Sparsh Garg, Hyunjung Shim, Manmohan Chandraker, Abhishek Aich
+
+- 🔎 **[Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-24 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Wanqiong Deng, Zixiang Xu, Yue Zhao
+
+- 🔎 **[Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Haoting Zhang, Te Xu, Heng-Yu Lee, Jun Xiao, Niranjan Uma Naresh, Yunduan Lin
+
+- 🔎 **[Multilingual LLM Judges Reward Agreement with the Prompt's Language](https://arxiv.org/abs/2612.39126)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Hyunjung Byun, Minkyoung Kim, Yoonhyuk Choi, Beakcheol Jang
+
+- 🔎 **[The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains](https://arxiv.org/abs/2612.39507)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Fidian Team, Ahmad Beirami, Mert Cemri, Hubert Chen, I-Ju Lin, Ali Parandeh, Reza Pourabolghasem, Mike Watts
+
+- 🔎 **[S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Yifei Xu, Rakshanda Agarwal, Leonardo de Oliveira Nunes, Emre Kıcıman, Ranveer Chandra, Tusher Chakraborty
+
+- 🔎 **[Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents](https://arxiv.org/abs/2612.40017)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-23 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Erica Martin, Hosein Hasanbeig, Austin Z. Henley
 
 - 🔎 **[Social Deduction Games for LLM Social Skills Improvement](https://arxiv.org/abs/2612.36107)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
@@ -56,6 +116,11 @@ Curated entries include a reviewed key idea and tags. 🔎 entries were found di
   2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
   Labels: pending  
   Authors: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen
+
+- 🔎 **[RevLLM: Training LLMs as Judges for Web-Scale Search Relevance](https://arxiv.org/abs/2612.37843)** — `discovery candidate`; awaiting primary-paper curation.  
+  2026-12-22 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
+  Labels: pending  
+  Authors: Zhaoqiong Huang, Shenyang Huang, Xiaodi Sun, Izzie Lau, Arpita Das, Thomas Reeves, Michelle Chang, Dongrong Xu, et al.
 
 - 🔎 **[Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges](https://arxiv.org/abs/2612.33793)** — `discovery candidate`; awaiting primary-paper curation.  
   2026-12-21 · `primary-source-review` · `arxiv-primary, codex-daily-radar`  
