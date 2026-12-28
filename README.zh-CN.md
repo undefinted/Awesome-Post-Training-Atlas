@@ -49,9 +49,9 @@
 <!-- DIRECTIONS-ZH:START -->
 | 方向 | 精选 | 发现候选 | 总数 | 最新论文发表日期 |
 |---|---:|---:|---:|---:|
-| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3809 | **3811** | 2026-12-24 |
+| [监督适配与数据](directions/supervised-adaptation.md) | 2 | 3810 | **3812** | 2026-12-24 |
 | [偏好优化与对齐](directions/preference-alignment.md) | 6 | 2921 | **2927** | 2026-12-24 |
-| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3471 | **3473** | 2026-12-24 |
+| [奖励模型与验证器](directions/reward-verifiers.md) | 2 | 3472 | **3474** | 2026-12-24 |
 | [强化学习与可验证奖励（RLVR）](directions/reinforcement-learning.md) | 4 | 964 | **968** | 2026-12-24 |
 | [蒸馏与策略迁移](directions/distillation.md) | 25 | 658 | **683** | 2026-12-24 |
 | [推理与自我改进](directions/reasoning-self-improvement.md) | 3 | 934 | **937** | 2026-12-24 |

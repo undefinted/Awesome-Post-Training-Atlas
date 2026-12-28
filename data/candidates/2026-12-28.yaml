@@ -1,1 +1,70 @@
-papers: []
+papers:
+- id: arxiv:2612.37771
+  title: Decision Assistants
+  date: '2026-12-22'
+  direction: reward-verifiers
+  url: https://arxiv.org/abs/2612.37771
+  doi: 10.48550/arXiv.2612.37771
+  authors:
+  - Shashwat Goel
+  - Shashwat Chandra
+  - Advay Pal
+  - Albert Catalan-Tatjer
+  - Nikhil Chandak
+  - Jonas Geiping
+  arxiv_categories:
+  - cs.CL
+  - cs.LG
+  source_signals:
+  - arxiv-primary
+  - manual-candidate-review
+  classification_method: primary-source-review
+  tags:
+  - reward-verifier
+  - reinforcement-learning
+  search_date: '2026-12-28'
+  search_query: Targeted candidate re-review of the 2026-12-24 cs.CL announcement
+    slice; not a new announcement or a repeat radar scan.
+  inclusion_reason: Reader Outcome Rewards score a reader model's forecasts of verifiable
+    outcomes after reading a forecaster's long-form answer; the resulting signal trains
+    the forecaster through reinforcement learning.
+  source_evidence:
+    source: arXiv cs.CL dated category listing and canonical abstract page
+    checked_at: '2026-12-28T15:49:05+00:00'
+    evidence: Reader Outcome Rewards score a reader model's forecasts of verifiable
+      outcomes after reading a forecaster's long-form answer; the resulting signal
+      trains the forecaster through reinforcement learning.
+    url: https://arxiv.org/abs/2612.37771
+- id: arxiv:2612.37856
+  title: Generating Data for Evidence-Grounded Scientific Question Answering
+  date: '2026-12-22'
+  direction: supervised-adaptation
+  url: https://arxiv.org/abs/2612.37856
+  doi: 10.48550/arXiv.2612.37856
+  authors:
+  - José Matos
+  - Catarina Silva
+  - Hugo Gonçalo Oliveira
+  arxiv_categories:
+  - cs.CL
+  - cs.AI
+  source_signals:
+  - arxiv-primary
+  - manual-candidate-review
+  classification_method: primary-source-review
+  tags:
+  - fine-tuning
+  - synthetic-data
+  search_date: '2026-12-28'
+  search_query: Targeted candidate re-review of the 2026-12-24 cs.CL announcement
+    slice; not a new announcement or a repeat radar scan.
+  inclusion_reason: Creates synthetic question-and-answer supervision by assigning
+    evidence sufficiency, filtering reasoning traces and answers for consistency,
+    and fine-tuning the pretrained AMALIA 9B model.
+  source_evidence:
+    source: arXiv cs.CL dated category listing and canonical abstract page
+    checked_at: '2026-12-28T15:49:05+00:00'
+    evidence: Creates synthetic question-and-answer supervision by assigning evidence
+      sufficiency, filtering reasoning traces and answers for consistency, and fine-tuning
+      the pretrained AMALIA 9B model.
+    url: https://arxiv.org/abs/2612.37856
